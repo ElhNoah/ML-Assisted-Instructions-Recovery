@@ -1,0 +1,3697 @@
+
+program.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+08000000 <vector_table>:
+ 8000000:	00 20 00 20 c5 00 00 08 c3 00 00 08 c1 00 00 08     . . ............
+	...
+ 800002c:	c3 00 00 08 00 00 00 00 00 00 00 00 c3 00 00 08     ................
+ 800003c:	c3 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800004c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800005c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800006c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800007c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800008c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 800009c:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 80000ac:	c1 00 00 08 c1 00 00 08 c1 00 00 08 c1 00 00 08     ................
+ 80000bc:	c1 00 00 08                                         ....
+
+080000c0 <blocking_handler>:
+ 80000c0:	e7fe      	b.n	80000c0 <blocking_handler>
+
+080000c2 <null_handler>:
+ 80000c2:	4770      	bx	lr
+
+080000c4 <reset_handler>:
+ 80000c4:	2200      	movs	r2, #0
+ 80000c6:	4814      	ldr	r0, [pc, #80]	; (8000118 <reset_handler+0x54>)
+ 80000c8:	4b14      	ldr	r3, [pc, #80]	; (800011c <reset_handler+0x58>)
+ 80000ca:	4915      	ldr	r1, [pc, #84]	; (8000120 <reset_handler+0x5c>)
+ 80000cc:	1814      	adds	r4, r2, r0
+ 80000ce:	18d0      	adds	r0, r2, r3
+ 80000d0:	4288      	cmp	r0, r1
+ 80000d2:	d203      	bcs.n	80000dc <reset_handler+0x18>
+ 80000d4:	6824      	ldr	r4, [r4, #0]
+ 80000d6:	3204      	adds	r2, #4
+ 80000d8:	6004      	str	r4, [r0, #0]
+ 80000da:	e7f4      	b.n	80000c6 <reset_handler+0x2>
+ 80000dc:	4a11      	ldr	r2, [pc, #68]	; (8000124 <reset_handler+0x60>)
+ 80000de:	4290      	cmp	r0, r2
+ 80000e0:	d202      	bcs.n	80000e8 <reset_handler+0x24>
+ 80000e2:	2100      	movs	r1, #0
+ 80000e4:	c002      	stmia	r0!, {r1}
+ 80000e6:	e7f9      	b.n	80000dc <reset_handler+0x18>
+ 80000e8:	4c0f      	ldr	r4, [pc, #60]	; (8000128 <reset_handler+0x64>)
+ 80000ea:	4810      	ldr	r0, [pc, #64]	; (800012c <reset_handler+0x68>)
+ 80000ec:	4284      	cmp	r4, r0
+ 80000ee:	d202      	bcs.n	80000f6 <reset_handler+0x32>
+ 80000f0:	cc08      	ldmia	r4!, {r3}
+ 80000f2:	4798      	blx	r3
+ 80000f4:	e7f9      	b.n	80000ea <reset_handler+0x26>
+ 80000f6:	4c0e      	ldr	r4, [pc, #56]	; (8000130 <reset_handler+0x6c>)
+ 80000f8:	4b0e      	ldr	r3, [pc, #56]	; (8000134 <reset_handler+0x70>)
+ 80000fa:	429c      	cmp	r4, r3
+ 80000fc:	d202      	bcs.n	8000104 <reset_handler+0x40>
+ 80000fe:	cc01      	ldmia	r4!, {r0}
+ 8000100:	4780      	blx	r0
+ 8000102:	e7f9      	b.n	80000f8 <reset_handler+0x34>
+ 8000104:	f000 f81c 	bl	8000140 <main>
+ 8000108:	4c0b      	ldr	r4, [pc, #44]	; (8000138 <reset_handler+0x74>)
+ 800010a:	490c      	ldr	r1, [pc, #48]	; (800013c <reset_handler+0x78>)
+ 800010c:	428c      	cmp	r4, r1
+ 800010e:	d202      	bcs.n	8000116 <reset_handler+0x52>
+ 8000110:	cc04      	ldmia	r4!, {r2}
+ 8000112:	4790      	blx	r2
+ 8000114:	e7f9      	b.n	800010a <reset_handler+0x46>
+ 8000116:	46c0      	nop			; (mov r8, r8)
+ 8000118:	08001dfc 	.word	0x08001dfc
+ 800011c:	20000000 	.word	0x20000000
+ 8000120:	20000430 	.word	0x20000430
+ 8000124:	20000434 	.word	0x20000434
+ 8000128:	08001dfc 	.word	0x08001dfc
+ 800012c:	08001dfc 	.word	0x08001dfc
+ 8000130:	08001dfc 	.word	0x08001dfc
+ 8000134:	08001dfc 	.word	0x08001dfc
+ 8000138:	08001dfc 	.word	0x08001dfc
+ 800013c:	08001dfc 	.word	0x08001dfc
+
+08000140 <main>:
+}
+
+
+
+
+int main(void) {
+ 8000140:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 8000142:	4c23      	ldr	r4, [pc, #140]	; (80001d0 <main+0x90>)
+     uint16_t v1[1024];
+     uint16_t v2[1024];
+     uint64_t state[25];
+     unsigned char key_b[32];
+     uint16_t random_value;
+     volatile uint32_t a=75;
+ 8000144:	234b      	movs	r3, #75	; 0x4b
+int main(void) {
+ 8000146:	44a5      	add	sp, r4
+     volatile uint32_t b=0;
+ 8000148:	2400      	movs	r4, #0
+    bool status;
+
+
+      // This is the basic hardware divider function
+
+    unsigned int iseed = (unsigned int)time(NULL);	
+ 800014a:	0020      	movs	r0, r4
+     volatile uint32_t a=75;
+ 800014c:	9300      	str	r3, [sp, #0]
+//DEBUG
+            //uart_puts(UART_ID, "pram1=");
+            //uart_puts(UART_ID, " \n");
+            
+            // Set up inputs and key.
+                for(j=0;j<1024;j++)
+ 800014e:	2580      	movs	r5, #128	; 0x80
+     volatile uint32_t b=0;
+ 8000150:	9401      	str	r4, [sp, #4]
+    unsigned int iseed = (unsigned int)time(NULL);	
+ 8000152:	f001 fdef 	bl	8001d34 <time>
+    srand (iseed);
+ 8000156:	f001 fdc9 	bl	8001cec <srand>
+                for(j=0;j<1024;j++)
+ 800015a:	00ed      	lsls	r5, r5, #3
+                {
+                    random_value = (uint16_t)((1.0 + RANDOM_MAX) * rand() / ( RANDOM_MAX + 1.0 ) );		//Scale rand()'s return value against RAND_MAX using doubles instead of a pure modulus to have a more distributed result.
+ 800015c:	f001 fdd0 	bl	8001d00 <rand>
+                    v1[j]= (uint16_t) j*4;
+ 8000160:	2628      	movs	r6, #40	; 0x28
+ 8000162:	4668      	mov	r0, sp
+                    v2[j]= (uint16_t) j+8;
+ 8000164:	4f1b      	ldr	r7, [pc, #108]	; (80001d4 <main+0x94>)
+ 8000166:	b2a3      	uxth	r3, r4
+ 8000168:	0062      	lsls	r2, r4, #1
+                    v1[j]= (uint16_t) j*4;
+ 800016a:	0099      	lsls	r1, r3, #2
+ 800016c:	1980      	adds	r0, r0, r6
+                    v2[j]= (uint16_t) j+8;
+ 800016e:	3308      	adds	r3, #8
+ 8000170:	446f      	add	r7, sp
+ 8000172:	53d3      	strh	r3, [r2, r7]
+                    v1[j]= (uint16_t) j*4;
+ 8000174:	5281      	strh	r1, [r0, r2]
+                    key_b[j]=(uint8_t) j;
+ 8000176:	466b      	mov	r3, sp
+ 8000178:	2208      	movs	r2, #8
+ 800017a:	189b      	adds	r3, r3, r2
+ 800017c:	551c      	strb	r4, [r3, r4]
+                for(j=0;j<1024;j++)
+ 800017e:	3401      	adds	r4, #1
+ 8000180:	42ac      	cmp	r4, r5
+ 8000182:	d1eb      	bne.n	800015c <main+0x1c>
+                }           
+                
+                //gpio_put(TRIG_GPIO,0);
+                int i=0;
+                
+                starttrigger();
+ 8000184:	f000 f82a 	bl	80001dc <starttrigger>
+                asm volatile (
+ 8000188:	2600      	movs	r6, #0
+ 800018a:	2001      	movs	r0, #1
+ 800018c:	2101      	movs	r1, #1
+ 800018e:	6008      	str	r0, [r1, #0]
+ 8000190:	1842      	adds	r2, r0, r1
+ 8000192:	6008      	str	r0, [r1, #0]
+ 8000194:	1842      	adds	r2, r0, r1
+ 8000196:	6008      	str	r0, [r1, #0]
+ 8000198:	1842      	adds	r2, r0, r1
+ 800019a:	6008      	str	r0, [r1, #0]
+ 800019c:	1842      	adds	r2, r0, r1
+ 800019e:	6008      	str	r0, [r1, #0]
+    "STR R0, [R1]           \n"
+    :
+    : "r" (i)
+    : "r0", "r1", "r2", "r3", "r4", "r5"
+);
+                asm_rec(&key_b, &v1, &v2);
+ 80001a0:	003a      	movs	r2, r7
+ 80001a2:	a90a      	add	r1, sp, #40	; 0x28
+ 80001a4:	a802      	add	r0, sp, #8
+ 80001a6:	f001 fca6 	bl	8001af6 <asm_rec>
+                asm volatile (
+ 80001aa:	2001      	movs	r0, #1
+ 80001ac:	2101      	movs	r1, #1
+ 80001ae:	6008      	str	r0, [r1, #0]
+ 80001b0:	1842      	adds	r2, r0, r1
+ 80001b2:	6008      	str	r0, [r1, #0]
+ 80001b4:	1842      	adds	r2, r0, r1
+ 80001b6:	6008      	str	r0, [r1, #0]
+ 80001b8:	1842      	adds	r2, r0, r1
+ 80001ba:	6008      	str	r0, [r1, #0]
+ 80001bc:	1842      	adds	r2, r0, r1
+ 80001be:	6008      	str	r0, [r1, #0]
+    "STR R0, [R1]           \n"
+    :
+    : "r" (i)
+    : "r0", "r1", "r2", "r3", "r4", "r5"
+);
+                endtrigger();
+ 80001c0:	f000 f815 	bl	80001ee <endtrigger>
+                //itoa(key_b[0],strNum,10);
+                //uart_puts(UART_ID, strNum);
+                //uart_puts(UART_ID, " \n");
+    
+    	
+    	endprogram();
+ 80001c4:	f000 f84e 	bl	8000264 <endprogram>
+    
+           
+            
+    return 0;
+}
+ 80001c8:	0030      	movs	r0, r6
+ 80001ca:	4b03      	ldr	r3, [pc, #12]	; (80001d8 <main+0x98>)
+ 80001cc:	449d      	add	sp, r3
+ 80001ce:	bdf0      	pop	{r4, r5, r6, r7, pc}
+ 80001d0:	ffffefd4 	.word	0xffffefd4
+ 80001d4:	00000828 	.word	0x00000828
+ 80001d8:	0000102c 	.word	0x0000102c
+
+080001dc <starttrigger>:
+ 80001dc:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80001de:	24e0      	movs	r4, #224	; 0xe0
+ 80001e0:	0624      	lsls	r4, r4, #24
+ 80001e2:	2504      	movs	r5, #4
+ 80001e4:	406c      	eors	r4, r5
+ 80001e6:	2501      	movs	r5, #1
+ 80001e8:	6025      	str	r5, [r4, #0]
+ 80001ea:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80001ec:	4770      	bx	lr
+
+080001ee <endtrigger>:
+ 80001ee:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80001f0:	24e0      	movs	r4, #224	; 0xe0
+ 80001f2:	0624      	lsls	r4, r4, #24
+ 80001f4:	2504      	movs	r5, #4
+ 80001f6:	406c      	eors	r4, r5
+ 80001f8:	2500      	movs	r5, #0
+ 80001fa:	6025      	str	r5, [r4, #0]
+ 80001fc:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80001fe:	4770      	bx	lr
+
+08000200 <readbyte>:
+ 8000200:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000202:	24e1      	movs	r4, #225	; 0xe1
+ 8000204:	0624      	lsls	r4, r4, #24
+ 8000206:	6821      	ldr	r1, [r4, #0]
+ 8000208:	7001      	strb	r1, [r0, #0]
+ 800020a:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 800020c:	4770      	bx	lr
+
+0800020e <LoadN>:
+ 800020e:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000210:	24e1      	movs	r4, #225	; 0xe1
+ 8000212:	0624      	lsls	r4, r4, #24
+ 8000214:	2510      	movs	r5, #16
+ 8000216:	406c      	eors	r4, r5
+ 8000218:	6821      	ldr	r1, [r4, #0]
+ 800021a:	6001      	str	r1, [r0, #0]
+ 800021c:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 800021e:	4770      	bx	lr
+
+08000220 <randbyte>:
+ 8000220:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000222:	24e1      	movs	r4, #225	; 0xe1
+ 8000224:	0624      	lsls	r4, r4, #24
+ 8000226:	2504      	movs	r5, #4
+ 8000228:	406c      	eors	r4, r5
+ 800022a:	6821      	ldr	r1, [r4, #0]
+ 800022c:	7001      	strb	r1, [r0, #0]
+ 800022e:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000230:	4770      	bx	lr
+
+08000232 <getstart>:
+ 8000232:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000234:	24e1      	movs	r4, #225	; 0xe1
+ 8000236:	0624      	lsls	r4, r4, #24
+ 8000238:	2508      	movs	r5, #8
+ 800023a:	406c      	eors	r4, r5
+ 800023c:	6821      	ldr	r1, [r4, #0]
+ 800023e:	6001      	str	r1, [r0, #0]
+ 8000240:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000242:	4770      	bx	lr
+
+08000244 <getruncount>:
+ 8000244:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000246:	24e1      	movs	r4, #225	; 0xe1
+ 8000248:	0624      	lsls	r4, r4, #24
+ 800024a:	250c      	movs	r5, #12
+ 800024c:	406c      	eors	r4, r5
+ 800024e:	6821      	ldr	r1, [r4, #0]
+ 8000250:	6001      	str	r1, [r0, #0]
+ 8000252:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000254:	4770      	bx	lr
+
+08000256 <printbyte>:
+ 8000256:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000258:	24e0      	movs	r4, #224	; 0xe0
+ 800025a:	0624      	lsls	r4, r4, #24
+ 800025c:	7805      	ldrb	r5, [r0, #0]
+ 800025e:	6025      	str	r5, [r4, #0]
+ 8000260:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000262:	4770      	bx	lr
+
+08000264 <endprogram>:
+ 8000264:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000266:	24f0      	movs	r4, #240	; 0xf0
+ 8000268:	0624      	lsls	r4, r4, #24
+ 800026a:	2500      	movs	r5, #0
+ 800026c:	6025      	str	r5, [r4, #0]
+ 800026e:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000270:	4770      	bx	lr
+
+08000272 <initialisemaskflow>:
+ 8000272:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000274:	24e0      	movs	r4, #224	; 0xe0
+ 8000276:	0624      	lsls	r4, r4, #24
+ 8000278:	2540      	movs	r5, #64	; 0x40
+ 800027a:	406c      	eors	r4, r5
+ 800027c:	6020      	str	r0, [r4, #0]
+ 800027e:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000280:	4770      	bx	lr
+
+08000282 <resetmaskflow>:
+ 8000282:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000284:	24e0      	movs	r4, #224	; 0xe0
+ 8000286:	0624      	lsls	r4, r4, #24
+ 8000288:	2542      	movs	r5, #66	; 0x42
+ 800028a:	406c      	eors	r4, r5
+ 800028c:	2500      	movs	r5, #0
+ 800028e:	6025      	str	r5, [r4, #0]
+ 8000290:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000292:	4770      	bx	lr
+
+08000294 <setmaskflowstart>:
+ 8000294:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 8000296:	24e0      	movs	r4, #224	; 0xe0
+ 8000298:	0624      	lsls	r4, r4, #24
+ 800029a:	2544      	movs	r5, #68	; 0x44
+ 800029c:	406c      	eors	r4, r5
+ 800029e:	6020      	str	r0, [r4, #0]
+ 80002a0:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80002a2:	4770      	bx	lr
+
+080002a4 <resetdatafile>:
+ 80002a4:	b4ff      	push	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80002a6:	24e0      	movs	r4, #224	; 0xe0
+ 80002a8:	0624      	lsls	r4, r4, #24
+ 80002aa:	2546      	movs	r5, #70	; 0x46
+ 80002ac:	406c      	eors	r4, r5
+ 80002ae:	2500      	movs	r5, #0
+ 80002b0:	6025      	str	r5, [r4, #0]
+ 80002b2:	bcff      	pop	{r0, r1, r2, r3, r4, r5, r6, r7}
+ 80002b4:	4770      	bx	lr
+	...
+
+080002b8 <asm_helprec_internal>:
+ 80002b8:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 80002ba:	4644      	mov	r4, r8
+ 80002bc:	4655      	mov	r5, sl
+ 80002be:	465e      	mov	r6, fp
+ 80002c0:	4667      	mov	r7, ip
+ 80002c2:	b4f0      	push	{r4, r5, r6, r7}
+ 80002c4:	464c      	mov	r4, r9
+ 80002c6:	4675      	mov	r5, lr
+ 80002c8:	b430      	push	{r4, r5}
+ 80002ca:	4693      	mov	fp, r2
+ 80002cc:	2401      	movs	r4, #1
+ 80002ce:	4021      	ands	r1, r4
+ 80002d0:	084a      	lsrs	r2, r1, #1
+ 80002d2:	2403      	movs	r4, #3
+ 80002d4:	03a4      	lsls	r4, r4, #14
+ 80002d6:	3404      	adds	r4, #4
+ 80002d8:	4361      	muls	r1, r4
+ 80002da:	4362      	muls	r2, r4
+ 80002dc:	6807      	ldr	r7, [r0, #0]
+ 80002de:	b2be      	uxth	r6, r7
+ 80002e0:	0c3f      	lsrs	r7, r7, #16
+ 80002e2:	00f6      	lsls	r6, r6, #3
+ 80002e4:	1876      	adds	r6, r6, r1
+ 80002e6:	232a      	movs	r3, #42	; 0x2a
+ 80002e8:	019c      	lsls	r4, r3, #6
+ 80002ea:	191b      	adds	r3, r3, r4
+ 80002ec:	4373      	muls	r3, r6
+ 80002ee:	0e5b      	lsrs	r3, r3, #25
+ 80002f0:	2403      	movs	r4, #3
+ 80002f2:	0324      	lsls	r4, r4, #12
+ 80002f4:	3401      	adds	r4, #1
+ 80002f6:	46a6      	mov	lr, r4
+ 80002f8:	435c      	muls	r4, r3
+ 80002fa:	1b34      	subs	r4, r6, r4
+ 80002fc:	4675      	mov	r5, lr
+ 80002fe:	3d01      	subs	r5, #1
+ 8000300:	1b2c      	subs	r4, r5, r4
+ 8000302:	17e4      	asrs	r4, r4, #31
+ 8000304:	1b1b      	subs	r3, r3, r4
+ 8000306:	2401      	movs	r4, #1
+ 8000308:	401c      	ands	r4, r3
+ 800030a:	085d      	lsrs	r5, r3, #1
+ 800030c:	1964      	adds	r4, r4, r5
+ 800030e:	3b01      	subs	r3, #1
+ 8000310:	2501      	movs	r5, #1
+ 8000312:	401d      	ands	r5, r3
+ 8000314:	085b      	lsrs	r3, r3, #1
+ 8000316:	195b      	adds	r3, r3, r5
+ 8000318:	4675      	mov	r5, lr
+ 800031a:	006d      	lsls	r5, r5, #1
+ 800031c:	4365      	muls	r5, r4
+ 800031e:	1b76      	subs	r6, r6, r5
+ 8000320:	17f5      	asrs	r5, r6, #31
+ 8000322:	1976      	adds	r6, r6, r5
+ 8000324:	406e      	eors	r6, r5
+ 8000326:	46b4      	mov	ip, r6
+ 8000328:	b418      	push	{r3, r4}
+ 800032a:	00ff      	lsls	r7, r7, #3
+ 800032c:	18bf      	adds	r7, r7, r2
+ 800032e:	232a      	movs	r3, #42	; 0x2a
+ 8000330:	019c      	lsls	r4, r3, #6
+ 8000332:	191b      	adds	r3, r3, r4
+ 8000334:	437b      	muls	r3, r7
+ 8000336:	0e5b      	lsrs	r3, r3, #25
+ 8000338:	2403      	movs	r4, #3
+ 800033a:	0324      	lsls	r4, r4, #12
+ 800033c:	3401      	adds	r4, #1
+ 800033e:	46a6      	mov	lr, r4
+ 8000340:	435c      	muls	r4, r3
+ 8000342:	1b3c      	subs	r4, r7, r4
+ 8000344:	4675      	mov	r5, lr
+ 8000346:	3d01      	subs	r5, #1
+ 8000348:	1b2c      	subs	r4, r5, r4
+ 800034a:	17e4      	asrs	r4, r4, #31
+ 800034c:	1b1b      	subs	r3, r3, r4
+ 800034e:	2401      	movs	r4, #1
+ 8000350:	401c      	ands	r4, r3
+ 8000352:	085d      	lsrs	r5, r3, #1
+ 8000354:	1964      	adds	r4, r4, r5
+ 8000356:	3b01      	subs	r3, #1
+ 8000358:	2501      	movs	r5, #1
+ 800035a:	401d      	ands	r5, r3
+ 800035c:	085b      	lsrs	r3, r3, #1
+ 800035e:	195b      	adds	r3, r3, r5
+ 8000360:	4675      	mov	r5, lr
+ 8000362:	006d      	lsls	r5, r5, #1
+ 8000364:	4365      	muls	r5, r4
+ 8000366:	1b7f      	subs	r7, r7, r5
+ 8000368:	17fd      	asrs	r5, r7, #31
+ 800036a:	197f      	adds	r7, r7, r5
+ 800036c:	406f      	eors	r7, r5
+ 800036e:	46b9      	mov	r9, r7
+ 8000370:	b418      	push	{r3, r4}
+ 8000372:	2701      	movs	r7, #1
+ 8000374:	027f      	lsls	r7, r7, #9
+ 8000376:	59c7      	ldr	r7, [r0, r7]
+ 8000378:	b2be      	uxth	r6, r7
+ 800037a:	0c3f      	lsrs	r7, r7, #16
+ 800037c:	00f6      	lsls	r6, r6, #3
+ 800037e:	1876      	adds	r6, r6, r1
+ 8000380:	232a      	movs	r3, #42	; 0x2a
+ 8000382:	019c      	lsls	r4, r3, #6
+ 8000384:	191b      	adds	r3, r3, r4
+ 8000386:	4373      	muls	r3, r6
+ 8000388:	0e5b      	lsrs	r3, r3, #25
+ 800038a:	2403      	movs	r4, #3
+ 800038c:	0324      	lsls	r4, r4, #12
+ 800038e:	3401      	adds	r4, #1
+ 8000390:	46a6      	mov	lr, r4
+ 8000392:	435c      	muls	r4, r3
+ 8000394:	1b34      	subs	r4, r6, r4
+ 8000396:	4675      	mov	r5, lr
+ 8000398:	3d01      	subs	r5, #1
+ 800039a:	1b2c      	subs	r4, r5, r4
+ 800039c:	17e4      	asrs	r4, r4, #31
+ 800039e:	1b1b      	subs	r3, r3, r4
+ 80003a0:	2401      	movs	r4, #1
+ 80003a2:	401c      	ands	r4, r3
+ 80003a4:	085d      	lsrs	r5, r3, #1
+ 80003a6:	1964      	adds	r4, r4, r5
+ 80003a8:	3b01      	subs	r3, #1
+ 80003aa:	2501      	movs	r5, #1
+ 80003ac:	401d      	ands	r5, r3
+ 80003ae:	085b      	lsrs	r3, r3, #1
+ 80003b0:	195b      	adds	r3, r3, r5
+ 80003b2:	4675      	mov	r5, lr
+ 80003b4:	006d      	lsls	r5, r5, #1
+ 80003b6:	4365      	muls	r5, r4
+ 80003b8:	1b76      	subs	r6, r6, r5
+ 80003ba:	17f5      	asrs	r5, r6, #31
+ 80003bc:	1976      	adds	r6, r6, r5
+ 80003be:	406e      	eors	r6, r5
+ 80003c0:	44b4      	add	ip, r6
+ 80003c2:	b418      	push	{r3, r4}
+ 80003c4:	00ff      	lsls	r7, r7, #3
+ 80003c6:	18bf      	adds	r7, r7, r2
+ 80003c8:	232a      	movs	r3, #42	; 0x2a
+ 80003ca:	019c      	lsls	r4, r3, #6
+ 80003cc:	191b      	adds	r3, r3, r4
+ 80003ce:	437b      	muls	r3, r7
+ 80003d0:	0e5b      	lsrs	r3, r3, #25
+ 80003d2:	2403      	movs	r4, #3
+ 80003d4:	0324      	lsls	r4, r4, #12
+ 80003d6:	3401      	adds	r4, #1
+ 80003d8:	46a6      	mov	lr, r4
+ 80003da:	435c      	muls	r4, r3
+ 80003dc:	1b3c      	subs	r4, r7, r4
+ 80003de:	4675      	mov	r5, lr
+ 80003e0:	3d01      	subs	r5, #1
+ 80003e2:	1b2c      	subs	r4, r5, r4
+ 80003e4:	17e4      	asrs	r4, r4, #31
+ 80003e6:	1b1b      	subs	r3, r3, r4
+ 80003e8:	2401      	movs	r4, #1
+ 80003ea:	401c      	ands	r4, r3
+ 80003ec:	085d      	lsrs	r5, r3, #1
+ 80003ee:	1964      	adds	r4, r4, r5
+ 80003f0:	3b01      	subs	r3, #1
+ 80003f2:	2501      	movs	r5, #1
+ 80003f4:	401d      	ands	r5, r3
+ 80003f6:	085b      	lsrs	r3, r3, #1
+ 80003f8:	195b      	adds	r3, r3, r5
+ 80003fa:	4675      	mov	r5, lr
+ 80003fc:	006d      	lsls	r5, r5, #1
+ 80003fe:	4365      	muls	r5, r4
+ 8000400:	1b7f      	subs	r7, r7, r5
+ 8000402:	17fd      	asrs	r5, r7, #31
+ 8000404:	197f      	adds	r7, r7, r5
+ 8000406:	406f      	eors	r7, r5
+ 8000408:	44b9      	add	r9, r7
+ 800040a:	b418      	push	{r3, r4}
+ 800040c:	2701      	movs	r7, #1
+ 800040e:	02bf      	lsls	r7, r7, #10
+ 8000410:	59c7      	ldr	r7, [r0, r7]
+ 8000412:	b2be      	uxth	r6, r7
+ 8000414:	0c3f      	lsrs	r7, r7, #16
+ 8000416:	00f6      	lsls	r6, r6, #3
+ 8000418:	1876      	adds	r6, r6, r1
+ 800041a:	232a      	movs	r3, #42	; 0x2a
+ 800041c:	019c      	lsls	r4, r3, #6
+ 800041e:	191b      	adds	r3, r3, r4
+ 8000420:	4373      	muls	r3, r6
+ 8000422:	0e5b      	lsrs	r3, r3, #25
+ 8000424:	2403      	movs	r4, #3
+ 8000426:	0324      	lsls	r4, r4, #12
+ 8000428:	3401      	adds	r4, #1
+ 800042a:	46a6      	mov	lr, r4
+ 800042c:	435c      	muls	r4, r3
+ 800042e:	1b34      	subs	r4, r6, r4
+ 8000430:	4675      	mov	r5, lr
+ 8000432:	3d01      	subs	r5, #1
+ 8000434:	1b2c      	subs	r4, r5, r4
+ 8000436:	17e4      	asrs	r4, r4, #31
+ 8000438:	1b1b      	subs	r3, r3, r4
+ 800043a:	2401      	movs	r4, #1
+ 800043c:	401c      	ands	r4, r3
+ 800043e:	085d      	lsrs	r5, r3, #1
+ 8000440:	1964      	adds	r4, r4, r5
+ 8000442:	3b01      	subs	r3, #1
+ 8000444:	2501      	movs	r5, #1
+ 8000446:	401d      	ands	r5, r3
+ 8000448:	085b      	lsrs	r3, r3, #1
+ 800044a:	195b      	adds	r3, r3, r5
+ 800044c:	4675      	mov	r5, lr
+ 800044e:	006d      	lsls	r5, r5, #1
+ 8000450:	4365      	muls	r5, r4
+ 8000452:	1b76      	subs	r6, r6, r5
+ 8000454:	17f5      	asrs	r5, r6, #31
+ 8000456:	1976      	adds	r6, r6, r5
+ 8000458:	406e      	eors	r6, r5
+ 800045a:	44b4      	add	ip, r6
+ 800045c:	b418      	push	{r3, r4}
+ 800045e:	00ff      	lsls	r7, r7, #3
+ 8000460:	18bf      	adds	r7, r7, r2
+ 8000462:	232a      	movs	r3, #42	; 0x2a
+ 8000464:	019c      	lsls	r4, r3, #6
+ 8000466:	191b      	adds	r3, r3, r4
+ 8000468:	437b      	muls	r3, r7
+ 800046a:	0e5b      	lsrs	r3, r3, #25
+ 800046c:	2403      	movs	r4, #3
+ 800046e:	0324      	lsls	r4, r4, #12
+ 8000470:	3401      	adds	r4, #1
+ 8000472:	46a6      	mov	lr, r4
+ 8000474:	435c      	muls	r4, r3
+ 8000476:	1b3c      	subs	r4, r7, r4
+ 8000478:	4675      	mov	r5, lr
+ 800047a:	3d01      	subs	r5, #1
+ 800047c:	1b2c      	subs	r4, r5, r4
+ 800047e:	17e4      	asrs	r4, r4, #31
+ 8000480:	1b1b      	subs	r3, r3, r4
+ 8000482:	2401      	movs	r4, #1
+ 8000484:	401c      	ands	r4, r3
+ 8000486:	085d      	lsrs	r5, r3, #1
+ 8000488:	1964      	adds	r4, r4, r5
+ 800048a:	3b01      	subs	r3, #1
+ 800048c:	2501      	movs	r5, #1
+ 800048e:	401d      	ands	r5, r3
+ 8000490:	085b      	lsrs	r3, r3, #1
+ 8000492:	195b      	adds	r3, r3, r5
+ 8000494:	4675      	mov	r5, lr
+ 8000496:	006d      	lsls	r5, r5, #1
+ 8000498:	4365      	muls	r5, r4
+ 800049a:	1b7f      	subs	r7, r7, r5
+ 800049c:	17fd      	asrs	r5, r7, #31
+ 800049e:	197f      	adds	r7, r7, r5
+ 80004a0:	406f      	eors	r7, r5
+ 80004a2:	44b9      	add	r9, r7
+ 80004a4:	b418      	push	{r3, r4}
+ 80004a6:	2701      	movs	r7, #1
+ 80004a8:	027f      	lsls	r7, r7, #9
+ 80004aa:	007d      	lsls	r5, r7, #1
+ 80004ac:	197f      	adds	r7, r7, r5
+ 80004ae:	59c7      	ldr	r7, [r0, r7]
+ 80004b0:	b2be      	uxth	r6, r7
+ 80004b2:	0c3f      	lsrs	r7, r7, #16
+ 80004b4:	00f6      	lsls	r6, r6, #3
+ 80004b6:	1876      	adds	r6, r6, r1
+ 80004b8:	232a      	movs	r3, #42	; 0x2a
+ 80004ba:	019c      	lsls	r4, r3, #6
+ 80004bc:	191b      	adds	r3, r3, r4
+ 80004be:	4373      	muls	r3, r6
+ 80004c0:	0e5b      	lsrs	r3, r3, #25
+ 80004c2:	2403      	movs	r4, #3
+ 80004c4:	0324      	lsls	r4, r4, #12
+ 80004c6:	3401      	adds	r4, #1
+ 80004c8:	46a6      	mov	lr, r4
+ 80004ca:	435c      	muls	r4, r3
+ 80004cc:	1b34      	subs	r4, r6, r4
+ 80004ce:	4675      	mov	r5, lr
+ 80004d0:	3d01      	subs	r5, #1
+ 80004d2:	1b2c      	subs	r4, r5, r4
+ 80004d4:	17e4      	asrs	r4, r4, #31
+ 80004d6:	1b1b      	subs	r3, r3, r4
+ 80004d8:	2401      	movs	r4, #1
+ 80004da:	401c      	ands	r4, r3
+ 80004dc:	085d      	lsrs	r5, r3, #1
+ 80004de:	1964      	adds	r4, r4, r5
+ 80004e0:	3b01      	subs	r3, #1
+ 80004e2:	2501      	movs	r5, #1
+ 80004e4:	401d      	ands	r5, r3
+ 80004e6:	085b      	lsrs	r3, r3, #1
+ 80004e8:	195b      	adds	r3, r3, r5
+ 80004ea:	4675      	mov	r5, lr
+ 80004ec:	006d      	lsls	r5, r5, #1
+ 80004ee:	4365      	muls	r5, r4
+ 80004f0:	1b76      	subs	r6, r6, r5
+ 80004f2:	17f5      	asrs	r5, r6, #31
+ 80004f4:	1976      	adds	r6, r6, r5
+ 80004f6:	406e      	eors	r6, r5
+ 80004f8:	4466      	add	r6, ip
+ 80004fa:	2503      	movs	r5, #3
+ 80004fc:	036d      	lsls	r5, r5, #13
+ 80004fe:	3502      	adds	r5, #2
+ 8000500:	3d01      	subs	r5, #1
+ 8000502:	1bae      	subs	r6, r5, r6
+ 8000504:	17f6      	asrs	r6, r6, #31
+ 8000506:	4033      	ands	r3, r6
+ 8000508:	43f5      	mvns	r5, r6
+ 800050a:	402c      	ands	r4, r5
+ 800050c:	4063      	eors	r3, r4
+ 800050e:	425c      	negs	r4, r3
+ 8000510:	46a0      	mov	r8, r4
+ 8000512:	005b      	lsls	r3, r3, #1
+ 8000514:	1b9b      	subs	r3, r3, r6
+ 8000516:	2403      	movs	r4, #3
+ 8000518:	4023      	ands	r3, r4
+ 800051a:	1c19      	adds	r1, r3, #0
+ 800051c:	00ff      	lsls	r7, r7, #3
+ 800051e:	18bf      	adds	r7, r7, r2
+ 8000520:	232a      	movs	r3, #42	; 0x2a
+ 8000522:	019c      	lsls	r4, r3, #6
+ 8000524:	191b      	adds	r3, r3, r4
+ 8000526:	437b      	muls	r3, r7
+ 8000528:	0e5b      	lsrs	r3, r3, #25
+ 800052a:	2403      	movs	r4, #3
+ 800052c:	0324      	lsls	r4, r4, #12
+ 800052e:	3401      	adds	r4, #1
+ 8000530:	46a6      	mov	lr, r4
+ 8000532:	435c      	muls	r4, r3
+ 8000534:	1b3c      	subs	r4, r7, r4
+ 8000536:	4675      	mov	r5, lr
+ 8000538:	3d01      	subs	r5, #1
+ 800053a:	1b2c      	subs	r4, r5, r4
+ 800053c:	17e4      	asrs	r4, r4, #31
+ 800053e:	1b1b      	subs	r3, r3, r4
+ 8000540:	2401      	movs	r4, #1
+ 8000542:	401c      	ands	r4, r3
+ 8000544:	085d      	lsrs	r5, r3, #1
+ 8000546:	1964      	adds	r4, r4, r5
+ 8000548:	3b01      	subs	r3, #1
+ 800054a:	2501      	movs	r5, #1
+ 800054c:	401d      	ands	r5, r3
+ 800054e:	085b      	lsrs	r3, r3, #1
+ 8000550:	195b      	adds	r3, r3, r5
+ 8000552:	4675      	mov	r5, lr
+ 8000554:	006d      	lsls	r5, r5, #1
+ 8000556:	4365      	muls	r5, r4
+ 8000558:	1b7f      	subs	r7, r7, r5
+ 800055a:	17fd      	asrs	r5, r7, #31
+ 800055c:	197f      	adds	r7, r7, r5
+ 800055e:	406f      	eors	r7, r5
+ 8000560:	444f      	add	r7, r9
+ 8000562:	43f5      	mvns	r5, r6
+ 8000564:	2003      	movs	r0, #3
+ 8000566:	0340      	lsls	r0, r0, #13
+ 8000568:	3002      	adds	r0, #2
+ 800056a:	3701      	adds	r7, #1
+ 800056c:	1bc7      	subs	r7, r0, r7
+ 800056e:	17ff      	asrs	r7, r7, #31
+ 8000570:	403b      	ands	r3, r7
+ 8000572:	43f8      	mvns	r0, r7
+ 8000574:	4004      	ands	r4, r0
+ 8000576:	4063      	eors	r3, r4
+ 8000578:	425c      	negs	r4, r3
+ 800057a:	46a1      	mov	r9, r4
+ 800057c:	005b      	lsls	r3, r3, #1
+ 800057e:	1bdb      	subs	r3, r3, r7
+ 8000580:	2403      	movs	r4, #3
+ 8000582:	4023      	ands	r3, r4
+ 8000584:	041b      	lsls	r3, r3, #16
+ 8000586:	430b      	orrs	r3, r1
+ 8000588:	2401      	movs	r4, #1
+ 800058a:	0264      	lsls	r4, r4, #9
+ 800058c:	0062      	lsls	r2, r4, #1
+ 800058e:	18a4      	adds	r4, r4, r2
+ 8000590:	465a      	mov	r2, fp
+ 8000592:	5113      	str	r3, [r2, r4]
+ 8000594:	bc18      	pop	{r3, r4}
+ 8000596:	403b      	ands	r3, r7
+ 8000598:	4004      	ands	r4, r0
+ 800059a:	4063      	eors	r3, r4
+ 800059c:	444b      	add	r3, r9
+ 800059e:	2403      	movs	r4, #3
+ 80005a0:	4023      	ands	r3, r4
+ 80005a2:	0419      	lsls	r1, r3, #16
+ 80005a4:	bc18      	pop	{r3, r4}
+ 80005a6:	4033      	ands	r3, r6
+ 80005a8:	402c      	ands	r4, r5
+ 80005aa:	4063      	eors	r3, r4
+ 80005ac:	4443      	add	r3, r8
+ 80005ae:	2403      	movs	r4, #3
+ 80005b0:	4023      	ands	r3, r4
+ 80005b2:	430b      	orrs	r3, r1
+ 80005b4:	2401      	movs	r4, #1
+ 80005b6:	02a4      	lsls	r4, r4, #10
+ 80005b8:	5113      	str	r3, [r2, r4]
+ 80005ba:	bc18      	pop	{r3, r4}
+ 80005bc:	403b      	ands	r3, r7
+ 80005be:	4004      	ands	r4, r0
+ 80005c0:	4063      	eors	r3, r4
+ 80005c2:	444b      	add	r3, r9
+ 80005c4:	2403      	movs	r4, #3
+ 80005c6:	4023      	ands	r3, r4
+ 80005c8:	0419      	lsls	r1, r3, #16
+ 80005ca:	bc18      	pop	{r3, r4}
+ 80005cc:	4033      	ands	r3, r6
+ 80005ce:	402c      	ands	r4, r5
+ 80005d0:	4063      	eors	r3, r4
+ 80005d2:	4443      	add	r3, r8
+ 80005d4:	2403      	movs	r4, #3
+ 80005d6:	4023      	ands	r3, r4
+ 80005d8:	430b      	orrs	r3, r1
+ 80005da:	2401      	movs	r4, #1
+ 80005dc:	0264      	lsls	r4, r4, #9
+ 80005de:	5113      	str	r3, [r2, r4]
+ 80005e0:	bc18      	pop	{r3, r4}
+ 80005e2:	403b      	ands	r3, r7
+ 80005e4:	4004      	ands	r4, r0
+ 80005e6:	4063      	eors	r3, r4
+ 80005e8:	444b      	add	r3, r9
+ 80005ea:	2403      	movs	r4, #3
+ 80005ec:	4023      	ands	r3, r4
+ 80005ee:	0419      	lsls	r1, r3, #16
+ 80005f0:	bc18      	pop	{r3, r4}
+ 80005f2:	4033      	ands	r3, r6
+ 80005f4:	402c      	ands	r4, r5
+ 80005f6:	4063      	eors	r3, r4
+ 80005f8:	4443      	add	r3, r8
+ 80005fa:	2403      	movs	r4, #3
+ 80005fc:	4023      	ands	r3, r4
+ 80005fe:	430b      	orrs	r3, r1
+ 8000600:	6013      	str	r3, [r2, #0]
+ 8000602:	bc30      	pop	{r4, r5}
+ 8000604:	46a1      	mov	r9, r4
+ 8000606:	46ae      	mov	lr, r5
+ 8000608:	bcf0      	pop	{r4, r5, r6, r7}
+ 800060a:	46a0      	mov	r8, r4
+ 800060c:	46aa      	mov	sl, r5
+ 800060e:	46b3      	mov	fp, r6
+ 8000610:	46bc      	mov	ip, r7
+ 8000612:	bdf0      	pop	{r4, r5, r6, r7, pc}
+
+08000614 <asm_8bits_key>:
+ 8000614:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 8000616:	4644      	mov	r4, r8
+ 8000618:	4655      	mov	r5, sl
+ 800061a:	465e      	mov	r6, fp
+ 800061c:	4667      	mov	r7, ip
+ 800061e:	b490      	push	{r4, r7}
+ 8000620:	18c9      	adds	r1, r1, r3
+ 8000622:	18d2      	adds	r2, r2, r3
+ 8000624:	2303      	movs	r3, #3
+ 8000626:	025b      	lsls	r3, r3, #9
+ 8000628:	58d4      	ldr	r4, [r2, r3]
+ 800062a:	b2a5      	uxth	r5, r4
+ 800062c:	0c24      	lsrs	r4, r4, #16
+ 800062e:	6816      	ldr	r6, [r2, #0]
+ 8000630:	b2b7      	uxth	r7, r6
+ 8000632:	0c36      	lsrs	r6, r6, #16
+ 8000634:	0076      	lsls	r6, r6, #1
+ 8000636:	007f      	lsls	r7, r7, #1
+ 8000638:	1936      	adds	r6, r6, r4
+ 800063a:	197f      	adds	r7, r7, r5
+ 800063c:	4643      	mov	r3, r8
+ 800063e:	091b      	lsrs	r3, r3, #4
+ 8000640:	435e      	muls	r6, r3
+ 8000642:	435f      	muls	r7, r3
+ 8000644:	680c      	ldr	r4, [r1, #0]
+ 8000646:	b2a5      	uxth	r5, r4
+ 8000648:	0c24      	lsrs	r4, r4, #16
+ 800064a:	00e4      	lsls	r4, r4, #3
+ 800064c:	00ed      	lsls	r5, r5, #3
+ 800064e:	4444      	add	r4, r8
+ 8000650:	4445      	add	r5, r8
+ 8000652:	1ba4      	subs	r4, r4, r6
+ 8000654:	1bed      	subs	r5, r5, r7
+ 8000656:	4693      	mov	fp, r2
+ 8000658:	222a      	movs	r2, #42	; 0x2a
+ 800065a:	0193      	lsls	r3, r2, #6
+ 800065c:	18d2      	adds	r2, r2, r3
+ 800065e:	2303      	movs	r3, #3
+ 8000660:	031b      	lsls	r3, r3, #12
+ 8000662:	3301      	adds	r3, #1
+ 8000664:	00de      	lsls	r6, r3, #3
+ 8000666:	009f      	lsls	r7, r3, #2
+ 8000668:	4362      	muls	r2, r4
+ 800066a:	0ed3      	lsrs	r3, r2, #27
+ 800066c:	1c3a      	adds	r2, r7, #0
+ 800066e:	435a      	muls	r2, r3
+ 8000670:	1aa2      	subs	r2, r4, r2
+ 8000672:	1aba      	subs	r2, r7, r2
+ 8000674:	3a01      	subs	r2, #1
+ 8000676:	17d2      	asrs	r2, r2, #31
+ 8000678:	1a9b      	subs	r3, r3, r2
+ 800067a:	2201      	movs	r2, #1
+ 800067c:	401a      	ands	r2, r3
+ 800067e:	085b      	lsrs	r3, r3, #1
+ 8000680:	189b      	adds	r3, r3, r2
+ 8000682:	4373      	muls	r3, r6
+ 8000684:	1b1c      	subs	r4, r3, r4
+ 8000686:	17e2      	asrs	r2, r4, #31
+ 8000688:	18a4      	adds	r4, r4, r2
+ 800068a:	4054      	eors	r4, r2
+ 800068c:	46a2      	mov	sl, r4
+ 800068e:	222a      	movs	r2, #42	; 0x2a
+ 8000690:	0193      	lsls	r3, r2, #6
+ 8000692:	18d2      	adds	r2, r2, r3
+ 8000694:	2303      	movs	r3, #3
+ 8000696:	031b      	lsls	r3, r3, #12
+ 8000698:	3301      	adds	r3, #1
+ 800069a:	00de      	lsls	r6, r3, #3
+ 800069c:	009f      	lsls	r7, r3, #2
+ 800069e:	436a      	muls	r2, r5
+ 80006a0:	0ed3      	lsrs	r3, r2, #27
+ 80006a2:	1c3a      	adds	r2, r7, #0
+ 80006a4:	435a      	muls	r2, r3
+ 80006a6:	1aaa      	subs	r2, r5, r2
+ 80006a8:	1aba      	subs	r2, r7, r2
+ 80006aa:	3a01      	subs	r2, #1
+ 80006ac:	17d2      	asrs	r2, r2, #31
+ 80006ae:	1a9b      	subs	r3, r3, r2
+ 80006b0:	2201      	movs	r2, #1
+ 80006b2:	401a      	ands	r2, r3
+ 80006b4:	085b      	lsrs	r3, r3, #1
+ 80006b6:	189b      	adds	r3, r3, r2
+ 80006b8:	4373      	muls	r3, r6
+ 80006ba:	1b5d      	subs	r5, r3, r5
+ 80006bc:	17ea      	asrs	r2, r5, #31
+ 80006be:	18ad      	adds	r5, r5, r2
+ 80006c0:	4055      	eors	r5, r2
+ 80006c2:	46ac      	mov	ip, r5
+ 80006c4:	465a      	mov	r2, fp
+ 80006c6:	2303      	movs	r3, #3
+ 80006c8:	025b      	lsls	r3, r3, #9
+ 80006ca:	58d4      	ldr	r4, [r2, r3]
+ 80006cc:	b2a5      	uxth	r5, r4
+ 80006ce:	0c24      	lsrs	r4, r4, #16
+ 80006d0:	2301      	movs	r3, #1
+ 80006d2:	025b      	lsls	r3, r3, #9
+ 80006d4:	58d6      	ldr	r6, [r2, r3]
+ 80006d6:	b2b7      	uxth	r7, r6
+ 80006d8:	0c36      	lsrs	r6, r6, #16
+ 80006da:	0076      	lsls	r6, r6, #1
+ 80006dc:	007f      	lsls	r7, r7, #1
+ 80006de:	1936      	adds	r6, r6, r4
+ 80006e0:	197f      	adds	r7, r7, r5
+ 80006e2:	1c1c      	adds	r4, r3, #0
+ 80006e4:	4643      	mov	r3, r8
+ 80006e6:	091b      	lsrs	r3, r3, #4
+ 80006e8:	435e      	muls	r6, r3
+ 80006ea:	435f      	muls	r7, r3
+ 80006ec:	590c      	ldr	r4, [r1, r4]
+ 80006ee:	b2a5      	uxth	r5, r4
+ 80006f0:	0c24      	lsrs	r4, r4, #16
+ 80006f2:	00e4      	lsls	r4, r4, #3
+ 80006f4:	00ed      	lsls	r5, r5, #3
+ 80006f6:	4444      	add	r4, r8
+ 80006f8:	4445      	add	r5, r8
+ 80006fa:	1ba4      	subs	r4, r4, r6
+ 80006fc:	1bed      	subs	r5, r5, r7
+ 80006fe:	4693      	mov	fp, r2
+ 8000700:	222a      	movs	r2, #42	; 0x2a
+ 8000702:	0193      	lsls	r3, r2, #6
+ 8000704:	18d2      	adds	r2, r2, r3
+ 8000706:	2303      	movs	r3, #3
+ 8000708:	031b      	lsls	r3, r3, #12
+ 800070a:	3301      	adds	r3, #1
+ 800070c:	00de      	lsls	r6, r3, #3
+ 800070e:	009f      	lsls	r7, r3, #2
+ 8000710:	4362      	muls	r2, r4
+ 8000712:	0ed3      	lsrs	r3, r2, #27
+ 8000714:	1c3a      	adds	r2, r7, #0
+ 8000716:	435a      	muls	r2, r3
+ 8000718:	1aa2      	subs	r2, r4, r2
+ 800071a:	1aba      	subs	r2, r7, r2
+ 800071c:	3a01      	subs	r2, #1
+ 800071e:	17d2      	asrs	r2, r2, #31
+ 8000720:	1a9b      	subs	r3, r3, r2
+ 8000722:	2201      	movs	r2, #1
+ 8000724:	401a      	ands	r2, r3
+ 8000726:	085b      	lsrs	r3, r3, #1
+ 8000728:	189b      	adds	r3, r3, r2
+ 800072a:	4373      	muls	r3, r6
+ 800072c:	1b1c      	subs	r4, r3, r4
+ 800072e:	17e2      	asrs	r2, r4, #31
+ 8000730:	18a4      	adds	r4, r4, r2
+ 8000732:	4054      	eors	r4, r2
+ 8000734:	46a2      	mov	sl, r4
+ 8000736:	222a      	movs	r2, #42	; 0x2a
+ 8000738:	0193      	lsls	r3, r2, #6
+ 800073a:	18d2      	adds	r2, r2, r3
+ 800073c:	2303      	movs	r3, #3
+ 800073e:	031b      	lsls	r3, r3, #12
+ 8000740:	3301      	adds	r3, #1
+ 8000742:	00de      	lsls	r6, r3, #3
+ 8000744:	009f      	lsls	r7, r3, #2
+ 8000746:	436a      	muls	r2, r5
+ 8000748:	0ed3      	lsrs	r3, r2, #27
+ 800074a:	1c3a      	adds	r2, r7, #0
+ 800074c:	435a      	muls	r2, r3
+ 800074e:	1aaa      	subs	r2, r5, r2
+ 8000750:	1aba      	subs	r2, r7, r2
+ 8000752:	3a01      	subs	r2, #1
+ 8000754:	17d2      	asrs	r2, r2, #31
+ 8000756:	1a9b      	subs	r3, r3, r2
+ 8000758:	2201      	movs	r2, #1
+ 800075a:	401a      	ands	r2, r3
+ 800075c:	085b      	lsrs	r3, r3, #1
+ 800075e:	189b      	adds	r3, r3, r2
+ 8000760:	4373      	muls	r3, r6
+ 8000762:	1b5d      	subs	r5, r3, r5
+ 8000764:	17ea      	asrs	r2, r5, #31
+ 8000766:	18ad      	adds	r5, r5, r2
+ 8000768:	4055      	eors	r5, r2
+ 800076a:	46ac      	mov	ip, r5
+ 800076c:	465a      	mov	r2, fp
+ 800076e:	2303      	movs	r3, #3
+ 8000770:	025b      	lsls	r3, r3, #9
+ 8000772:	58d4      	ldr	r4, [r2, r3]
+ 8000774:	b2a5      	uxth	r5, r4
+ 8000776:	0c24      	lsrs	r4, r4, #16
+ 8000778:	2301      	movs	r3, #1
+ 800077a:	029b      	lsls	r3, r3, #10
+ 800077c:	58d6      	ldr	r6, [r2, r3]
+ 800077e:	b2b7      	uxth	r7, r6
+ 8000780:	0c36      	lsrs	r6, r6, #16
+ 8000782:	0076      	lsls	r6, r6, #1
+ 8000784:	007f      	lsls	r7, r7, #1
+ 8000786:	1936      	adds	r6, r6, r4
+ 8000788:	197f      	adds	r7, r7, r5
+ 800078a:	1c1c      	adds	r4, r3, #0
+ 800078c:	4643      	mov	r3, r8
+ 800078e:	091b      	lsrs	r3, r3, #4
+ 8000790:	435e      	muls	r6, r3
+ 8000792:	435f      	muls	r7, r3
+ 8000794:	590c      	ldr	r4, [r1, r4]
+ 8000796:	b2a5      	uxth	r5, r4
+ 8000798:	0c24      	lsrs	r4, r4, #16
+ 800079a:	00e4      	lsls	r4, r4, #3
+ 800079c:	00ed      	lsls	r5, r5, #3
+ 800079e:	4444      	add	r4, r8
+ 80007a0:	4445      	add	r5, r8
+ 80007a2:	1ba4      	subs	r4, r4, r6
+ 80007a4:	1bed      	subs	r5, r5, r7
+ 80007a6:	4693      	mov	fp, r2
+ 80007a8:	222a      	movs	r2, #42	; 0x2a
+ 80007aa:	0193      	lsls	r3, r2, #6
+ 80007ac:	18d2      	adds	r2, r2, r3
+ 80007ae:	2303      	movs	r3, #3
+ 80007b0:	031b      	lsls	r3, r3, #12
+ 80007b2:	3301      	adds	r3, #1
+ 80007b4:	00de      	lsls	r6, r3, #3
+ 80007b6:	009f      	lsls	r7, r3, #2
+ 80007b8:	4362      	muls	r2, r4
+ 80007ba:	0ed3      	lsrs	r3, r2, #27
+ 80007bc:	1c3a      	adds	r2, r7, #0
+ 80007be:	435a      	muls	r2, r3
+ 80007c0:	1aa2      	subs	r2, r4, r2
+ 80007c2:	1aba      	subs	r2, r7, r2
+ 80007c4:	3a01      	subs	r2, #1
+ 80007c6:	17d2      	asrs	r2, r2, #31
+ 80007c8:	1a9b      	subs	r3, r3, r2
+ 80007ca:	2201      	movs	r2, #1
+ 80007cc:	401a      	ands	r2, r3
+ 80007ce:	085b      	lsrs	r3, r3, #1
+ 80007d0:	189b      	adds	r3, r3, r2
+ 80007d2:	4373      	muls	r3, r6
+ 80007d4:	1b1c      	subs	r4, r3, r4
+ 80007d6:	17e2      	asrs	r2, r4, #31
+ 80007d8:	18a4      	adds	r4, r4, r2
+ 80007da:	4054      	eors	r4, r2
+ 80007dc:	44a2      	add	sl, r4
+ 80007de:	222a      	movs	r2, #42	; 0x2a
+ 80007e0:	0193      	lsls	r3, r2, #6
+ 80007e2:	18d2      	adds	r2, r2, r3
+ 80007e4:	2303      	movs	r3, #3
+ 80007e6:	031b      	lsls	r3, r3, #12
+ 80007e8:	3301      	adds	r3, #1
+ 80007ea:	00de      	lsls	r6, r3, #3
+ 80007ec:	009f      	lsls	r7, r3, #2
+ 80007ee:	436a      	muls	r2, r5
+ 80007f0:	0ed3      	lsrs	r3, r2, #27
+ 80007f2:	1c3a      	adds	r2, r7, #0
+ 80007f4:	435a      	muls	r2, r3
+ 80007f6:	1aaa      	subs	r2, r5, r2
+ 80007f8:	1aba      	subs	r2, r7, r2
+ 80007fa:	3a01      	subs	r2, #1
+ 80007fc:	17d2      	asrs	r2, r2, #31
+ 80007fe:	1a9b      	subs	r3, r3, r2
+ 8000800:	2201      	movs	r2, #1
+ 8000802:	401a      	ands	r2, r3
+ 8000804:	085b      	lsrs	r3, r3, #1
+ 8000806:	189b      	adds	r3, r3, r2
+ 8000808:	4373      	muls	r3, r6
+ 800080a:	1b5d      	subs	r5, r3, r5
+ 800080c:	17ea      	asrs	r2, r5, #31
+ 800080e:	18ad      	adds	r5, r5, r2
+ 8000810:	4055      	eors	r5, r2
+ 8000812:	44ac      	add	ip, r5
+ 8000814:	465a      	mov	r2, fp
+ 8000816:	2303      	movs	r3, #3
+ 8000818:	025b      	lsls	r3, r3, #9
+ 800081a:	58d6      	ldr	r6, [r2, r3]
+ 800081c:	b2b7      	uxth	r7, r6
+ 800081e:	0c36      	lsrs	r6, r6, #16
+ 8000820:	4644      	mov	r4, r8
+ 8000822:	0924      	lsrs	r4, r4, #4
+ 8000824:	4366      	muls	r6, r4
+ 8000826:	4367      	muls	r7, r4
+ 8000828:	58cc      	ldr	r4, [r1, r3]
+ 800082a:	b2a5      	uxth	r5, r4
+ 800082c:	0c24      	lsrs	r4, r4, #16
+ 800082e:	00e4      	lsls	r4, r4, #3
+ 8000830:	00ed      	lsls	r5, r5, #3
+ 8000832:	4444      	add	r4, r8
+ 8000834:	4445      	add	r5, r8
+ 8000836:	1ba4      	subs	r4, r4, r6
+ 8000838:	1bed      	subs	r5, r5, r7
+ 800083a:	4693      	mov	fp, r2
+ 800083c:	222a      	movs	r2, #42	; 0x2a
+ 800083e:	0193      	lsls	r3, r2, #6
+ 8000840:	18d2      	adds	r2, r2, r3
+ 8000842:	2303      	movs	r3, #3
+ 8000844:	031b      	lsls	r3, r3, #12
+ 8000846:	3301      	adds	r3, #1
+ 8000848:	00de      	lsls	r6, r3, #3
+ 800084a:	009f      	lsls	r7, r3, #2
+ 800084c:	4362      	muls	r2, r4
+ 800084e:	0ed3      	lsrs	r3, r2, #27
+ 8000850:	1c3a      	adds	r2, r7, #0
+ 8000852:	435a      	muls	r2, r3
+ 8000854:	1aa2      	subs	r2, r4, r2
+ 8000856:	1aba      	subs	r2, r7, r2
+ 8000858:	3a01      	subs	r2, #1
+ 800085a:	17d2      	asrs	r2, r2, #31
+ 800085c:	1a9b      	subs	r3, r3, r2
+ 800085e:	2201      	movs	r2, #1
+ 8000860:	401a      	ands	r2, r3
+ 8000862:	085b      	lsrs	r3, r3, #1
+ 8000864:	189b      	adds	r3, r3, r2
+ 8000866:	4373      	muls	r3, r6
+ 8000868:	1b1c      	subs	r4, r3, r4
+ 800086a:	17e2      	asrs	r2, r4, #31
+ 800086c:	18a4      	adds	r4, r4, r2
+ 800086e:	4054      	eors	r4, r2
+ 8000870:	44a2      	add	sl, r4
+ 8000872:	222a      	movs	r2, #42	; 0x2a
+ 8000874:	0193      	lsls	r3, r2, #6
+ 8000876:	18d2      	adds	r2, r2, r3
+ 8000878:	2303      	movs	r3, #3
+ 800087a:	031b      	lsls	r3, r3, #12
+ 800087c:	3301      	adds	r3, #1
+ 800087e:	00de      	lsls	r6, r3, #3
+ 8000880:	009f      	lsls	r7, r3, #2
+ 8000882:	436a      	muls	r2, r5
+ 8000884:	0ed3      	lsrs	r3, r2, #27
+ 8000886:	1c3a      	adds	r2, r7, #0
+ 8000888:	435a      	muls	r2, r3
+ 800088a:	1aaa      	subs	r2, r5, r2
+ 800088c:	1aba      	subs	r2, r7, r2
+ 800088e:	3a01      	subs	r2, #1
+ 8000890:	17d2      	asrs	r2, r2, #31
+ 8000892:	1a9b      	subs	r3, r3, r2
+ 8000894:	2201      	movs	r2, #1
+ 8000896:	401a      	ands	r2, r3
+ 8000898:	085b      	lsrs	r3, r3, #1
+ 800089a:	189b      	adds	r3, r3, r2
+ 800089c:	4373      	muls	r3, r6
+ 800089e:	1b5d      	subs	r5, r3, r5
+ 80008a0:	17ea      	asrs	r2, r5, #31
+ 80008a2:	18ad      	adds	r5, r5, r2
+ 80008a4:	4055      	eors	r5, r2
+ 80008a6:	44ac      	add	ip, r5
+ 80008a8:	465a      	mov	r2, fp
+ 80008aa:	4643      	mov	r3, r8
+ 80008ac:	085b      	lsrs	r3, r3, #1
+ 80008ae:	4654      	mov	r4, sl
+ 80008b0:	4665      	mov	r5, ip
+ 80008b2:	1ae4      	subs	r4, r4, r3
+ 80008b4:	1aed      	subs	r5, r5, r3
+ 80008b6:	0fe4      	lsrs	r4, r4, #31
+ 80008b8:	0fed      	lsrs	r5, r5, #31
+ 80008ba:	2301      	movs	r3, #1
+ 80008bc:	401c      	ands	r4, r3
+ 80008be:	409c      	lsls	r4, r3
+ 80008c0:	401d      	ands	r5, r3
+ 80008c2:	4325      	orrs	r5, r4
+ 80008c4:	b420      	push	{r5}
+ 80008c6:	3104      	adds	r1, #4
+ 80008c8:	3204      	adds	r2, #4
+ 80008ca:	2303      	movs	r3, #3
+ 80008cc:	025b      	lsls	r3, r3, #9
+ 80008ce:	58d4      	ldr	r4, [r2, r3]
+ 80008d0:	b2a5      	uxth	r5, r4
+ 80008d2:	0c24      	lsrs	r4, r4, #16
+ 80008d4:	6816      	ldr	r6, [r2, #0]
+ 80008d6:	b2b7      	uxth	r7, r6
+ 80008d8:	0c36      	lsrs	r6, r6, #16
+ 80008da:	0076      	lsls	r6, r6, #1
+ 80008dc:	007f      	lsls	r7, r7, #1
+ 80008de:	1936      	adds	r6, r6, r4
+ 80008e0:	197f      	adds	r7, r7, r5
+ 80008e2:	4643      	mov	r3, r8
+ 80008e4:	091b      	lsrs	r3, r3, #4
+ 80008e6:	435e      	muls	r6, r3
+ 80008e8:	435f      	muls	r7, r3
+ 80008ea:	680c      	ldr	r4, [r1, #0]
+ 80008ec:	b2a5      	uxth	r5, r4
+ 80008ee:	0c24      	lsrs	r4, r4, #16
+ 80008f0:	00e4      	lsls	r4, r4, #3
+ 80008f2:	00ed      	lsls	r5, r5, #3
+ 80008f4:	4444      	add	r4, r8
+ 80008f6:	4445      	add	r5, r8
+ 80008f8:	1ba4      	subs	r4, r4, r6
+ 80008fa:	1bed      	subs	r5, r5, r7
+ 80008fc:	4693      	mov	fp, r2
+ 80008fe:	222a      	movs	r2, #42	; 0x2a
+ 8000900:	0193      	lsls	r3, r2, #6
+ 8000902:	18d2      	adds	r2, r2, r3
+ 8000904:	2303      	movs	r3, #3
+ 8000906:	031b      	lsls	r3, r3, #12
+ 8000908:	3301      	adds	r3, #1
+ 800090a:	00de      	lsls	r6, r3, #3
+ 800090c:	009f      	lsls	r7, r3, #2
+ 800090e:	4362      	muls	r2, r4
+ 8000910:	0ed3      	lsrs	r3, r2, #27
+ 8000912:	1c3a      	adds	r2, r7, #0
+ 8000914:	435a      	muls	r2, r3
+ 8000916:	1aa2      	subs	r2, r4, r2
+ 8000918:	1aba      	subs	r2, r7, r2
+ 800091a:	3a01      	subs	r2, #1
+ 800091c:	17d2      	asrs	r2, r2, #31
+ 800091e:	1a9b      	subs	r3, r3, r2
+ 8000920:	2201      	movs	r2, #1
+ 8000922:	401a      	ands	r2, r3
+ 8000924:	085b      	lsrs	r3, r3, #1
+ 8000926:	189b      	adds	r3, r3, r2
+ 8000928:	4373      	muls	r3, r6
+ 800092a:	1b1c      	subs	r4, r3, r4
+ 800092c:	17e2      	asrs	r2, r4, #31
+ 800092e:	18a4      	adds	r4, r4, r2
+ 8000930:	4054      	eors	r4, r2
+ 8000932:	46a2      	mov	sl, r4
+ 8000934:	222a      	movs	r2, #42	; 0x2a
+ 8000936:	0193      	lsls	r3, r2, #6
+ 8000938:	18d2      	adds	r2, r2, r3
+ 800093a:	2303      	movs	r3, #3
+ 800093c:	031b      	lsls	r3, r3, #12
+ 800093e:	3301      	adds	r3, #1
+ 8000940:	00de      	lsls	r6, r3, #3
+ 8000942:	009f      	lsls	r7, r3, #2
+ 8000944:	436a      	muls	r2, r5
+ 8000946:	0ed3      	lsrs	r3, r2, #27
+ 8000948:	1c3a      	adds	r2, r7, #0
+ 800094a:	435a      	muls	r2, r3
+ 800094c:	1aaa      	subs	r2, r5, r2
+ 800094e:	1aba      	subs	r2, r7, r2
+ 8000950:	3a01      	subs	r2, #1
+ 8000952:	17d2      	asrs	r2, r2, #31
+ 8000954:	1a9b      	subs	r3, r3, r2
+ 8000956:	2201      	movs	r2, #1
+ 8000958:	401a      	ands	r2, r3
+ 800095a:	085b      	lsrs	r3, r3, #1
+ 800095c:	189b      	adds	r3, r3, r2
+ 800095e:	4373      	muls	r3, r6
+ 8000960:	1b5d      	subs	r5, r3, r5
+ 8000962:	17ea      	asrs	r2, r5, #31
+ 8000964:	18ad      	adds	r5, r5, r2
+ 8000966:	4055      	eors	r5, r2
+ 8000968:	46ac      	mov	ip, r5
+ 800096a:	465a      	mov	r2, fp
+ 800096c:	2303      	movs	r3, #3
+ 800096e:	025b      	lsls	r3, r3, #9
+ 8000970:	58d4      	ldr	r4, [r2, r3]
+ 8000972:	b2a5      	uxth	r5, r4
+ 8000974:	0c24      	lsrs	r4, r4, #16
+ 8000976:	2301      	movs	r3, #1
+ 8000978:	025b      	lsls	r3, r3, #9
+ 800097a:	58d6      	ldr	r6, [r2, r3]
+ 800097c:	b2b7      	uxth	r7, r6
+ 800097e:	0c36      	lsrs	r6, r6, #16
+ 8000980:	0076      	lsls	r6, r6, #1
+ 8000982:	007f      	lsls	r7, r7, #1
+ 8000984:	1936      	adds	r6, r6, r4
+ 8000986:	197f      	adds	r7, r7, r5
+ 8000988:	1c1c      	adds	r4, r3, #0
+ 800098a:	4643      	mov	r3, r8
+ 800098c:	091b      	lsrs	r3, r3, #4
+ 800098e:	435e      	muls	r6, r3
+ 8000990:	435f      	muls	r7, r3
+ 8000992:	590c      	ldr	r4, [r1, r4]
+ 8000994:	b2a5      	uxth	r5, r4
+ 8000996:	0c24      	lsrs	r4, r4, #16
+ 8000998:	00e4      	lsls	r4, r4, #3
+ 800099a:	00ed      	lsls	r5, r5, #3
+ 800099c:	4444      	add	r4, r8
+ 800099e:	4445      	add	r5, r8
+ 80009a0:	1ba4      	subs	r4, r4, r6
+ 80009a2:	1bed      	subs	r5, r5, r7
+ 80009a4:	4693      	mov	fp, r2
+ 80009a6:	222a      	movs	r2, #42	; 0x2a
+ 80009a8:	0193      	lsls	r3, r2, #6
+ 80009aa:	18d2      	adds	r2, r2, r3
+ 80009ac:	2303      	movs	r3, #3
+ 80009ae:	031b      	lsls	r3, r3, #12
+ 80009b0:	3301      	adds	r3, #1
+ 80009b2:	00de      	lsls	r6, r3, #3
+ 80009b4:	009f      	lsls	r7, r3, #2
+ 80009b6:	4362      	muls	r2, r4
+ 80009b8:	0ed3      	lsrs	r3, r2, #27
+ 80009ba:	1c3a      	adds	r2, r7, #0
+ 80009bc:	435a      	muls	r2, r3
+ 80009be:	1aa2      	subs	r2, r4, r2
+ 80009c0:	1aba      	subs	r2, r7, r2
+ 80009c2:	3a01      	subs	r2, #1
+ 80009c4:	17d2      	asrs	r2, r2, #31
+ 80009c6:	1a9b      	subs	r3, r3, r2
+ 80009c8:	2201      	movs	r2, #1
+ 80009ca:	401a      	ands	r2, r3
+ 80009cc:	085b      	lsrs	r3, r3, #1
+ 80009ce:	189b      	adds	r3, r3, r2
+ 80009d0:	4373      	muls	r3, r6
+ 80009d2:	1b1c      	subs	r4, r3, r4
+ 80009d4:	17e2      	asrs	r2, r4, #31
+ 80009d6:	18a4      	adds	r4, r4, r2
+ 80009d8:	4054      	eors	r4, r2
+ 80009da:	46a2      	mov	sl, r4
+ 80009dc:	222a      	movs	r2, #42	; 0x2a
+ 80009de:	0193      	lsls	r3, r2, #6
+ 80009e0:	18d2      	adds	r2, r2, r3
+ 80009e2:	2303      	movs	r3, #3
+ 80009e4:	031b      	lsls	r3, r3, #12
+ 80009e6:	3301      	adds	r3, #1
+ 80009e8:	00de      	lsls	r6, r3, #3
+ 80009ea:	009f      	lsls	r7, r3, #2
+ 80009ec:	436a      	muls	r2, r5
+ 80009ee:	0ed3      	lsrs	r3, r2, #27
+ 80009f0:	1c3a      	adds	r2, r7, #0
+ 80009f2:	435a      	muls	r2, r3
+ 80009f4:	1aaa      	subs	r2, r5, r2
+ 80009f6:	1aba      	subs	r2, r7, r2
+ 80009f8:	3a01      	subs	r2, #1
+ 80009fa:	17d2      	asrs	r2, r2, #31
+ 80009fc:	1a9b      	subs	r3, r3, r2
+ 80009fe:	2201      	movs	r2, #1
+ 8000a00:	401a      	ands	r2, r3
+ 8000a02:	085b      	lsrs	r3, r3, #1
+ 8000a04:	189b      	adds	r3, r3, r2
+ 8000a06:	4373      	muls	r3, r6
+ 8000a08:	1b5d      	subs	r5, r3, r5
+ 8000a0a:	17ea      	asrs	r2, r5, #31
+ 8000a0c:	18ad      	adds	r5, r5, r2
+ 8000a0e:	4055      	eors	r5, r2
+ 8000a10:	46ac      	mov	ip, r5
+ 8000a12:	465a      	mov	r2, fp
+ 8000a14:	2303      	movs	r3, #3
+ 8000a16:	025b      	lsls	r3, r3, #9
+ 8000a18:	58d4      	ldr	r4, [r2, r3]
+ 8000a1a:	b2a5      	uxth	r5, r4
+ 8000a1c:	0c24      	lsrs	r4, r4, #16
+ 8000a1e:	2301      	movs	r3, #1
+ 8000a20:	029b      	lsls	r3, r3, #10
+ 8000a22:	58d6      	ldr	r6, [r2, r3]
+ 8000a24:	b2b7      	uxth	r7, r6
+ 8000a26:	0c36      	lsrs	r6, r6, #16
+ 8000a28:	0076      	lsls	r6, r6, #1
+ 8000a2a:	007f      	lsls	r7, r7, #1
+ 8000a2c:	1936      	adds	r6, r6, r4
+ 8000a2e:	197f      	adds	r7, r7, r5
+ 8000a30:	1c1c      	adds	r4, r3, #0
+ 8000a32:	4643      	mov	r3, r8
+ 8000a34:	091b      	lsrs	r3, r3, #4
+ 8000a36:	435e      	muls	r6, r3
+ 8000a38:	435f      	muls	r7, r3
+ 8000a3a:	590c      	ldr	r4, [r1, r4]
+ 8000a3c:	b2a5      	uxth	r5, r4
+ 8000a3e:	0c24      	lsrs	r4, r4, #16
+ 8000a40:	00e4      	lsls	r4, r4, #3
+ 8000a42:	00ed      	lsls	r5, r5, #3
+ 8000a44:	4444      	add	r4, r8
+ 8000a46:	4445      	add	r5, r8
+ 8000a48:	1ba4      	subs	r4, r4, r6
+ 8000a4a:	1bed      	subs	r5, r5, r7
+ 8000a4c:	4693      	mov	fp, r2
+ 8000a4e:	222a      	movs	r2, #42	; 0x2a
+ 8000a50:	0193      	lsls	r3, r2, #6
+ 8000a52:	18d2      	adds	r2, r2, r3
+ 8000a54:	2303      	movs	r3, #3
+ 8000a56:	031b      	lsls	r3, r3, #12
+ 8000a58:	3301      	adds	r3, #1
+ 8000a5a:	00de      	lsls	r6, r3, #3
+ 8000a5c:	009f      	lsls	r7, r3, #2
+ 8000a5e:	4362      	muls	r2, r4
+ 8000a60:	0ed3      	lsrs	r3, r2, #27
+ 8000a62:	1c3a      	adds	r2, r7, #0
+ 8000a64:	435a      	muls	r2, r3
+ 8000a66:	1aa2      	subs	r2, r4, r2
+ 8000a68:	1aba      	subs	r2, r7, r2
+ 8000a6a:	3a01      	subs	r2, #1
+ 8000a6c:	17d2      	asrs	r2, r2, #31
+ 8000a6e:	1a9b      	subs	r3, r3, r2
+ 8000a70:	2201      	movs	r2, #1
+ 8000a72:	401a      	ands	r2, r3
+ 8000a74:	085b      	lsrs	r3, r3, #1
+ 8000a76:	189b      	adds	r3, r3, r2
+ 8000a78:	4373      	muls	r3, r6
+ 8000a7a:	1b1c      	subs	r4, r3, r4
+ 8000a7c:	17e2      	asrs	r2, r4, #31
+ 8000a7e:	18a4      	adds	r4, r4, r2
+ 8000a80:	4054      	eors	r4, r2
+ 8000a82:	44a2      	add	sl, r4
+ 8000a84:	222a      	movs	r2, #42	; 0x2a
+ 8000a86:	0193      	lsls	r3, r2, #6
+ 8000a88:	18d2      	adds	r2, r2, r3
+ 8000a8a:	2303      	movs	r3, #3
+ 8000a8c:	031b      	lsls	r3, r3, #12
+ 8000a8e:	3301      	adds	r3, #1
+ 8000a90:	00de      	lsls	r6, r3, #3
+ 8000a92:	009f      	lsls	r7, r3, #2
+ 8000a94:	436a      	muls	r2, r5
+ 8000a96:	0ed3      	lsrs	r3, r2, #27
+ 8000a98:	1c3a      	adds	r2, r7, #0
+ 8000a9a:	435a      	muls	r2, r3
+ 8000a9c:	1aaa      	subs	r2, r5, r2
+ 8000a9e:	1aba      	subs	r2, r7, r2
+ 8000aa0:	3a01      	subs	r2, #1
+ 8000aa2:	17d2      	asrs	r2, r2, #31
+ 8000aa4:	1a9b      	subs	r3, r3, r2
+ 8000aa6:	2201      	movs	r2, #1
+ 8000aa8:	401a      	ands	r2, r3
+ 8000aaa:	085b      	lsrs	r3, r3, #1
+ 8000aac:	189b      	adds	r3, r3, r2
+ 8000aae:	4373      	muls	r3, r6
+ 8000ab0:	1b5d      	subs	r5, r3, r5
+ 8000ab2:	17ea      	asrs	r2, r5, #31
+ 8000ab4:	18ad      	adds	r5, r5, r2
+ 8000ab6:	4055      	eors	r5, r2
+ 8000ab8:	44ac      	add	ip, r5
+ 8000aba:	465a      	mov	r2, fp
+ 8000abc:	2303      	movs	r3, #3
+ 8000abe:	025b      	lsls	r3, r3, #9
+ 8000ac0:	58d6      	ldr	r6, [r2, r3]
+ 8000ac2:	b2b7      	uxth	r7, r6
+ 8000ac4:	0c36      	lsrs	r6, r6, #16
+ 8000ac6:	4644      	mov	r4, r8
+ 8000ac8:	0924      	lsrs	r4, r4, #4
+ 8000aca:	4366      	muls	r6, r4
+ 8000acc:	4367      	muls	r7, r4
+ 8000ace:	58cc      	ldr	r4, [r1, r3]
+ 8000ad0:	b2a5      	uxth	r5, r4
+ 8000ad2:	0c24      	lsrs	r4, r4, #16
+ 8000ad4:	00e4      	lsls	r4, r4, #3
+ 8000ad6:	00ed      	lsls	r5, r5, #3
+ 8000ad8:	4444      	add	r4, r8
+ 8000ada:	4445      	add	r5, r8
+ 8000adc:	1ba4      	subs	r4, r4, r6
+ 8000ade:	1bed      	subs	r5, r5, r7
+ 8000ae0:	4693      	mov	fp, r2
+ 8000ae2:	222a      	movs	r2, #42	; 0x2a
+ 8000ae4:	0193      	lsls	r3, r2, #6
+ 8000ae6:	18d2      	adds	r2, r2, r3
+ 8000ae8:	2303      	movs	r3, #3
+ 8000aea:	031b      	lsls	r3, r3, #12
+ 8000aec:	3301      	adds	r3, #1
+ 8000aee:	00de      	lsls	r6, r3, #3
+ 8000af0:	009f      	lsls	r7, r3, #2
+ 8000af2:	4362      	muls	r2, r4
+ 8000af4:	0ed3      	lsrs	r3, r2, #27
+ 8000af6:	1c3a      	adds	r2, r7, #0
+ 8000af8:	435a      	muls	r2, r3
+ 8000afa:	1aa2      	subs	r2, r4, r2
+ 8000afc:	1aba      	subs	r2, r7, r2
+ 8000afe:	3a01      	subs	r2, #1
+ 8000b00:	17d2      	asrs	r2, r2, #31
+ 8000b02:	1a9b      	subs	r3, r3, r2
+ 8000b04:	2201      	movs	r2, #1
+ 8000b06:	401a      	ands	r2, r3
+ 8000b08:	085b      	lsrs	r3, r3, #1
+ 8000b0a:	189b      	adds	r3, r3, r2
+ 8000b0c:	4373      	muls	r3, r6
+ 8000b0e:	1b1c      	subs	r4, r3, r4
+ 8000b10:	17e2      	asrs	r2, r4, #31
+ 8000b12:	18a4      	adds	r4, r4, r2
+ 8000b14:	4054      	eors	r4, r2
+ 8000b16:	44a2      	add	sl, r4
+ 8000b18:	222a      	movs	r2, #42	; 0x2a
+ 8000b1a:	0193      	lsls	r3, r2, #6
+ 8000b1c:	18d2      	adds	r2, r2, r3
+ 8000b1e:	2303      	movs	r3, #3
+ 8000b20:	031b      	lsls	r3, r3, #12
+ 8000b22:	3301      	adds	r3, #1
+ 8000b24:	00de      	lsls	r6, r3, #3
+ 8000b26:	009f      	lsls	r7, r3, #2
+ 8000b28:	436a      	muls	r2, r5
+ 8000b2a:	0ed3      	lsrs	r3, r2, #27
+ 8000b2c:	1c3a      	adds	r2, r7, #0
+ 8000b2e:	435a      	muls	r2, r3
+ 8000b30:	1aaa      	subs	r2, r5, r2
+ 8000b32:	1aba      	subs	r2, r7, r2
+ 8000b34:	3a01      	subs	r2, #1
+ 8000b36:	17d2      	asrs	r2, r2, #31
+ 8000b38:	1a9b      	subs	r3, r3, r2
+ 8000b3a:	2201      	movs	r2, #1
+ 8000b3c:	401a      	ands	r2, r3
+ 8000b3e:	085b      	lsrs	r3, r3, #1
+ 8000b40:	189b      	adds	r3, r3, r2
+ 8000b42:	4373      	muls	r3, r6
+ 8000b44:	1b5d      	subs	r5, r3, r5
+ 8000b46:	17ea      	asrs	r2, r5, #31
+ 8000b48:	18ad      	adds	r5, r5, r2
+ 8000b4a:	4055      	eors	r5, r2
+ 8000b4c:	44ac      	add	ip, r5
+ 8000b4e:	465a      	mov	r2, fp
+ 8000b50:	4643      	mov	r3, r8
+ 8000b52:	085b      	lsrs	r3, r3, #1
+ 8000b54:	4654      	mov	r4, sl
+ 8000b56:	4665      	mov	r5, ip
+ 8000b58:	1ae4      	subs	r4, r4, r3
+ 8000b5a:	1aed      	subs	r5, r5, r3
+ 8000b5c:	0fe4      	lsrs	r4, r4, #31
+ 8000b5e:	0fed      	lsrs	r5, r5, #31
+ 8000b60:	2301      	movs	r3, #1
+ 8000b62:	401c      	ands	r4, r3
+ 8000b64:	2303      	movs	r3, #3
+ 8000b66:	409c      	lsls	r4, r3
+ 8000b68:	401d      	ands	r5, r3
+ 8000b6a:	2302      	movs	r3, #2
+ 8000b6c:	409d      	lsls	r5, r3
+ 8000b6e:	4325      	orrs	r5, r4
+ 8000b70:	bc10      	pop	{r4}
+ 8000b72:	4325      	orrs	r5, r4
+ 8000b74:	b420      	push	{r5}
+ 8000b76:	3104      	adds	r1, #4
+ 8000b78:	3204      	adds	r2, #4
+ 8000b7a:	2303      	movs	r3, #3
+ 8000b7c:	025b      	lsls	r3, r3, #9
+ 8000b7e:	58d4      	ldr	r4, [r2, r3]
+ 8000b80:	b2a5      	uxth	r5, r4
+ 8000b82:	0c24      	lsrs	r4, r4, #16
+ 8000b84:	6816      	ldr	r6, [r2, #0]
+ 8000b86:	b2b7      	uxth	r7, r6
+ 8000b88:	0c36      	lsrs	r6, r6, #16
+ 8000b8a:	0076      	lsls	r6, r6, #1
+ 8000b8c:	007f      	lsls	r7, r7, #1
+ 8000b8e:	1936      	adds	r6, r6, r4
+ 8000b90:	197f      	adds	r7, r7, r5
+ 8000b92:	4643      	mov	r3, r8
+ 8000b94:	091b      	lsrs	r3, r3, #4
+ 8000b96:	435e      	muls	r6, r3
+ 8000b98:	435f      	muls	r7, r3
+ 8000b9a:	680c      	ldr	r4, [r1, #0]
+ 8000b9c:	b2a5      	uxth	r5, r4
+ 8000b9e:	0c24      	lsrs	r4, r4, #16
+ 8000ba0:	00e4      	lsls	r4, r4, #3
+ 8000ba2:	00ed      	lsls	r5, r5, #3
+ 8000ba4:	4444      	add	r4, r8
+ 8000ba6:	4445      	add	r5, r8
+ 8000ba8:	1ba4      	subs	r4, r4, r6
+ 8000baa:	1bed      	subs	r5, r5, r7
+ 8000bac:	4693      	mov	fp, r2
+ 8000bae:	222a      	movs	r2, #42	; 0x2a
+ 8000bb0:	0193      	lsls	r3, r2, #6
+ 8000bb2:	18d2      	adds	r2, r2, r3
+ 8000bb4:	2303      	movs	r3, #3
+ 8000bb6:	031b      	lsls	r3, r3, #12
+ 8000bb8:	3301      	adds	r3, #1
+ 8000bba:	00de      	lsls	r6, r3, #3
+ 8000bbc:	009f      	lsls	r7, r3, #2
+ 8000bbe:	4362      	muls	r2, r4
+ 8000bc0:	0ed3      	lsrs	r3, r2, #27
+ 8000bc2:	1c3a      	adds	r2, r7, #0
+ 8000bc4:	435a      	muls	r2, r3
+ 8000bc6:	1aa2      	subs	r2, r4, r2
+ 8000bc8:	1aba      	subs	r2, r7, r2
+ 8000bca:	3a01      	subs	r2, #1
+ 8000bcc:	17d2      	asrs	r2, r2, #31
+ 8000bce:	1a9b      	subs	r3, r3, r2
+ 8000bd0:	2201      	movs	r2, #1
+ 8000bd2:	401a      	ands	r2, r3
+ 8000bd4:	085b      	lsrs	r3, r3, #1
+ 8000bd6:	189b      	adds	r3, r3, r2
+ 8000bd8:	4373      	muls	r3, r6
+ 8000bda:	1b1c      	subs	r4, r3, r4
+ 8000bdc:	17e2      	asrs	r2, r4, #31
+ 8000bde:	18a4      	adds	r4, r4, r2
+ 8000be0:	4054      	eors	r4, r2
+ 8000be2:	46a2      	mov	sl, r4
+ 8000be4:	222a      	movs	r2, #42	; 0x2a
+ 8000be6:	0193      	lsls	r3, r2, #6
+ 8000be8:	18d2      	adds	r2, r2, r3
+ 8000bea:	2303      	movs	r3, #3
+ 8000bec:	031b      	lsls	r3, r3, #12
+ 8000bee:	3301      	adds	r3, #1
+ 8000bf0:	00de      	lsls	r6, r3, #3
+ 8000bf2:	009f      	lsls	r7, r3, #2
+ 8000bf4:	436a      	muls	r2, r5
+ 8000bf6:	0ed3      	lsrs	r3, r2, #27
+ 8000bf8:	1c3a      	adds	r2, r7, #0
+ 8000bfa:	435a      	muls	r2, r3
+ 8000bfc:	1aaa      	subs	r2, r5, r2
+ 8000bfe:	1aba      	subs	r2, r7, r2
+ 8000c00:	3a01      	subs	r2, #1
+ 8000c02:	17d2      	asrs	r2, r2, #31
+ 8000c04:	1a9b      	subs	r3, r3, r2
+ 8000c06:	2201      	movs	r2, #1
+ 8000c08:	401a      	ands	r2, r3
+ 8000c0a:	085b      	lsrs	r3, r3, #1
+ 8000c0c:	189b      	adds	r3, r3, r2
+ 8000c0e:	4373      	muls	r3, r6
+ 8000c10:	1b5d      	subs	r5, r3, r5
+ 8000c12:	17ea      	asrs	r2, r5, #31
+ 8000c14:	18ad      	adds	r5, r5, r2
+ 8000c16:	4055      	eors	r5, r2
+ 8000c18:	46ac      	mov	ip, r5
+ 8000c1a:	465a      	mov	r2, fp
+ 8000c1c:	2303      	movs	r3, #3
+ 8000c1e:	025b      	lsls	r3, r3, #9
+ 8000c20:	58d4      	ldr	r4, [r2, r3]
+ 8000c22:	b2a5      	uxth	r5, r4
+ 8000c24:	0c24      	lsrs	r4, r4, #16
+ 8000c26:	2301      	movs	r3, #1
+ 8000c28:	025b      	lsls	r3, r3, #9
+ 8000c2a:	58d6      	ldr	r6, [r2, r3]
+ 8000c2c:	b2b7      	uxth	r7, r6
+ 8000c2e:	0c36      	lsrs	r6, r6, #16
+ 8000c30:	0076      	lsls	r6, r6, #1
+ 8000c32:	007f      	lsls	r7, r7, #1
+ 8000c34:	1936      	adds	r6, r6, r4
+ 8000c36:	197f      	adds	r7, r7, r5
+ 8000c38:	1c1c      	adds	r4, r3, #0
+ 8000c3a:	4643      	mov	r3, r8
+ 8000c3c:	091b      	lsrs	r3, r3, #4
+ 8000c3e:	435e      	muls	r6, r3
+ 8000c40:	435f      	muls	r7, r3
+ 8000c42:	590c      	ldr	r4, [r1, r4]
+ 8000c44:	b2a5      	uxth	r5, r4
+ 8000c46:	0c24      	lsrs	r4, r4, #16
+ 8000c48:	00e4      	lsls	r4, r4, #3
+ 8000c4a:	00ed      	lsls	r5, r5, #3
+ 8000c4c:	4444      	add	r4, r8
+ 8000c4e:	4445      	add	r5, r8
+ 8000c50:	1ba4      	subs	r4, r4, r6
+ 8000c52:	1bed      	subs	r5, r5, r7
+ 8000c54:	4693      	mov	fp, r2
+ 8000c56:	222a      	movs	r2, #42	; 0x2a
+ 8000c58:	0193      	lsls	r3, r2, #6
+ 8000c5a:	18d2      	adds	r2, r2, r3
+ 8000c5c:	2303      	movs	r3, #3
+ 8000c5e:	031b      	lsls	r3, r3, #12
+ 8000c60:	3301      	adds	r3, #1
+ 8000c62:	00de      	lsls	r6, r3, #3
+ 8000c64:	009f      	lsls	r7, r3, #2
+ 8000c66:	4362      	muls	r2, r4
+ 8000c68:	0ed3      	lsrs	r3, r2, #27
+ 8000c6a:	1c3a      	adds	r2, r7, #0
+ 8000c6c:	435a      	muls	r2, r3
+ 8000c6e:	1aa2      	subs	r2, r4, r2
+ 8000c70:	1aba      	subs	r2, r7, r2
+ 8000c72:	3a01      	subs	r2, #1
+ 8000c74:	17d2      	asrs	r2, r2, #31
+ 8000c76:	1a9b      	subs	r3, r3, r2
+ 8000c78:	2201      	movs	r2, #1
+ 8000c7a:	401a      	ands	r2, r3
+ 8000c7c:	085b      	lsrs	r3, r3, #1
+ 8000c7e:	189b      	adds	r3, r3, r2
+ 8000c80:	4373      	muls	r3, r6
+ 8000c82:	1b1c      	subs	r4, r3, r4
+ 8000c84:	17e2      	asrs	r2, r4, #31
+ 8000c86:	18a4      	adds	r4, r4, r2
+ 8000c88:	4054      	eors	r4, r2
+ 8000c8a:	44a2      	add	sl, r4
+ 8000c8c:	222a      	movs	r2, #42	; 0x2a
+ 8000c8e:	0193      	lsls	r3, r2, #6
+ 8000c90:	18d2      	adds	r2, r2, r3
+ 8000c92:	2303      	movs	r3, #3
+ 8000c94:	031b      	lsls	r3, r3, #12
+ 8000c96:	3301      	adds	r3, #1
+ 8000c98:	00de      	lsls	r6, r3, #3
+ 8000c9a:	009f      	lsls	r7, r3, #2
+ 8000c9c:	436a      	muls	r2, r5
+ 8000c9e:	0ed3      	lsrs	r3, r2, #27
+ 8000ca0:	1c3a      	adds	r2, r7, #0
+ 8000ca2:	435a      	muls	r2, r3
+ 8000ca4:	1aaa      	subs	r2, r5, r2
+ 8000ca6:	1aba      	subs	r2, r7, r2
+ 8000ca8:	3a01      	subs	r2, #1
+ 8000caa:	17d2      	asrs	r2, r2, #31
+ 8000cac:	1a9b      	subs	r3, r3, r2
+ 8000cae:	2201      	movs	r2, #1
+ 8000cb0:	401a      	ands	r2, r3
+ 8000cb2:	085b      	lsrs	r3, r3, #1
+ 8000cb4:	189b      	adds	r3, r3, r2
+ 8000cb6:	4373      	muls	r3, r6
+ 8000cb8:	1b5d      	subs	r5, r3, r5
+ 8000cba:	17ea      	asrs	r2, r5, #31
+ 8000cbc:	18ad      	adds	r5, r5, r2
+ 8000cbe:	4055      	eors	r5, r2
+ 8000cc0:	44ac      	add	ip, r5
+ 8000cc2:	465a      	mov	r2, fp
+ 8000cc4:	2303      	movs	r3, #3
+ 8000cc6:	025b      	lsls	r3, r3, #9
+ 8000cc8:	58d4      	ldr	r4, [r2, r3]
+ 8000cca:	b2a5      	uxth	r5, r4
+ 8000ccc:	0c24      	lsrs	r4, r4, #16
+ 8000cce:	2301      	movs	r3, #1
+ 8000cd0:	029b      	lsls	r3, r3, #10
+ 8000cd2:	58d6      	ldr	r6, [r2, r3]
+ 8000cd4:	b2b7      	uxth	r7, r6
+ 8000cd6:	0c36      	lsrs	r6, r6, #16
+ 8000cd8:	0076      	lsls	r6, r6, #1
+ 8000cda:	007f      	lsls	r7, r7, #1
+ 8000cdc:	1936      	adds	r6, r6, r4
+ 8000cde:	197f      	adds	r7, r7, r5
+ 8000ce0:	1c1c      	adds	r4, r3, #0
+ 8000ce2:	4643      	mov	r3, r8
+ 8000ce4:	091b      	lsrs	r3, r3, #4
+ 8000ce6:	435e      	muls	r6, r3
+ 8000ce8:	435f      	muls	r7, r3
+ 8000cea:	590c      	ldr	r4, [r1, r4]
+ 8000cec:	b2a5      	uxth	r5, r4
+ 8000cee:	0c24      	lsrs	r4, r4, #16
+ 8000cf0:	00e4      	lsls	r4, r4, #3
+ 8000cf2:	00ed      	lsls	r5, r5, #3
+ 8000cf4:	4444      	add	r4, r8
+ 8000cf6:	4445      	add	r5, r8
+ 8000cf8:	1ba4      	subs	r4, r4, r6
+ 8000cfa:	1bed      	subs	r5, r5, r7
+ 8000cfc:	4693      	mov	fp, r2
+ 8000cfe:	222a      	movs	r2, #42	; 0x2a
+ 8000d00:	0193      	lsls	r3, r2, #6
+ 8000d02:	18d2      	adds	r2, r2, r3
+ 8000d04:	2303      	movs	r3, #3
+ 8000d06:	031b      	lsls	r3, r3, #12
+ 8000d08:	3301      	adds	r3, #1
+ 8000d0a:	00de      	lsls	r6, r3, #3
+ 8000d0c:	009f      	lsls	r7, r3, #2
+ 8000d0e:	4362      	muls	r2, r4
+ 8000d10:	0ed3      	lsrs	r3, r2, #27
+ 8000d12:	1c3a      	adds	r2, r7, #0
+ 8000d14:	435a      	muls	r2, r3
+ 8000d16:	1aa2      	subs	r2, r4, r2
+ 8000d18:	1aba      	subs	r2, r7, r2
+ 8000d1a:	3a01      	subs	r2, #1
+ 8000d1c:	17d2      	asrs	r2, r2, #31
+ 8000d1e:	1a9b      	subs	r3, r3, r2
+ 8000d20:	2201      	movs	r2, #1
+ 8000d22:	401a      	ands	r2, r3
+ 8000d24:	085b      	lsrs	r3, r3, #1
+ 8000d26:	189b      	adds	r3, r3, r2
+ 8000d28:	4373      	muls	r3, r6
+ 8000d2a:	1b1c      	subs	r4, r3, r4
+ 8000d2c:	17e2      	asrs	r2, r4, #31
+ 8000d2e:	18a4      	adds	r4, r4, r2
+ 8000d30:	4054      	eors	r4, r2
+ 8000d32:	44a2      	add	sl, r4
+ 8000d34:	222a      	movs	r2, #42	; 0x2a
+ 8000d36:	0193      	lsls	r3, r2, #6
+ 8000d38:	18d2      	adds	r2, r2, r3
+ 8000d3a:	2303      	movs	r3, #3
+ 8000d3c:	031b      	lsls	r3, r3, #12
+ 8000d3e:	3301      	adds	r3, #1
+ 8000d40:	00de      	lsls	r6, r3, #3
+ 8000d42:	009f      	lsls	r7, r3, #2
+ 8000d44:	436a      	muls	r2, r5
+ 8000d46:	0ed3      	lsrs	r3, r2, #27
+ 8000d48:	1c3a      	adds	r2, r7, #0
+ 8000d4a:	435a      	muls	r2, r3
+ 8000d4c:	1aaa      	subs	r2, r5, r2
+ 8000d4e:	1aba      	subs	r2, r7, r2
+ 8000d50:	3a01      	subs	r2, #1
+ 8000d52:	17d2      	asrs	r2, r2, #31
+ 8000d54:	1a9b      	subs	r3, r3, r2
+ 8000d56:	2201      	movs	r2, #1
+ 8000d58:	401a      	ands	r2, r3
+ 8000d5a:	085b      	lsrs	r3, r3, #1
+ 8000d5c:	189b      	adds	r3, r3, r2
+ 8000d5e:	4373      	muls	r3, r6
+ 8000d60:	1b5d      	subs	r5, r3, r5
+ 8000d62:	17ea      	asrs	r2, r5, #31
+ 8000d64:	18ad      	adds	r5, r5, r2
+ 8000d66:	4055      	eors	r5, r2
+ 8000d68:	44ac      	add	ip, r5
+ 8000d6a:	465a      	mov	r2, fp
+ 8000d6c:	2303      	movs	r3, #3
+ 8000d6e:	025b      	lsls	r3, r3, #9
+ 8000d70:	58d6      	ldr	r6, [r2, r3]
+ 8000d72:	b2b7      	uxth	r7, r6
+ 8000d74:	0c36      	lsrs	r6, r6, #16
+ 8000d76:	4644      	mov	r4, r8
+ 8000d78:	0924      	lsrs	r4, r4, #4
+ 8000d7a:	4366      	muls	r6, r4
+ 8000d7c:	4367      	muls	r7, r4
+ 8000d7e:	58cc      	ldr	r4, [r1, r3]
+ 8000d80:	b2a5      	uxth	r5, r4
+ 8000d82:	0c24      	lsrs	r4, r4, #16
+ 8000d84:	00e4      	lsls	r4, r4, #3
+ 8000d86:	00ed      	lsls	r5, r5, #3
+ 8000d88:	4444      	add	r4, r8
+ 8000d8a:	4445      	add	r5, r8
+ 8000d8c:	1ba4      	subs	r4, r4, r6
+ 8000d8e:	1bed      	subs	r5, r5, r7
+ 8000d90:	4693      	mov	fp, r2
+ 8000d92:	222a      	movs	r2, #42	; 0x2a
+ 8000d94:	0193      	lsls	r3, r2, #6
+ 8000d96:	18d2      	adds	r2, r2, r3
+ 8000d98:	2303      	movs	r3, #3
+ 8000d9a:	031b      	lsls	r3, r3, #12
+ 8000d9c:	3301      	adds	r3, #1
+ 8000d9e:	00de      	lsls	r6, r3, #3
+ 8000da0:	009f      	lsls	r7, r3, #2
+ 8000da2:	4362      	muls	r2, r4
+ 8000da4:	0ed3      	lsrs	r3, r2, #27
+ 8000da6:	1c3a      	adds	r2, r7, #0
+ 8000da8:	435a      	muls	r2, r3
+ 8000daa:	1aa2      	subs	r2, r4, r2
+ 8000dac:	1aba      	subs	r2, r7, r2
+ 8000dae:	3a01      	subs	r2, #1
+ 8000db0:	17d2      	asrs	r2, r2, #31
+ 8000db2:	1a9b      	subs	r3, r3, r2
+ 8000db4:	2201      	movs	r2, #1
+ 8000db6:	401a      	ands	r2, r3
+ 8000db8:	085b      	lsrs	r3, r3, #1
+ 8000dba:	189b      	adds	r3, r3, r2
+ 8000dbc:	4373      	muls	r3, r6
+ 8000dbe:	1b1c      	subs	r4, r3, r4
+ 8000dc0:	17e2      	asrs	r2, r4, #31
+ 8000dc2:	18a4      	adds	r4, r4, r2
+ 8000dc4:	4054      	eors	r4, r2
+ 8000dc6:	44a2      	add	sl, r4
+ 8000dc8:	222a      	movs	r2, #42	; 0x2a
+ 8000dca:	0193      	lsls	r3, r2, #6
+ 8000dcc:	18d2      	adds	r2, r2, r3
+ 8000dce:	2303      	movs	r3, #3
+ 8000dd0:	031b      	lsls	r3, r3, #12
+ 8000dd2:	3301      	adds	r3, #1
+ 8000dd4:	00de      	lsls	r6, r3, #3
+ 8000dd6:	009f      	lsls	r7, r3, #2
+ 8000dd8:	436a      	muls	r2, r5
+ 8000dda:	0ed3      	lsrs	r3, r2, #27
+ 8000ddc:	1c3a      	adds	r2, r7, #0
+ 8000dde:	435a      	muls	r2, r3
+ 8000de0:	1aaa      	subs	r2, r5, r2
+ 8000de2:	1aba      	subs	r2, r7, r2
+ 8000de4:	3a01      	subs	r2, #1
+ 8000de6:	17d2      	asrs	r2, r2, #31
+ 8000de8:	1a9b      	subs	r3, r3, r2
+ 8000dea:	2201      	movs	r2, #1
+ 8000dec:	401a      	ands	r2, r3
+ 8000dee:	085b      	lsrs	r3, r3, #1
+ 8000df0:	189b      	adds	r3, r3, r2
+ 8000df2:	4373      	muls	r3, r6
+ 8000df4:	1b5d      	subs	r5, r3, r5
+ 8000df6:	17ea      	asrs	r2, r5, #31
+ 8000df8:	18ad      	adds	r5, r5, r2
+ 8000dfa:	4055      	eors	r5, r2
+ 8000dfc:	44ac      	add	ip, r5
+ 8000dfe:	465a      	mov	r2, fp
+ 8000e00:	4643      	mov	r3, r8
+ 8000e02:	085b      	lsrs	r3, r3, #1
+ 8000e04:	4654      	mov	r4, sl
+ 8000e06:	4665      	mov	r5, ip
+ 8000e08:	1ae4      	subs	r4, r4, r3
+ 8000e0a:	1aed      	subs	r5, r5, r3
+ 8000e0c:	0fe4      	lsrs	r4, r4, #31
+ 8000e0e:	0fed      	lsrs	r5, r5, #31
+ 8000e10:	2301      	movs	r3, #1
+ 8000e12:	401c      	ands	r4, r3
+ 8000e14:	401d      	ands	r5, r3
+ 8000e16:	2305      	movs	r3, #5
+ 8000e18:	409c      	lsls	r4, r3
+ 8000e1a:	2304      	movs	r3, #4
+ 8000e1c:	409d      	lsls	r5, r3
+ 8000e1e:	4325      	orrs	r5, r4
+ 8000e20:	bc10      	pop	{r4}
+ 8000e22:	4325      	orrs	r5, r4
+ 8000e24:	b420      	push	{r5}
+ 8000e26:	3104      	adds	r1, #4
+ 8000e28:	3204      	adds	r2, #4
+ 8000e2a:	2303      	movs	r3, #3
+ 8000e2c:	025b      	lsls	r3, r3, #9
+ 8000e2e:	58d4      	ldr	r4, [r2, r3]
+ 8000e30:	b2a5      	uxth	r5, r4
+ 8000e32:	0c24      	lsrs	r4, r4, #16
+ 8000e34:	6816      	ldr	r6, [r2, #0]
+ 8000e36:	b2b7      	uxth	r7, r6
+ 8000e38:	0c36      	lsrs	r6, r6, #16
+ 8000e3a:	0076      	lsls	r6, r6, #1
+ 8000e3c:	007f      	lsls	r7, r7, #1
+ 8000e3e:	1936      	adds	r6, r6, r4
+ 8000e40:	197f      	adds	r7, r7, r5
+ 8000e42:	4643      	mov	r3, r8
+ 8000e44:	091b      	lsrs	r3, r3, #4
+ 8000e46:	435e      	muls	r6, r3
+ 8000e48:	435f      	muls	r7, r3
+ 8000e4a:	680c      	ldr	r4, [r1, #0]
+ 8000e4c:	b2a5      	uxth	r5, r4
+ 8000e4e:	0c24      	lsrs	r4, r4, #16
+ 8000e50:	00e4      	lsls	r4, r4, #3
+ 8000e52:	00ed      	lsls	r5, r5, #3
+ 8000e54:	4444      	add	r4, r8
+ 8000e56:	4445      	add	r5, r8
+ 8000e58:	1ba4      	subs	r4, r4, r6
+ 8000e5a:	1bed      	subs	r5, r5, r7
+ 8000e5c:	4693      	mov	fp, r2
+ 8000e5e:	222a      	movs	r2, #42	; 0x2a
+ 8000e60:	0193      	lsls	r3, r2, #6
+ 8000e62:	18d2      	adds	r2, r2, r3
+ 8000e64:	2303      	movs	r3, #3
+ 8000e66:	031b      	lsls	r3, r3, #12
+ 8000e68:	3301      	adds	r3, #1
+ 8000e6a:	00de      	lsls	r6, r3, #3
+ 8000e6c:	009f      	lsls	r7, r3, #2
+ 8000e6e:	4362      	muls	r2, r4
+ 8000e70:	0ed3      	lsrs	r3, r2, #27
+ 8000e72:	1c3a      	adds	r2, r7, #0
+ 8000e74:	435a      	muls	r2, r3
+ 8000e76:	1aa2      	subs	r2, r4, r2
+ 8000e78:	1aba      	subs	r2, r7, r2
+ 8000e7a:	3a01      	subs	r2, #1
+ 8000e7c:	17d2      	asrs	r2, r2, #31
+ 8000e7e:	1a9b      	subs	r3, r3, r2
+ 8000e80:	2201      	movs	r2, #1
+ 8000e82:	401a      	ands	r2, r3
+ 8000e84:	085b      	lsrs	r3, r3, #1
+ 8000e86:	189b      	adds	r3, r3, r2
+ 8000e88:	4373      	muls	r3, r6
+ 8000e8a:	1b1c      	subs	r4, r3, r4
+ 8000e8c:	17e2      	asrs	r2, r4, #31
+ 8000e8e:	18a4      	adds	r4, r4, r2
+ 8000e90:	4054      	eors	r4, r2
+ 8000e92:	46a2      	mov	sl, r4
+ 8000e94:	222a      	movs	r2, #42	; 0x2a
+ 8000e96:	0193      	lsls	r3, r2, #6
+ 8000e98:	18d2      	adds	r2, r2, r3
+ 8000e9a:	2303      	movs	r3, #3
+ 8000e9c:	031b      	lsls	r3, r3, #12
+ 8000e9e:	3301      	adds	r3, #1
+ 8000ea0:	00de      	lsls	r6, r3, #3
+ 8000ea2:	009f      	lsls	r7, r3, #2
+ 8000ea4:	436a      	muls	r2, r5
+ 8000ea6:	0ed3      	lsrs	r3, r2, #27
+ 8000ea8:	1c3a      	adds	r2, r7, #0
+ 8000eaa:	435a      	muls	r2, r3
+ 8000eac:	1aaa      	subs	r2, r5, r2
+ 8000eae:	1aba      	subs	r2, r7, r2
+ 8000eb0:	3a01      	subs	r2, #1
+ 8000eb2:	17d2      	asrs	r2, r2, #31
+ 8000eb4:	1a9b      	subs	r3, r3, r2
+ 8000eb6:	2201      	movs	r2, #1
+ 8000eb8:	401a      	ands	r2, r3
+ 8000eba:	085b      	lsrs	r3, r3, #1
+ 8000ebc:	189b      	adds	r3, r3, r2
+ 8000ebe:	4373      	muls	r3, r6
+ 8000ec0:	1b5d      	subs	r5, r3, r5
+ 8000ec2:	17ea      	asrs	r2, r5, #31
+ 8000ec4:	18ad      	adds	r5, r5, r2
+ 8000ec6:	4055      	eors	r5, r2
+ 8000ec8:	46ac      	mov	ip, r5
+ 8000eca:	465a      	mov	r2, fp
+ 8000ecc:	2303      	movs	r3, #3
+ 8000ece:	025b      	lsls	r3, r3, #9
+ 8000ed0:	58d4      	ldr	r4, [r2, r3]
+ 8000ed2:	b2a5      	uxth	r5, r4
+ 8000ed4:	0c24      	lsrs	r4, r4, #16
+ 8000ed6:	2301      	movs	r3, #1
+ 8000ed8:	025b      	lsls	r3, r3, #9
+ 8000eda:	58d6      	ldr	r6, [r2, r3]
+ 8000edc:	b2b7      	uxth	r7, r6
+ 8000ede:	0c36      	lsrs	r6, r6, #16
+ 8000ee0:	0076      	lsls	r6, r6, #1
+ 8000ee2:	007f      	lsls	r7, r7, #1
+ 8000ee4:	1936      	adds	r6, r6, r4
+ 8000ee6:	197f      	adds	r7, r7, r5
+ 8000ee8:	1c1c      	adds	r4, r3, #0
+ 8000eea:	4643      	mov	r3, r8
+ 8000eec:	091b      	lsrs	r3, r3, #4
+ 8000eee:	435e      	muls	r6, r3
+ 8000ef0:	435f      	muls	r7, r3
+ 8000ef2:	590c      	ldr	r4, [r1, r4]
+ 8000ef4:	b2a5      	uxth	r5, r4
+ 8000ef6:	0c24      	lsrs	r4, r4, #16
+ 8000ef8:	00e4      	lsls	r4, r4, #3
+ 8000efa:	00ed      	lsls	r5, r5, #3
+ 8000efc:	4444      	add	r4, r8
+ 8000efe:	4445      	add	r5, r8
+ 8000f00:	1ba4      	subs	r4, r4, r6
+ 8000f02:	1bed      	subs	r5, r5, r7
+ 8000f04:	4693      	mov	fp, r2
+ 8000f06:	222a      	movs	r2, #42	; 0x2a
+ 8000f08:	0193      	lsls	r3, r2, #6
+ 8000f0a:	18d2      	adds	r2, r2, r3
+ 8000f0c:	2303      	movs	r3, #3
+ 8000f0e:	031b      	lsls	r3, r3, #12
+ 8000f10:	3301      	adds	r3, #1
+ 8000f12:	00de      	lsls	r6, r3, #3
+ 8000f14:	009f      	lsls	r7, r3, #2
+ 8000f16:	4362      	muls	r2, r4
+ 8000f18:	0ed3      	lsrs	r3, r2, #27
+ 8000f1a:	1c3a      	adds	r2, r7, #0
+ 8000f1c:	435a      	muls	r2, r3
+ 8000f1e:	1aa2      	subs	r2, r4, r2
+ 8000f20:	1aba      	subs	r2, r7, r2
+ 8000f22:	3a01      	subs	r2, #1
+ 8000f24:	17d2      	asrs	r2, r2, #31
+ 8000f26:	1a9b      	subs	r3, r3, r2
+ 8000f28:	2201      	movs	r2, #1
+ 8000f2a:	401a      	ands	r2, r3
+ 8000f2c:	085b      	lsrs	r3, r3, #1
+ 8000f2e:	189b      	adds	r3, r3, r2
+ 8000f30:	4373      	muls	r3, r6
+ 8000f32:	1b1c      	subs	r4, r3, r4
+ 8000f34:	17e2      	asrs	r2, r4, #31
+ 8000f36:	18a4      	adds	r4, r4, r2
+ 8000f38:	4054      	eors	r4, r2
+ 8000f3a:	44a2      	add	sl, r4
+ 8000f3c:	222a      	movs	r2, #42	; 0x2a
+ 8000f3e:	0193      	lsls	r3, r2, #6
+ 8000f40:	18d2      	adds	r2, r2, r3
+ 8000f42:	2303      	movs	r3, #3
+ 8000f44:	031b      	lsls	r3, r3, #12
+ 8000f46:	3301      	adds	r3, #1
+ 8000f48:	00de      	lsls	r6, r3, #3
+ 8000f4a:	009f      	lsls	r7, r3, #2
+ 8000f4c:	436a      	muls	r2, r5
+ 8000f4e:	0ed3      	lsrs	r3, r2, #27
+ 8000f50:	1c3a      	adds	r2, r7, #0
+ 8000f52:	435a      	muls	r2, r3
+ 8000f54:	1aaa      	subs	r2, r5, r2
+ 8000f56:	1aba      	subs	r2, r7, r2
+ 8000f58:	3a01      	subs	r2, #1
+ 8000f5a:	17d2      	asrs	r2, r2, #31
+ 8000f5c:	1a9b      	subs	r3, r3, r2
+ 8000f5e:	2201      	movs	r2, #1
+ 8000f60:	401a      	ands	r2, r3
+ 8000f62:	085b      	lsrs	r3, r3, #1
+ 8000f64:	189b      	adds	r3, r3, r2
+ 8000f66:	4373      	muls	r3, r6
+ 8000f68:	1b5d      	subs	r5, r3, r5
+ 8000f6a:	17ea      	asrs	r2, r5, #31
+ 8000f6c:	18ad      	adds	r5, r5, r2
+ 8000f6e:	4055      	eors	r5, r2
+ 8000f70:	44ac      	add	ip, r5
+ 8000f72:	465a      	mov	r2, fp
+ 8000f74:	2303      	movs	r3, #3
+ 8000f76:	025b      	lsls	r3, r3, #9
+ 8000f78:	58d4      	ldr	r4, [r2, r3]
+ 8000f7a:	b2a5      	uxth	r5, r4
+ 8000f7c:	0c24      	lsrs	r4, r4, #16
+ 8000f7e:	2301      	movs	r3, #1
+ 8000f80:	029b      	lsls	r3, r3, #10
+ 8000f82:	58d6      	ldr	r6, [r2, r3]
+ 8000f84:	b2b7      	uxth	r7, r6
+ 8000f86:	0c36      	lsrs	r6, r6, #16
+ 8000f88:	0076      	lsls	r6, r6, #1
+ 8000f8a:	007f      	lsls	r7, r7, #1
+ 8000f8c:	1936      	adds	r6, r6, r4
+ 8000f8e:	197f      	adds	r7, r7, r5
+ 8000f90:	1c1c      	adds	r4, r3, #0
+ 8000f92:	4643      	mov	r3, r8
+ 8000f94:	091b      	lsrs	r3, r3, #4
+ 8000f96:	435e      	muls	r6, r3
+ 8000f98:	435f      	muls	r7, r3
+ 8000f9a:	590c      	ldr	r4, [r1, r4]
+ 8000f9c:	b2a5      	uxth	r5, r4
+ 8000f9e:	0c24      	lsrs	r4, r4, #16
+ 8000fa0:	00e4      	lsls	r4, r4, #3
+ 8000fa2:	00ed      	lsls	r5, r5, #3
+ 8000fa4:	4444      	add	r4, r8
+ 8000fa6:	4445      	add	r5, r8
+ 8000fa8:	1ba4      	subs	r4, r4, r6
+ 8000faa:	1bed      	subs	r5, r5, r7
+ 8000fac:	4693      	mov	fp, r2
+ 8000fae:	222a      	movs	r2, #42	; 0x2a
+ 8000fb0:	0193      	lsls	r3, r2, #6
+ 8000fb2:	18d2      	adds	r2, r2, r3
+ 8000fb4:	2303      	movs	r3, #3
+ 8000fb6:	031b      	lsls	r3, r3, #12
+ 8000fb8:	3301      	adds	r3, #1
+ 8000fba:	00de      	lsls	r6, r3, #3
+ 8000fbc:	009f      	lsls	r7, r3, #2
+ 8000fbe:	4362      	muls	r2, r4
+ 8000fc0:	0ed3      	lsrs	r3, r2, #27
+ 8000fc2:	1c3a      	adds	r2, r7, #0
+ 8000fc4:	435a      	muls	r2, r3
+ 8000fc6:	1aa2      	subs	r2, r4, r2
+ 8000fc8:	1aba      	subs	r2, r7, r2
+ 8000fca:	3a01      	subs	r2, #1
+ 8000fcc:	17d2      	asrs	r2, r2, #31
+ 8000fce:	1a9b      	subs	r3, r3, r2
+ 8000fd0:	2201      	movs	r2, #1
+ 8000fd2:	401a      	ands	r2, r3
+ 8000fd4:	085b      	lsrs	r3, r3, #1
+ 8000fd6:	189b      	adds	r3, r3, r2
+ 8000fd8:	4373      	muls	r3, r6
+ 8000fda:	1b1c      	subs	r4, r3, r4
+ 8000fdc:	17e2      	asrs	r2, r4, #31
+ 8000fde:	18a4      	adds	r4, r4, r2
+ 8000fe0:	4054      	eors	r4, r2
+ 8000fe2:	44a2      	add	sl, r4
+ 8000fe4:	222a      	movs	r2, #42	; 0x2a
+ 8000fe6:	0193      	lsls	r3, r2, #6
+ 8000fe8:	18d2      	adds	r2, r2, r3
+ 8000fea:	2303      	movs	r3, #3
+ 8000fec:	031b      	lsls	r3, r3, #12
+ 8000fee:	3301      	adds	r3, #1
+ 8000ff0:	00de      	lsls	r6, r3, #3
+ 8000ff2:	009f      	lsls	r7, r3, #2
+ 8000ff4:	436a      	muls	r2, r5
+ 8000ff6:	0ed3      	lsrs	r3, r2, #27
+ 8000ff8:	1c3a      	adds	r2, r7, #0
+ 8000ffa:	435a      	muls	r2, r3
+ 8000ffc:	1aaa      	subs	r2, r5, r2
+ 8000ffe:	1aba      	subs	r2, r7, r2
+ 8001000:	3a01      	subs	r2, #1
+ 8001002:	17d2      	asrs	r2, r2, #31
+ 8001004:	1a9b      	subs	r3, r3, r2
+ 8001006:	2201      	movs	r2, #1
+ 8001008:	401a      	ands	r2, r3
+ 800100a:	085b      	lsrs	r3, r3, #1
+ 800100c:	189b      	adds	r3, r3, r2
+ 800100e:	4373      	muls	r3, r6
+ 8001010:	1b5d      	subs	r5, r3, r5
+ 8001012:	17ea      	asrs	r2, r5, #31
+ 8001014:	18ad      	adds	r5, r5, r2
+ 8001016:	4055      	eors	r5, r2
+ 8001018:	44ac      	add	ip, r5
+ 800101a:	465a      	mov	r2, fp
+ 800101c:	2303      	movs	r3, #3
+ 800101e:	025b      	lsls	r3, r3, #9
+ 8001020:	58d6      	ldr	r6, [r2, r3]
+ 8001022:	b2b7      	uxth	r7, r6
+ 8001024:	0c36      	lsrs	r6, r6, #16
+ 8001026:	4644      	mov	r4, r8
+ 8001028:	0924      	lsrs	r4, r4, #4
+ 800102a:	4366      	muls	r6, r4
+ 800102c:	4367      	muls	r7, r4
+ 800102e:	58cc      	ldr	r4, [r1, r3]
+ 8001030:	b2a5      	uxth	r5, r4
+ 8001032:	0c24      	lsrs	r4, r4, #16
+ 8001034:	00e4      	lsls	r4, r4, #3
+ 8001036:	00ed      	lsls	r5, r5, #3
+ 8001038:	4444      	add	r4, r8
+ 800103a:	4445      	add	r5, r8
+ 800103c:	1ba4      	subs	r4, r4, r6
+ 800103e:	1bed      	subs	r5, r5, r7
+ 8001040:	4693      	mov	fp, r2
+ 8001042:	222a      	movs	r2, #42	; 0x2a
+ 8001044:	0193      	lsls	r3, r2, #6
+ 8001046:	18d2      	adds	r2, r2, r3
+ 8001048:	2303      	movs	r3, #3
+ 800104a:	031b      	lsls	r3, r3, #12
+ 800104c:	3301      	adds	r3, #1
+ 800104e:	00de      	lsls	r6, r3, #3
+ 8001050:	009f      	lsls	r7, r3, #2
+ 8001052:	4362      	muls	r2, r4
+ 8001054:	0ed3      	lsrs	r3, r2, #27
+ 8001056:	1c3a      	adds	r2, r7, #0
+ 8001058:	435a      	muls	r2, r3
+ 800105a:	1aa2      	subs	r2, r4, r2
+ 800105c:	1aba      	subs	r2, r7, r2
+ 800105e:	3a01      	subs	r2, #1
+ 8001060:	17d2      	asrs	r2, r2, #31
+ 8001062:	1a9b      	subs	r3, r3, r2
+ 8001064:	2201      	movs	r2, #1
+ 8001066:	401a      	ands	r2, r3
+ 8001068:	085b      	lsrs	r3, r3, #1
+ 800106a:	189b      	adds	r3, r3, r2
+ 800106c:	4373      	muls	r3, r6
+ 800106e:	1b1c      	subs	r4, r3, r4
+ 8001070:	17e2      	asrs	r2, r4, #31
+ 8001072:	18a4      	adds	r4, r4, r2
+ 8001074:	4054      	eors	r4, r2
+ 8001076:	44a2      	add	sl, r4
+ 8001078:	222a      	movs	r2, #42	; 0x2a
+ 800107a:	0193      	lsls	r3, r2, #6
+ 800107c:	18d2      	adds	r2, r2, r3
+ 800107e:	2303      	movs	r3, #3
+ 8001080:	031b      	lsls	r3, r3, #12
+ 8001082:	3301      	adds	r3, #1
+ 8001084:	00de      	lsls	r6, r3, #3
+ 8001086:	009f      	lsls	r7, r3, #2
+ 8001088:	436a      	muls	r2, r5
+ 800108a:	0ed3      	lsrs	r3, r2, #27
+ 800108c:	1c3a      	adds	r2, r7, #0
+ 800108e:	435a      	muls	r2, r3
+ 8001090:	1aaa      	subs	r2, r5, r2
+ 8001092:	1aba      	subs	r2, r7, r2
+ 8001094:	3a01      	subs	r2, #1
+ 8001096:	17d2      	asrs	r2, r2, #31
+ 8001098:	1a9b      	subs	r3, r3, r2
+ 800109a:	2201      	movs	r2, #1
+ 800109c:	401a      	ands	r2, r3
+ 800109e:	085b      	lsrs	r3, r3, #1
+ 80010a0:	189b      	adds	r3, r3, r2
+ 80010a2:	4373      	muls	r3, r6
+ 80010a4:	1b5d      	subs	r5, r3, r5
+ 80010a6:	17ea      	asrs	r2, r5, #31
+ 80010a8:	18ad      	adds	r5, r5, r2
+ 80010aa:	4055      	eors	r5, r2
+ 80010ac:	44ac      	add	ip, r5
+ 80010ae:	465a      	mov	r2, fp
+ 80010b0:	4643      	mov	r3, r8
+ 80010b2:	085b      	lsrs	r3, r3, #1
+ 80010b4:	4654      	mov	r4, sl
+ 80010b6:	4665      	mov	r5, ip
+ 80010b8:	1ae4      	subs	r4, r4, r3
+ 80010ba:	1aed      	subs	r5, r5, r3
+ 80010bc:	0fe4      	lsrs	r4, r4, #31
+ 80010be:	0fed      	lsrs	r5, r5, #31
+ 80010c0:	2301      	movs	r3, #1
+ 80010c2:	401c      	ands	r4, r3
+ 80010c4:	2307      	movs	r3, #7
+ 80010c6:	409c      	lsls	r4, r3
+ 80010c8:	401d      	ands	r5, r3
+ 80010ca:	2306      	movs	r3, #6
+ 80010cc:	409d      	lsls	r5, r3
+ 80010ce:	4325      	orrs	r5, r4
+ 80010d0:	bc10      	pop	{r4}
+ 80010d2:	4325      	orrs	r5, r4
+ 80010d4:	1c28      	adds	r0, r5, #0
+
+080010d6 <endl>:
+ 80010d6:	bc90      	pop	{r4, r7}
+ 80010d8:	46a0      	mov	r8, r4
+ 80010da:	46aa      	mov	sl, r5
+ 80010dc:	46b3      	mov	fp, r6
+ 80010de:	46bc      	mov	ip, r7
+ 80010e0:	bdf0      	pop	{r4, r5, r6, r7, pc}
+
+080010e2 <asm_helprec>:
+ 80010e2:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 80010e4:	c980      	ldmia	r1!, {r7}
+ 80010e6:	2403      	movs	r4, #3
+ 80010e8:	403c      	ands	r4, r7
+ 80010ea:	08bf      	lsrs	r7, r7, #2
+ 80010ec:	b487      	push	{r0, r1, r2, r7}
+ 80010ee:	1c21      	adds	r1, r4, #0
+ 80010f0:	f7ff f8e2 	bl	80002b8 <asm_helprec_internal>
+ 80010f4:	bc87      	pop	{r0, r1, r2, r7}
+ 80010f6:	3004      	adds	r0, #4
+ 80010f8:	3204      	adds	r2, #4
+ 80010fa:	2403      	movs	r4, #3
+ 80010fc:	403c      	ands	r4, r7
+ 80010fe:	08bf      	lsrs	r7, r7, #2
+ 8001100:	b487      	push	{r0, r1, r2, r7}
+ 8001102:	1c21      	adds	r1, r4, #0
+ 8001104:	f7ff f8d8 	bl	80002b8 <asm_helprec_internal>
+ 8001108:	bc87      	pop	{r0, r1, r2, r7}
+ 800110a:	3004      	adds	r0, #4
+ 800110c:	3204      	adds	r2, #4
+ 800110e:	2403      	movs	r4, #3
+ 8001110:	403c      	ands	r4, r7
+ 8001112:	08bf      	lsrs	r7, r7, #2
+ 8001114:	b487      	push	{r0, r1, r2, r7}
+ 8001116:	1c21      	adds	r1, r4, #0
+ 8001118:	f7ff f8ce 	bl	80002b8 <asm_helprec_internal>
+ 800111c:	bc87      	pop	{r0, r1, r2, r7}
+ 800111e:	3004      	adds	r0, #4
+ 8001120:	3204      	adds	r2, #4
+ 8001122:	2403      	movs	r4, #3
+ 8001124:	403c      	ands	r4, r7
+ 8001126:	08bf      	lsrs	r7, r7, #2
+ 8001128:	b487      	push	{r0, r1, r2, r7}
+ 800112a:	1c21      	adds	r1, r4, #0
+ 800112c:	f7ff f8c4 	bl	80002b8 <asm_helprec_internal>
+ 8001130:	bc87      	pop	{r0, r1, r2, r7}
+ 8001132:	3004      	adds	r0, #4
+ 8001134:	3204      	adds	r2, #4
+ 8001136:	2403      	movs	r4, #3
+ 8001138:	403c      	ands	r4, r7
+ 800113a:	08bf      	lsrs	r7, r7, #2
+ 800113c:	b487      	push	{r0, r1, r2, r7}
+ 800113e:	1c21      	adds	r1, r4, #0
+ 8001140:	f7ff f8ba 	bl	80002b8 <asm_helprec_internal>
+ 8001144:	bc87      	pop	{r0, r1, r2, r7}
+ 8001146:	3004      	adds	r0, #4
+ 8001148:	3204      	adds	r2, #4
+ 800114a:	2403      	movs	r4, #3
+ 800114c:	403c      	ands	r4, r7
+ 800114e:	08bf      	lsrs	r7, r7, #2
+ 8001150:	b487      	push	{r0, r1, r2, r7}
+ 8001152:	1c21      	adds	r1, r4, #0
+ 8001154:	f7ff f8b0 	bl	80002b8 <asm_helprec_internal>
+ 8001158:	bc87      	pop	{r0, r1, r2, r7}
+ 800115a:	3004      	adds	r0, #4
+ 800115c:	3204      	adds	r2, #4
+ 800115e:	2403      	movs	r4, #3
+ 8001160:	403c      	ands	r4, r7
+ 8001162:	08bf      	lsrs	r7, r7, #2
+ 8001164:	b487      	push	{r0, r1, r2, r7}
+ 8001166:	1c21      	adds	r1, r4, #0
+ 8001168:	f7ff f8a6 	bl	80002b8 <asm_helprec_internal>
+ 800116c:	bc87      	pop	{r0, r1, r2, r7}
+ 800116e:	3004      	adds	r0, #4
+ 8001170:	3204      	adds	r2, #4
+ 8001172:	2403      	movs	r4, #3
+ 8001174:	403c      	ands	r4, r7
+ 8001176:	08bf      	lsrs	r7, r7, #2
+ 8001178:	b487      	push	{r0, r1, r2, r7}
+ 800117a:	1c21      	adds	r1, r4, #0
+ 800117c:	f7ff f89c 	bl	80002b8 <asm_helprec_internal>
+ 8001180:	bc87      	pop	{r0, r1, r2, r7}
+ 8001182:	3004      	adds	r0, #4
+ 8001184:	3204      	adds	r2, #4
+ 8001186:	2403      	movs	r4, #3
+ 8001188:	403c      	ands	r4, r7
+ 800118a:	08bf      	lsrs	r7, r7, #2
+ 800118c:	b487      	push	{r0, r1, r2, r7}
+ 800118e:	1c21      	adds	r1, r4, #0
+ 8001190:	f7ff f892 	bl	80002b8 <asm_helprec_internal>
+ 8001194:	bc87      	pop	{r0, r1, r2, r7}
+ 8001196:	3004      	adds	r0, #4
+ 8001198:	3204      	adds	r2, #4
+ 800119a:	2403      	movs	r4, #3
+ 800119c:	403c      	ands	r4, r7
+ 800119e:	08bf      	lsrs	r7, r7, #2
+ 80011a0:	b487      	push	{r0, r1, r2, r7}
+ 80011a2:	1c21      	adds	r1, r4, #0
+ 80011a4:	f7ff f888 	bl	80002b8 <asm_helprec_internal>
+ 80011a8:	bc87      	pop	{r0, r1, r2, r7}
+ 80011aa:	3004      	adds	r0, #4
+ 80011ac:	3204      	adds	r2, #4
+ 80011ae:	2403      	movs	r4, #3
+ 80011b0:	403c      	ands	r4, r7
+ 80011b2:	08bf      	lsrs	r7, r7, #2
+ 80011b4:	b487      	push	{r0, r1, r2, r7}
+ 80011b6:	1c21      	adds	r1, r4, #0
+ 80011b8:	f7ff f87e 	bl	80002b8 <asm_helprec_internal>
+ 80011bc:	bc87      	pop	{r0, r1, r2, r7}
+ 80011be:	3004      	adds	r0, #4
+ 80011c0:	3204      	adds	r2, #4
+ 80011c2:	2403      	movs	r4, #3
+ 80011c4:	403c      	ands	r4, r7
+ 80011c6:	08bf      	lsrs	r7, r7, #2
+ 80011c8:	b487      	push	{r0, r1, r2, r7}
+ 80011ca:	1c21      	adds	r1, r4, #0
+ 80011cc:	f7ff f874 	bl	80002b8 <asm_helprec_internal>
+ 80011d0:	bc87      	pop	{r0, r1, r2, r7}
+ 80011d2:	3004      	adds	r0, #4
+ 80011d4:	3204      	adds	r2, #4
+ 80011d6:	2403      	movs	r4, #3
+ 80011d8:	403c      	ands	r4, r7
+ 80011da:	08bf      	lsrs	r7, r7, #2
+ 80011dc:	b487      	push	{r0, r1, r2, r7}
+ 80011de:	1c21      	adds	r1, r4, #0
+ 80011e0:	f7ff f86a 	bl	80002b8 <asm_helprec_internal>
+ 80011e4:	bc87      	pop	{r0, r1, r2, r7}
+ 80011e6:	3004      	adds	r0, #4
+ 80011e8:	3204      	adds	r2, #4
+ 80011ea:	2403      	movs	r4, #3
+ 80011ec:	403c      	ands	r4, r7
+ 80011ee:	08bf      	lsrs	r7, r7, #2
+ 80011f0:	b487      	push	{r0, r1, r2, r7}
+ 80011f2:	1c21      	adds	r1, r4, #0
+ 80011f4:	f7ff f860 	bl	80002b8 <asm_helprec_internal>
+ 80011f8:	bc87      	pop	{r0, r1, r2, r7}
+ 80011fa:	3004      	adds	r0, #4
+ 80011fc:	3204      	adds	r2, #4
+ 80011fe:	2403      	movs	r4, #3
+ 8001200:	403c      	ands	r4, r7
+ 8001202:	08bf      	lsrs	r7, r7, #2
+ 8001204:	b487      	push	{r0, r1, r2, r7}
+ 8001206:	1c21      	adds	r1, r4, #0
+ 8001208:	f7ff f856 	bl	80002b8 <asm_helprec_internal>
+ 800120c:	bc87      	pop	{r0, r1, r2, r7}
+ 800120e:	3004      	adds	r0, #4
+ 8001210:	3204      	adds	r2, #4
+ 8001212:	2403      	movs	r4, #3
+ 8001214:	403c      	ands	r4, r7
+ 8001216:	08bf      	lsrs	r7, r7, #2
+ 8001218:	b487      	push	{r0, r1, r2, r7}
+ 800121a:	1c21      	adds	r1, r4, #0
+ 800121c:	f7ff f84c 	bl	80002b8 <asm_helprec_internal>
+ 8001220:	bc87      	pop	{r0, r1, r2, r7}
+ 8001222:	3004      	adds	r0, #4
+ 8001224:	3204      	adds	r2, #4
+ 8001226:	c980      	ldmia	r1!, {r7}
+ 8001228:	2403      	movs	r4, #3
+ 800122a:	403c      	ands	r4, r7
+ 800122c:	08bf      	lsrs	r7, r7, #2
+ 800122e:	b487      	push	{r0, r1, r2, r7}
+ 8001230:	1c21      	adds	r1, r4, #0
+ 8001232:	f7ff f841 	bl	80002b8 <asm_helprec_internal>
+ 8001236:	bc87      	pop	{r0, r1, r2, r7}
+ 8001238:	3004      	adds	r0, #4
+ 800123a:	3204      	adds	r2, #4
+ 800123c:	2403      	movs	r4, #3
+ 800123e:	403c      	ands	r4, r7
+ 8001240:	08bf      	lsrs	r7, r7, #2
+ 8001242:	b487      	push	{r0, r1, r2, r7}
+ 8001244:	1c21      	adds	r1, r4, #0
+ 8001246:	f7ff f837 	bl	80002b8 <asm_helprec_internal>
+ 800124a:	bc87      	pop	{r0, r1, r2, r7}
+ 800124c:	3004      	adds	r0, #4
+ 800124e:	3204      	adds	r2, #4
+ 8001250:	2403      	movs	r4, #3
+ 8001252:	403c      	ands	r4, r7
+ 8001254:	08bf      	lsrs	r7, r7, #2
+ 8001256:	b487      	push	{r0, r1, r2, r7}
+ 8001258:	1c21      	adds	r1, r4, #0
+ 800125a:	f7ff f82d 	bl	80002b8 <asm_helprec_internal>
+ 800125e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001260:	3004      	adds	r0, #4
+ 8001262:	3204      	adds	r2, #4
+ 8001264:	2403      	movs	r4, #3
+ 8001266:	403c      	ands	r4, r7
+ 8001268:	08bf      	lsrs	r7, r7, #2
+ 800126a:	b487      	push	{r0, r1, r2, r7}
+ 800126c:	1c21      	adds	r1, r4, #0
+ 800126e:	f7ff f823 	bl	80002b8 <asm_helprec_internal>
+ 8001272:	bc87      	pop	{r0, r1, r2, r7}
+ 8001274:	3004      	adds	r0, #4
+ 8001276:	3204      	adds	r2, #4
+ 8001278:	2403      	movs	r4, #3
+ 800127a:	403c      	ands	r4, r7
+ 800127c:	08bf      	lsrs	r7, r7, #2
+ 800127e:	b487      	push	{r0, r1, r2, r7}
+ 8001280:	1c21      	adds	r1, r4, #0
+ 8001282:	f7ff f819 	bl	80002b8 <asm_helprec_internal>
+ 8001286:	bc87      	pop	{r0, r1, r2, r7}
+ 8001288:	3004      	adds	r0, #4
+ 800128a:	3204      	adds	r2, #4
+ 800128c:	2403      	movs	r4, #3
+ 800128e:	403c      	ands	r4, r7
+ 8001290:	08bf      	lsrs	r7, r7, #2
+ 8001292:	b487      	push	{r0, r1, r2, r7}
+ 8001294:	1c21      	adds	r1, r4, #0
+ 8001296:	f7ff f80f 	bl	80002b8 <asm_helprec_internal>
+ 800129a:	bc87      	pop	{r0, r1, r2, r7}
+ 800129c:	3004      	adds	r0, #4
+ 800129e:	3204      	adds	r2, #4
+ 80012a0:	2403      	movs	r4, #3
+ 80012a2:	403c      	ands	r4, r7
+ 80012a4:	08bf      	lsrs	r7, r7, #2
+ 80012a6:	b487      	push	{r0, r1, r2, r7}
+ 80012a8:	1c21      	adds	r1, r4, #0
+ 80012aa:	f7ff f805 	bl	80002b8 <asm_helprec_internal>
+ 80012ae:	bc87      	pop	{r0, r1, r2, r7}
+ 80012b0:	3004      	adds	r0, #4
+ 80012b2:	3204      	adds	r2, #4
+ 80012b4:	2403      	movs	r4, #3
+ 80012b6:	403c      	ands	r4, r7
+ 80012b8:	08bf      	lsrs	r7, r7, #2
+ 80012ba:	b487      	push	{r0, r1, r2, r7}
+ 80012bc:	1c21      	adds	r1, r4, #0
+ 80012be:	f7fe fffb 	bl	80002b8 <asm_helprec_internal>
+ 80012c2:	bc87      	pop	{r0, r1, r2, r7}
+ 80012c4:	3004      	adds	r0, #4
+ 80012c6:	3204      	adds	r2, #4
+ 80012c8:	2403      	movs	r4, #3
+ 80012ca:	403c      	ands	r4, r7
+ 80012cc:	08bf      	lsrs	r7, r7, #2
+ 80012ce:	b487      	push	{r0, r1, r2, r7}
+ 80012d0:	1c21      	adds	r1, r4, #0
+ 80012d2:	f7fe fff1 	bl	80002b8 <asm_helprec_internal>
+ 80012d6:	bc87      	pop	{r0, r1, r2, r7}
+ 80012d8:	3004      	adds	r0, #4
+ 80012da:	3204      	adds	r2, #4
+ 80012dc:	2403      	movs	r4, #3
+ 80012de:	403c      	ands	r4, r7
+ 80012e0:	08bf      	lsrs	r7, r7, #2
+ 80012e2:	b487      	push	{r0, r1, r2, r7}
+ 80012e4:	1c21      	adds	r1, r4, #0
+ 80012e6:	f7fe ffe7 	bl	80002b8 <asm_helprec_internal>
+ 80012ea:	bc87      	pop	{r0, r1, r2, r7}
+ 80012ec:	3004      	adds	r0, #4
+ 80012ee:	3204      	adds	r2, #4
+ 80012f0:	2403      	movs	r4, #3
+ 80012f2:	403c      	ands	r4, r7
+ 80012f4:	08bf      	lsrs	r7, r7, #2
+ 80012f6:	b487      	push	{r0, r1, r2, r7}
+ 80012f8:	1c21      	adds	r1, r4, #0
+ 80012fa:	f7fe ffdd 	bl	80002b8 <asm_helprec_internal>
+ 80012fe:	bc87      	pop	{r0, r1, r2, r7}
+ 8001300:	3004      	adds	r0, #4
+ 8001302:	3204      	adds	r2, #4
+ 8001304:	2403      	movs	r4, #3
+ 8001306:	403c      	ands	r4, r7
+ 8001308:	08bf      	lsrs	r7, r7, #2
+ 800130a:	b487      	push	{r0, r1, r2, r7}
+ 800130c:	1c21      	adds	r1, r4, #0
+ 800130e:	f7fe ffd3 	bl	80002b8 <asm_helprec_internal>
+ 8001312:	bc87      	pop	{r0, r1, r2, r7}
+ 8001314:	3004      	adds	r0, #4
+ 8001316:	3204      	adds	r2, #4
+ 8001318:	2403      	movs	r4, #3
+ 800131a:	403c      	ands	r4, r7
+ 800131c:	08bf      	lsrs	r7, r7, #2
+ 800131e:	b487      	push	{r0, r1, r2, r7}
+ 8001320:	1c21      	adds	r1, r4, #0
+ 8001322:	f7fe ffc9 	bl	80002b8 <asm_helprec_internal>
+ 8001326:	bc87      	pop	{r0, r1, r2, r7}
+ 8001328:	3004      	adds	r0, #4
+ 800132a:	3204      	adds	r2, #4
+ 800132c:	2403      	movs	r4, #3
+ 800132e:	403c      	ands	r4, r7
+ 8001330:	08bf      	lsrs	r7, r7, #2
+ 8001332:	b487      	push	{r0, r1, r2, r7}
+ 8001334:	1c21      	adds	r1, r4, #0
+ 8001336:	f7fe ffbf 	bl	80002b8 <asm_helprec_internal>
+ 800133a:	bc87      	pop	{r0, r1, r2, r7}
+ 800133c:	3004      	adds	r0, #4
+ 800133e:	3204      	adds	r2, #4
+ 8001340:	2403      	movs	r4, #3
+ 8001342:	403c      	ands	r4, r7
+ 8001344:	08bf      	lsrs	r7, r7, #2
+ 8001346:	b487      	push	{r0, r1, r2, r7}
+ 8001348:	1c21      	adds	r1, r4, #0
+ 800134a:	f7fe ffb5 	bl	80002b8 <asm_helprec_internal>
+ 800134e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001350:	3004      	adds	r0, #4
+ 8001352:	3204      	adds	r2, #4
+ 8001354:	2403      	movs	r4, #3
+ 8001356:	403c      	ands	r4, r7
+ 8001358:	08bf      	lsrs	r7, r7, #2
+ 800135a:	b487      	push	{r0, r1, r2, r7}
+ 800135c:	1c21      	adds	r1, r4, #0
+ 800135e:	f7fe ffab 	bl	80002b8 <asm_helprec_internal>
+ 8001362:	bc87      	pop	{r0, r1, r2, r7}
+ 8001364:	3004      	adds	r0, #4
+ 8001366:	3204      	adds	r2, #4
+ 8001368:	c980      	ldmia	r1!, {r7}
+ 800136a:	2403      	movs	r4, #3
+ 800136c:	403c      	ands	r4, r7
+ 800136e:	08bf      	lsrs	r7, r7, #2
+ 8001370:	b487      	push	{r0, r1, r2, r7}
+ 8001372:	1c21      	adds	r1, r4, #0
+ 8001374:	f7fe ffa0 	bl	80002b8 <asm_helprec_internal>
+ 8001378:	bc87      	pop	{r0, r1, r2, r7}
+ 800137a:	3004      	adds	r0, #4
+ 800137c:	3204      	adds	r2, #4
+ 800137e:	2403      	movs	r4, #3
+ 8001380:	403c      	ands	r4, r7
+ 8001382:	08bf      	lsrs	r7, r7, #2
+ 8001384:	b487      	push	{r0, r1, r2, r7}
+ 8001386:	1c21      	adds	r1, r4, #0
+ 8001388:	f7fe ff96 	bl	80002b8 <asm_helprec_internal>
+ 800138c:	bc87      	pop	{r0, r1, r2, r7}
+ 800138e:	3004      	adds	r0, #4
+ 8001390:	3204      	adds	r2, #4
+ 8001392:	2403      	movs	r4, #3
+ 8001394:	403c      	ands	r4, r7
+ 8001396:	08bf      	lsrs	r7, r7, #2
+ 8001398:	b487      	push	{r0, r1, r2, r7}
+ 800139a:	1c21      	adds	r1, r4, #0
+ 800139c:	f7fe ff8c 	bl	80002b8 <asm_helprec_internal>
+ 80013a0:	bc87      	pop	{r0, r1, r2, r7}
+ 80013a2:	3004      	adds	r0, #4
+ 80013a4:	3204      	adds	r2, #4
+ 80013a6:	2403      	movs	r4, #3
+ 80013a8:	403c      	ands	r4, r7
+ 80013aa:	08bf      	lsrs	r7, r7, #2
+ 80013ac:	b487      	push	{r0, r1, r2, r7}
+ 80013ae:	1c21      	adds	r1, r4, #0
+ 80013b0:	f7fe ff82 	bl	80002b8 <asm_helprec_internal>
+ 80013b4:	bc87      	pop	{r0, r1, r2, r7}
+ 80013b6:	3004      	adds	r0, #4
+ 80013b8:	3204      	adds	r2, #4
+ 80013ba:	2403      	movs	r4, #3
+ 80013bc:	403c      	ands	r4, r7
+ 80013be:	08bf      	lsrs	r7, r7, #2
+ 80013c0:	b487      	push	{r0, r1, r2, r7}
+ 80013c2:	1c21      	adds	r1, r4, #0
+ 80013c4:	f7fe ff78 	bl	80002b8 <asm_helprec_internal>
+ 80013c8:	bc87      	pop	{r0, r1, r2, r7}
+ 80013ca:	3004      	adds	r0, #4
+ 80013cc:	3204      	adds	r2, #4
+ 80013ce:	2403      	movs	r4, #3
+ 80013d0:	403c      	ands	r4, r7
+ 80013d2:	08bf      	lsrs	r7, r7, #2
+ 80013d4:	b487      	push	{r0, r1, r2, r7}
+ 80013d6:	1c21      	adds	r1, r4, #0
+ 80013d8:	f7fe ff6e 	bl	80002b8 <asm_helprec_internal>
+ 80013dc:	bc87      	pop	{r0, r1, r2, r7}
+ 80013de:	3004      	adds	r0, #4
+ 80013e0:	3204      	adds	r2, #4
+ 80013e2:	2403      	movs	r4, #3
+ 80013e4:	403c      	ands	r4, r7
+ 80013e6:	08bf      	lsrs	r7, r7, #2
+ 80013e8:	b487      	push	{r0, r1, r2, r7}
+ 80013ea:	1c21      	adds	r1, r4, #0
+ 80013ec:	f7fe ff64 	bl	80002b8 <asm_helprec_internal>
+ 80013f0:	bc87      	pop	{r0, r1, r2, r7}
+ 80013f2:	3004      	adds	r0, #4
+ 80013f4:	3204      	adds	r2, #4
+ 80013f6:	2403      	movs	r4, #3
+ 80013f8:	403c      	ands	r4, r7
+ 80013fa:	08bf      	lsrs	r7, r7, #2
+ 80013fc:	b487      	push	{r0, r1, r2, r7}
+ 80013fe:	1c21      	adds	r1, r4, #0
+ 8001400:	f7fe ff5a 	bl	80002b8 <asm_helprec_internal>
+ 8001404:	bc87      	pop	{r0, r1, r2, r7}
+ 8001406:	3004      	adds	r0, #4
+ 8001408:	3204      	adds	r2, #4
+ 800140a:	2403      	movs	r4, #3
+ 800140c:	403c      	ands	r4, r7
+ 800140e:	08bf      	lsrs	r7, r7, #2
+ 8001410:	b487      	push	{r0, r1, r2, r7}
+ 8001412:	1c21      	adds	r1, r4, #0
+ 8001414:	f7fe ff50 	bl	80002b8 <asm_helprec_internal>
+ 8001418:	bc87      	pop	{r0, r1, r2, r7}
+ 800141a:	3004      	adds	r0, #4
+ 800141c:	3204      	adds	r2, #4
+ 800141e:	2403      	movs	r4, #3
+ 8001420:	403c      	ands	r4, r7
+ 8001422:	08bf      	lsrs	r7, r7, #2
+ 8001424:	b487      	push	{r0, r1, r2, r7}
+ 8001426:	1c21      	adds	r1, r4, #0
+ 8001428:	f7fe ff46 	bl	80002b8 <asm_helprec_internal>
+ 800142c:	bc87      	pop	{r0, r1, r2, r7}
+ 800142e:	3004      	adds	r0, #4
+ 8001430:	3204      	adds	r2, #4
+ 8001432:	2403      	movs	r4, #3
+ 8001434:	403c      	ands	r4, r7
+ 8001436:	08bf      	lsrs	r7, r7, #2
+ 8001438:	b487      	push	{r0, r1, r2, r7}
+ 800143a:	1c21      	adds	r1, r4, #0
+ 800143c:	f7fe ff3c 	bl	80002b8 <asm_helprec_internal>
+ 8001440:	bc87      	pop	{r0, r1, r2, r7}
+ 8001442:	3004      	adds	r0, #4
+ 8001444:	3204      	adds	r2, #4
+ 8001446:	2403      	movs	r4, #3
+ 8001448:	403c      	ands	r4, r7
+ 800144a:	08bf      	lsrs	r7, r7, #2
+ 800144c:	b487      	push	{r0, r1, r2, r7}
+ 800144e:	1c21      	adds	r1, r4, #0
+ 8001450:	f7fe ff32 	bl	80002b8 <asm_helprec_internal>
+ 8001454:	bc87      	pop	{r0, r1, r2, r7}
+ 8001456:	3004      	adds	r0, #4
+ 8001458:	3204      	adds	r2, #4
+ 800145a:	2403      	movs	r4, #3
+ 800145c:	403c      	ands	r4, r7
+ 800145e:	08bf      	lsrs	r7, r7, #2
+ 8001460:	b487      	push	{r0, r1, r2, r7}
+ 8001462:	1c21      	adds	r1, r4, #0
+ 8001464:	f7fe ff28 	bl	80002b8 <asm_helprec_internal>
+ 8001468:	bc87      	pop	{r0, r1, r2, r7}
+ 800146a:	3004      	adds	r0, #4
+ 800146c:	3204      	adds	r2, #4
+ 800146e:	2403      	movs	r4, #3
+ 8001470:	403c      	ands	r4, r7
+ 8001472:	08bf      	lsrs	r7, r7, #2
+ 8001474:	b487      	push	{r0, r1, r2, r7}
+ 8001476:	1c21      	adds	r1, r4, #0
+ 8001478:	f7fe ff1e 	bl	80002b8 <asm_helprec_internal>
+ 800147c:	bc87      	pop	{r0, r1, r2, r7}
+ 800147e:	3004      	adds	r0, #4
+ 8001480:	3204      	adds	r2, #4
+ 8001482:	2403      	movs	r4, #3
+ 8001484:	403c      	ands	r4, r7
+ 8001486:	08bf      	lsrs	r7, r7, #2
+ 8001488:	b487      	push	{r0, r1, r2, r7}
+ 800148a:	1c21      	adds	r1, r4, #0
+ 800148c:	f7fe ff14 	bl	80002b8 <asm_helprec_internal>
+ 8001490:	bc87      	pop	{r0, r1, r2, r7}
+ 8001492:	3004      	adds	r0, #4
+ 8001494:	3204      	adds	r2, #4
+ 8001496:	2403      	movs	r4, #3
+ 8001498:	403c      	ands	r4, r7
+ 800149a:	08bf      	lsrs	r7, r7, #2
+ 800149c:	b487      	push	{r0, r1, r2, r7}
+ 800149e:	1c21      	adds	r1, r4, #0
+ 80014a0:	f7fe ff0a 	bl	80002b8 <asm_helprec_internal>
+ 80014a4:	bc87      	pop	{r0, r1, r2, r7}
+ 80014a6:	3004      	adds	r0, #4
+ 80014a8:	3204      	adds	r2, #4
+ 80014aa:	c980      	ldmia	r1!, {r7}
+ 80014ac:	2403      	movs	r4, #3
+ 80014ae:	403c      	ands	r4, r7
+ 80014b0:	08bf      	lsrs	r7, r7, #2
+ 80014b2:	b487      	push	{r0, r1, r2, r7}
+ 80014b4:	1c21      	adds	r1, r4, #0
+ 80014b6:	f7fe feff 	bl	80002b8 <asm_helprec_internal>
+ 80014ba:	bc87      	pop	{r0, r1, r2, r7}
+ 80014bc:	3004      	adds	r0, #4
+ 80014be:	3204      	adds	r2, #4
+ 80014c0:	2403      	movs	r4, #3
+ 80014c2:	403c      	ands	r4, r7
+ 80014c4:	08bf      	lsrs	r7, r7, #2
+ 80014c6:	b487      	push	{r0, r1, r2, r7}
+ 80014c8:	1c21      	adds	r1, r4, #0
+ 80014ca:	f7fe fef5 	bl	80002b8 <asm_helprec_internal>
+ 80014ce:	bc87      	pop	{r0, r1, r2, r7}
+ 80014d0:	3004      	adds	r0, #4
+ 80014d2:	3204      	adds	r2, #4
+ 80014d4:	2403      	movs	r4, #3
+ 80014d6:	403c      	ands	r4, r7
+ 80014d8:	08bf      	lsrs	r7, r7, #2
+ 80014da:	b487      	push	{r0, r1, r2, r7}
+ 80014dc:	1c21      	adds	r1, r4, #0
+ 80014de:	f7fe feeb 	bl	80002b8 <asm_helprec_internal>
+ 80014e2:	bc87      	pop	{r0, r1, r2, r7}
+ 80014e4:	3004      	adds	r0, #4
+ 80014e6:	3204      	adds	r2, #4
+ 80014e8:	2403      	movs	r4, #3
+ 80014ea:	403c      	ands	r4, r7
+ 80014ec:	08bf      	lsrs	r7, r7, #2
+ 80014ee:	b487      	push	{r0, r1, r2, r7}
+ 80014f0:	1c21      	adds	r1, r4, #0
+ 80014f2:	f7fe fee1 	bl	80002b8 <asm_helprec_internal>
+ 80014f6:	bc87      	pop	{r0, r1, r2, r7}
+ 80014f8:	3004      	adds	r0, #4
+ 80014fa:	3204      	adds	r2, #4
+ 80014fc:	2403      	movs	r4, #3
+ 80014fe:	403c      	ands	r4, r7
+ 8001500:	08bf      	lsrs	r7, r7, #2
+ 8001502:	b487      	push	{r0, r1, r2, r7}
+ 8001504:	1c21      	adds	r1, r4, #0
+ 8001506:	f7fe fed7 	bl	80002b8 <asm_helprec_internal>
+ 800150a:	bc87      	pop	{r0, r1, r2, r7}
+ 800150c:	3004      	adds	r0, #4
+ 800150e:	3204      	adds	r2, #4
+ 8001510:	2403      	movs	r4, #3
+ 8001512:	403c      	ands	r4, r7
+ 8001514:	08bf      	lsrs	r7, r7, #2
+ 8001516:	b487      	push	{r0, r1, r2, r7}
+ 8001518:	1c21      	adds	r1, r4, #0
+ 800151a:	f7fe fecd 	bl	80002b8 <asm_helprec_internal>
+ 800151e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001520:	3004      	adds	r0, #4
+ 8001522:	3204      	adds	r2, #4
+ 8001524:	2403      	movs	r4, #3
+ 8001526:	403c      	ands	r4, r7
+ 8001528:	08bf      	lsrs	r7, r7, #2
+ 800152a:	b487      	push	{r0, r1, r2, r7}
+ 800152c:	1c21      	adds	r1, r4, #0
+ 800152e:	f7fe fec3 	bl	80002b8 <asm_helprec_internal>
+ 8001532:	bc87      	pop	{r0, r1, r2, r7}
+ 8001534:	3004      	adds	r0, #4
+ 8001536:	3204      	adds	r2, #4
+ 8001538:	2403      	movs	r4, #3
+ 800153a:	403c      	ands	r4, r7
+ 800153c:	08bf      	lsrs	r7, r7, #2
+ 800153e:	b487      	push	{r0, r1, r2, r7}
+ 8001540:	1c21      	adds	r1, r4, #0
+ 8001542:	f7fe feb9 	bl	80002b8 <asm_helprec_internal>
+ 8001546:	bc87      	pop	{r0, r1, r2, r7}
+ 8001548:	3004      	adds	r0, #4
+ 800154a:	3204      	adds	r2, #4
+ 800154c:	2403      	movs	r4, #3
+ 800154e:	403c      	ands	r4, r7
+ 8001550:	08bf      	lsrs	r7, r7, #2
+ 8001552:	b487      	push	{r0, r1, r2, r7}
+ 8001554:	1c21      	adds	r1, r4, #0
+ 8001556:	f7fe feaf 	bl	80002b8 <asm_helprec_internal>
+ 800155a:	bc87      	pop	{r0, r1, r2, r7}
+ 800155c:	3004      	adds	r0, #4
+ 800155e:	3204      	adds	r2, #4
+ 8001560:	2403      	movs	r4, #3
+ 8001562:	403c      	ands	r4, r7
+ 8001564:	08bf      	lsrs	r7, r7, #2
+ 8001566:	b487      	push	{r0, r1, r2, r7}
+ 8001568:	1c21      	adds	r1, r4, #0
+ 800156a:	f7fe fea5 	bl	80002b8 <asm_helprec_internal>
+ 800156e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001570:	3004      	adds	r0, #4
+ 8001572:	3204      	adds	r2, #4
+ 8001574:	2403      	movs	r4, #3
+ 8001576:	403c      	ands	r4, r7
+ 8001578:	08bf      	lsrs	r7, r7, #2
+ 800157a:	b487      	push	{r0, r1, r2, r7}
+ 800157c:	1c21      	adds	r1, r4, #0
+ 800157e:	f7fe fe9b 	bl	80002b8 <asm_helprec_internal>
+ 8001582:	bc87      	pop	{r0, r1, r2, r7}
+ 8001584:	3004      	adds	r0, #4
+ 8001586:	3204      	adds	r2, #4
+ 8001588:	2403      	movs	r4, #3
+ 800158a:	403c      	ands	r4, r7
+ 800158c:	08bf      	lsrs	r7, r7, #2
+ 800158e:	b487      	push	{r0, r1, r2, r7}
+ 8001590:	1c21      	adds	r1, r4, #0
+ 8001592:	f7fe fe91 	bl	80002b8 <asm_helprec_internal>
+ 8001596:	bc87      	pop	{r0, r1, r2, r7}
+ 8001598:	3004      	adds	r0, #4
+ 800159a:	3204      	adds	r2, #4
+ 800159c:	2403      	movs	r4, #3
+ 800159e:	403c      	ands	r4, r7
+ 80015a0:	08bf      	lsrs	r7, r7, #2
+ 80015a2:	b487      	push	{r0, r1, r2, r7}
+ 80015a4:	1c21      	adds	r1, r4, #0
+ 80015a6:	f7fe fe87 	bl	80002b8 <asm_helprec_internal>
+ 80015aa:	bc87      	pop	{r0, r1, r2, r7}
+ 80015ac:	3004      	adds	r0, #4
+ 80015ae:	3204      	adds	r2, #4
+ 80015b0:	2403      	movs	r4, #3
+ 80015b2:	403c      	ands	r4, r7
+ 80015b4:	08bf      	lsrs	r7, r7, #2
+ 80015b6:	b487      	push	{r0, r1, r2, r7}
+ 80015b8:	1c21      	adds	r1, r4, #0
+ 80015ba:	f7fe fe7d 	bl	80002b8 <asm_helprec_internal>
+ 80015be:	bc87      	pop	{r0, r1, r2, r7}
+ 80015c0:	3004      	adds	r0, #4
+ 80015c2:	3204      	adds	r2, #4
+ 80015c4:	2403      	movs	r4, #3
+ 80015c6:	403c      	ands	r4, r7
+ 80015c8:	08bf      	lsrs	r7, r7, #2
+ 80015ca:	b487      	push	{r0, r1, r2, r7}
+ 80015cc:	1c21      	adds	r1, r4, #0
+ 80015ce:	f7fe fe73 	bl	80002b8 <asm_helprec_internal>
+ 80015d2:	bc87      	pop	{r0, r1, r2, r7}
+ 80015d4:	3004      	adds	r0, #4
+ 80015d6:	3204      	adds	r2, #4
+ 80015d8:	2403      	movs	r4, #3
+ 80015da:	403c      	ands	r4, r7
+ 80015dc:	08bf      	lsrs	r7, r7, #2
+ 80015de:	b487      	push	{r0, r1, r2, r7}
+ 80015e0:	1c21      	adds	r1, r4, #0
+ 80015e2:	f7fe fe69 	bl	80002b8 <asm_helprec_internal>
+ 80015e6:	bc87      	pop	{r0, r1, r2, r7}
+ 80015e8:	3004      	adds	r0, #4
+ 80015ea:	3204      	adds	r2, #4
+ 80015ec:	c980      	ldmia	r1!, {r7}
+ 80015ee:	2403      	movs	r4, #3
+ 80015f0:	403c      	ands	r4, r7
+ 80015f2:	08bf      	lsrs	r7, r7, #2
+ 80015f4:	b487      	push	{r0, r1, r2, r7}
+ 80015f6:	1c21      	adds	r1, r4, #0
+ 80015f8:	f7fe fe5e 	bl	80002b8 <asm_helprec_internal>
+ 80015fc:	bc87      	pop	{r0, r1, r2, r7}
+ 80015fe:	3004      	adds	r0, #4
+ 8001600:	3204      	adds	r2, #4
+ 8001602:	2403      	movs	r4, #3
+ 8001604:	403c      	ands	r4, r7
+ 8001606:	08bf      	lsrs	r7, r7, #2
+ 8001608:	b487      	push	{r0, r1, r2, r7}
+ 800160a:	1c21      	adds	r1, r4, #0
+ 800160c:	f7fe fe54 	bl	80002b8 <asm_helprec_internal>
+ 8001610:	bc87      	pop	{r0, r1, r2, r7}
+ 8001612:	3004      	adds	r0, #4
+ 8001614:	3204      	adds	r2, #4
+ 8001616:	2403      	movs	r4, #3
+ 8001618:	403c      	ands	r4, r7
+ 800161a:	08bf      	lsrs	r7, r7, #2
+ 800161c:	b487      	push	{r0, r1, r2, r7}
+ 800161e:	1c21      	adds	r1, r4, #0
+ 8001620:	f7fe fe4a 	bl	80002b8 <asm_helprec_internal>
+ 8001624:	bc87      	pop	{r0, r1, r2, r7}
+ 8001626:	3004      	adds	r0, #4
+ 8001628:	3204      	adds	r2, #4
+ 800162a:	2403      	movs	r4, #3
+ 800162c:	403c      	ands	r4, r7
+ 800162e:	08bf      	lsrs	r7, r7, #2
+ 8001630:	b487      	push	{r0, r1, r2, r7}
+ 8001632:	1c21      	adds	r1, r4, #0
+ 8001634:	f7fe fe40 	bl	80002b8 <asm_helprec_internal>
+ 8001638:	bc87      	pop	{r0, r1, r2, r7}
+ 800163a:	3004      	adds	r0, #4
+ 800163c:	3204      	adds	r2, #4
+ 800163e:	2403      	movs	r4, #3
+ 8001640:	403c      	ands	r4, r7
+ 8001642:	08bf      	lsrs	r7, r7, #2
+ 8001644:	b487      	push	{r0, r1, r2, r7}
+ 8001646:	1c21      	adds	r1, r4, #0
+ 8001648:	f7fe fe36 	bl	80002b8 <asm_helprec_internal>
+ 800164c:	bc87      	pop	{r0, r1, r2, r7}
+ 800164e:	3004      	adds	r0, #4
+ 8001650:	3204      	adds	r2, #4
+ 8001652:	2403      	movs	r4, #3
+ 8001654:	403c      	ands	r4, r7
+ 8001656:	08bf      	lsrs	r7, r7, #2
+ 8001658:	b487      	push	{r0, r1, r2, r7}
+ 800165a:	1c21      	adds	r1, r4, #0
+ 800165c:	f7fe fe2c 	bl	80002b8 <asm_helprec_internal>
+ 8001660:	bc87      	pop	{r0, r1, r2, r7}
+ 8001662:	3004      	adds	r0, #4
+ 8001664:	3204      	adds	r2, #4
+ 8001666:	2403      	movs	r4, #3
+ 8001668:	403c      	ands	r4, r7
+ 800166a:	08bf      	lsrs	r7, r7, #2
+ 800166c:	b487      	push	{r0, r1, r2, r7}
+ 800166e:	1c21      	adds	r1, r4, #0
+ 8001670:	f7fe fe22 	bl	80002b8 <asm_helprec_internal>
+ 8001674:	bc87      	pop	{r0, r1, r2, r7}
+ 8001676:	3004      	adds	r0, #4
+ 8001678:	3204      	adds	r2, #4
+ 800167a:	2403      	movs	r4, #3
+ 800167c:	403c      	ands	r4, r7
+ 800167e:	08bf      	lsrs	r7, r7, #2
+ 8001680:	b487      	push	{r0, r1, r2, r7}
+ 8001682:	1c21      	adds	r1, r4, #0
+ 8001684:	f7fe fe18 	bl	80002b8 <asm_helprec_internal>
+ 8001688:	bc87      	pop	{r0, r1, r2, r7}
+ 800168a:	3004      	adds	r0, #4
+ 800168c:	3204      	adds	r2, #4
+ 800168e:	2403      	movs	r4, #3
+ 8001690:	403c      	ands	r4, r7
+ 8001692:	08bf      	lsrs	r7, r7, #2
+ 8001694:	b487      	push	{r0, r1, r2, r7}
+ 8001696:	1c21      	adds	r1, r4, #0
+ 8001698:	f7fe fe0e 	bl	80002b8 <asm_helprec_internal>
+ 800169c:	bc87      	pop	{r0, r1, r2, r7}
+ 800169e:	3004      	adds	r0, #4
+ 80016a0:	3204      	adds	r2, #4
+ 80016a2:	2403      	movs	r4, #3
+ 80016a4:	403c      	ands	r4, r7
+ 80016a6:	08bf      	lsrs	r7, r7, #2
+ 80016a8:	b487      	push	{r0, r1, r2, r7}
+ 80016aa:	1c21      	adds	r1, r4, #0
+ 80016ac:	f7fe fe04 	bl	80002b8 <asm_helprec_internal>
+ 80016b0:	bc87      	pop	{r0, r1, r2, r7}
+ 80016b2:	3004      	adds	r0, #4
+ 80016b4:	3204      	adds	r2, #4
+ 80016b6:	2403      	movs	r4, #3
+ 80016b8:	403c      	ands	r4, r7
+ 80016ba:	08bf      	lsrs	r7, r7, #2
+ 80016bc:	b487      	push	{r0, r1, r2, r7}
+ 80016be:	1c21      	adds	r1, r4, #0
+ 80016c0:	f7fe fdfa 	bl	80002b8 <asm_helprec_internal>
+ 80016c4:	bc87      	pop	{r0, r1, r2, r7}
+ 80016c6:	3004      	adds	r0, #4
+ 80016c8:	3204      	adds	r2, #4
+ 80016ca:	2403      	movs	r4, #3
+ 80016cc:	403c      	ands	r4, r7
+ 80016ce:	08bf      	lsrs	r7, r7, #2
+ 80016d0:	b487      	push	{r0, r1, r2, r7}
+ 80016d2:	1c21      	adds	r1, r4, #0
+ 80016d4:	f7fe fdf0 	bl	80002b8 <asm_helprec_internal>
+ 80016d8:	bc87      	pop	{r0, r1, r2, r7}
+ 80016da:	3004      	adds	r0, #4
+ 80016dc:	3204      	adds	r2, #4
+ 80016de:	2403      	movs	r4, #3
+ 80016e0:	403c      	ands	r4, r7
+ 80016e2:	08bf      	lsrs	r7, r7, #2
+ 80016e4:	b487      	push	{r0, r1, r2, r7}
+ 80016e6:	1c21      	adds	r1, r4, #0
+ 80016e8:	f7fe fde6 	bl	80002b8 <asm_helprec_internal>
+ 80016ec:	bc87      	pop	{r0, r1, r2, r7}
+ 80016ee:	3004      	adds	r0, #4
+ 80016f0:	3204      	adds	r2, #4
+ 80016f2:	2403      	movs	r4, #3
+ 80016f4:	403c      	ands	r4, r7
+ 80016f6:	08bf      	lsrs	r7, r7, #2
+ 80016f8:	b487      	push	{r0, r1, r2, r7}
+ 80016fa:	1c21      	adds	r1, r4, #0
+ 80016fc:	f7fe fddc 	bl	80002b8 <asm_helprec_internal>
+ 8001700:	bc87      	pop	{r0, r1, r2, r7}
+ 8001702:	3004      	adds	r0, #4
+ 8001704:	3204      	adds	r2, #4
+ 8001706:	2403      	movs	r4, #3
+ 8001708:	403c      	ands	r4, r7
+ 800170a:	08bf      	lsrs	r7, r7, #2
+ 800170c:	b487      	push	{r0, r1, r2, r7}
+ 800170e:	1c21      	adds	r1, r4, #0
+ 8001710:	f7fe fdd2 	bl	80002b8 <asm_helprec_internal>
+ 8001714:	bc87      	pop	{r0, r1, r2, r7}
+ 8001716:	3004      	adds	r0, #4
+ 8001718:	3204      	adds	r2, #4
+ 800171a:	2403      	movs	r4, #3
+ 800171c:	403c      	ands	r4, r7
+ 800171e:	08bf      	lsrs	r7, r7, #2
+ 8001720:	b487      	push	{r0, r1, r2, r7}
+ 8001722:	1c21      	adds	r1, r4, #0
+ 8001724:	f7fe fdc8 	bl	80002b8 <asm_helprec_internal>
+ 8001728:	bc87      	pop	{r0, r1, r2, r7}
+ 800172a:	3004      	adds	r0, #4
+ 800172c:	3204      	adds	r2, #4
+ 800172e:	c980      	ldmia	r1!, {r7}
+ 8001730:	2403      	movs	r4, #3
+ 8001732:	403c      	ands	r4, r7
+ 8001734:	08bf      	lsrs	r7, r7, #2
+ 8001736:	b487      	push	{r0, r1, r2, r7}
+ 8001738:	1c21      	adds	r1, r4, #0
+ 800173a:	f7fe fdbd 	bl	80002b8 <asm_helprec_internal>
+ 800173e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001740:	3004      	adds	r0, #4
+ 8001742:	3204      	adds	r2, #4
+ 8001744:	2403      	movs	r4, #3
+ 8001746:	403c      	ands	r4, r7
+ 8001748:	08bf      	lsrs	r7, r7, #2
+ 800174a:	b487      	push	{r0, r1, r2, r7}
+ 800174c:	1c21      	adds	r1, r4, #0
+ 800174e:	f7fe fdb3 	bl	80002b8 <asm_helprec_internal>
+ 8001752:	bc87      	pop	{r0, r1, r2, r7}
+ 8001754:	3004      	adds	r0, #4
+ 8001756:	3204      	adds	r2, #4
+ 8001758:	2403      	movs	r4, #3
+ 800175a:	403c      	ands	r4, r7
+ 800175c:	08bf      	lsrs	r7, r7, #2
+ 800175e:	b487      	push	{r0, r1, r2, r7}
+ 8001760:	1c21      	adds	r1, r4, #0
+ 8001762:	f7fe fda9 	bl	80002b8 <asm_helprec_internal>
+ 8001766:	bc87      	pop	{r0, r1, r2, r7}
+ 8001768:	3004      	adds	r0, #4
+ 800176a:	3204      	adds	r2, #4
+ 800176c:	2403      	movs	r4, #3
+ 800176e:	403c      	ands	r4, r7
+ 8001770:	08bf      	lsrs	r7, r7, #2
+ 8001772:	b487      	push	{r0, r1, r2, r7}
+ 8001774:	1c21      	adds	r1, r4, #0
+ 8001776:	f7fe fd9f 	bl	80002b8 <asm_helprec_internal>
+ 800177a:	bc87      	pop	{r0, r1, r2, r7}
+ 800177c:	3004      	adds	r0, #4
+ 800177e:	3204      	adds	r2, #4
+ 8001780:	2403      	movs	r4, #3
+ 8001782:	403c      	ands	r4, r7
+ 8001784:	08bf      	lsrs	r7, r7, #2
+ 8001786:	b487      	push	{r0, r1, r2, r7}
+ 8001788:	1c21      	adds	r1, r4, #0
+ 800178a:	f7fe fd95 	bl	80002b8 <asm_helprec_internal>
+ 800178e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001790:	3004      	adds	r0, #4
+ 8001792:	3204      	adds	r2, #4
+ 8001794:	2403      	movs	r4, #3
+ 8001796:	403c      	ands	r4, r7
+ 8001798:	08bf      	lsrs	r7, r7, #2
+ 800179a:	b487      	push	{r0, r1, r2, r7}
+ 800179c:	1c21      	adds	r1, r4, #0
+ 800179e:	f7fe fd8b 	bl	80002b8 <asm_helprec_internal>
+ 80017a2:	bc87      	pop	{r0, r1, r2, r7}
+ 80017a4:	3004      	adds	r0, #4
+ 80017a6:	3204      	adds	r2, #4
+ 80017a8:	2403      	movs	r4, #3
+ 80017aa:	403c      	ands	r4, r7
+ 80017ac:	08bf      	lsrs	r7, r7, #2
+ 80017ae:	b487      	push	{r0, r1, r2, r7}
+ 80017b0:	1c21      	adds	r1, r4, #0
+ 80017b2:	f7fe fd81 	bl	80002b8 <asm_helprec_internal>
+ 80017b6:	bc87      	pop	{r0, r1, r2, r7}
+ 80017b8:	3004      	adds	r0, #4
+ 80017ba:	3204      	adds	r2, #4
+ 80017bc:	2403      	movs	r4, #3
+ 80017be:	403c      	ands	r4, r7
+ 80017c0:	08bf      	lsrs	r7, r7, #2
+ 80017c2:	b487      	push	{r0, r1, r2, r7}
+ 80017c4:	1c21      	adds	r1, r4, #0
+ 80017c6:	f7fe fd77 	bl	80002b8 <asm_helprec_internal>
+ 80017ca:	bc87      	pop	{r0, r1, r2, r7}
+ 80017cc:	3004      	adds	r0, #4
+ 80017ce:	3204      	adds	r2, #4
+ 80017d0:	2403      	movs	r4, #3
+ 80017d2:	403c      	ands	r4, r7
+ 80017d4:	08bf      	lsrs	r7, r7, #2
+ 80017d6:	b487      	push	{r0, r1, r2, r7}
+ 80017d8:	1c21      	adds	r1, r4, #0
+ 80017da:	f7fe fd6d 	bl	80002b8 <asm_helprec_internal>
+ 80017de:	bc87      	pop	{r0, r1, r2, r7}
+ 80017e0:	3004      	adds	r0, #4
+ 80017e2:	3204      	adds	r2, #4
+ 80017e4:	2403      	movs	r4, #3
+ 80017e6:	403c      	ands	r4, r7
+ 80017e8:	08bf      	lsrs	r7, r7, #2
+ 80017ea:	b487      	push	{r0, r1, r2, r7}
+ 80017ec:	1c21      	adds	r1, r4, #0
+ 80017ee:	f7fe fd63 	bl	80002b8 <asm_helprec_internal>
+ 80017f2:	bc87      	pop	{r0, r1, r2, r7}
+ 80017f4:	3004      	adds	r0, #4
+ 80017f6:	3204      	adds	r2, #4
+ 80017f8:	2403      	movs	r4, #3
+ 80017fa:	403c      	ands	r4, r7
+ 80017fc:	08bf      	lsrs	r7, r7, #2
+ 80017fe:	b487      	push	{r0, r1, r2, r7}
+ 8001800:	1c21      	adds	r1, r4, #0
+ 8001802:	f7fe fd59 	bl	80002b8 <asm_helprec_internal>
+ 8001806:	bc87      	pop	{r0, r1, r2, r7}
+ 8001808:	3004      	adds	r0, #4
+ 800180a:	3204      	adds	r2, #4
+ 800180c:	2403      	movs	r4, #3
+ 800180e:	403c      	ands	r4, r7
+ 8001810:	08bf      	lsrs	r7, r7, #2
+ 8001812:	b487      	push	{r0, r1, r2, r7}
+ 8001814:	1c21      	adds	r1, r4, #0
+ 8001816:	f7fe fd4f 	bl	80002b8 <asm_helprec_internal>
+ 800181a:	bc87      	pop	{r0, r1, r2, r7}
+ 800181c:	3004      	adds	r0, #4
+ 800181e:	3204      	adds	r2, #4
+ 8001820:	2403      	movs	r4, #3
+ 8001822:	403c      	ands	r4, r7
+ 8001824:	08bf      	lsrs	r7, r7, #2
+ 8001826:	b487      	push	{r0, r1, r2, r7}
+ 8001828:	1c21      	adds	r1, r4, #0
+ 800182a:	f7fe fd45 	bl	80002b8 <asm_helprec_internal>
+ 800182e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001830:	3004      	adds	r0, #4
+ 8001832:	3204      	adds	r2, #4
+ 8001834:	2403      	movs	r4, #3
+ 8001836:	403c      	ands	r4, r7
+ 8001838:	08bf      	lsrs	r7, r7, #2
+ 800183a:	b487      	push	{r0, r1, r2, r7}
+ 800183c:	1c21      	adds	r1, r4, #0
+ 800183e:	f7fe fd3b 	bl	80002b8 <asm_helprec_internal>
+ 8001842:	bc87      	pop	{r0, r1, r2, r7}
+ 8001844:	3004      	adds	r0, #4
+ 8001846:	3204      	adds	r2, #4
+ 8001848:	2403      	movs	r4, #3
+ 800184a:	403c      	ands	r4, r7
+ 800184c:	08bf      	lsrs	r7, r7, #2
+ 800184e:	b487      	push	{r0, r1, r2, r7}
+ 8001850:	1c21      	adds	r1, r4, #0
+ 8001852:	f7fe fd31 	bl	80002b8 <asm_helprec_internal>
+ 8001856:	bc87      	pop	{r0, r1, r2, r7}
+ 8001858:	3004      	adds	r0, #4
+ 800185a:	3204      	adds	r2, #4
+ 800185c:	2403      	movs	r4, #3
+ 800185e:	403c      	ands	r4, r7
+ 8001860:	08bf      	lsrs	r7, r7, #2
+ 8001862:	b487      	push	{r0, r1, r2, r7}
+ 8001864:	1c21      	adds	r1, r4, #0
+ 8001866:	f7fe fd27 	bl	80002b8 <asm_helprec_internal>
+ 800186a:	bc87      	pop	{r0, r1, r2, r7}
+ 800186c:	3004      	adds	r0, #4
+ 800186e:	3204      	adds	r2, #4
+ 8001870:	c980      	ldmia	r1!, {r7}
+ 8001872:	2403      	movs	r4, #3
+ 8001874:	403c      	ands	r4, r7
+ 8001876:	08bf      	lsrs	r7, r7, #2
+ 8001878:	b487      	push	{r0, r1, r2, r7}
+ 800187a:	1c21      	adds	r1, r4, #0
+ 800187c:	f7fe fd1c 	bl	80002b8 <asm_helprec_internal>
+ 8001880:	bc87      	pop	{r0, r1, r2, r7}
+ 8001882:	3004      	adds	r0, #4
+ 8001884:	3204      	adds	r2, #4
+ 8001886:	2403      	movs	r4, #3
+ 8001888:	403c      	ands	r4, r7
+ 800188a:	08bf      	lsrs	r7, r7, #2
+ 800188c:	b487      	push	{r0, r1, r2, r7}
+ 800188e:	1c21      	adds	r1, r4, #0
+ 8001890:	f7fe fd12 	bl	80002b8 <asm_helprec_internal>
+ 8001894:	bc87      	pop	{r0, r1, r2, r7}
+ 8001896:	3004      	adds	r0, #4
+ 8001898:	3204      	adds	r2, #4
+ 800189a:	2403      	movs	r4, #3
+ 800189c:	403c      	ands	r4, r7
+ 800189e:	08bf      	lsrs	r7, r7, #2
+ 80018a0:	b487      	push	{r0, r1, r2, r7}
+ 80018a2:	1c21      	adds	r1, r4, #0
+ 80018a4:	f7fe fd08 	bl	80002b8 <asm_helprec_internal>
+ 80018a8:	bc87      	pop	{r0, r1, r2, r7}
+ 80018aa:	3004      	adds	r0, #4
+ 80018ac:	3204      	adds	r2, #4
+ 80018ae:	2403      	movs	r4, #3
+ 80018b0:	403c      	ands	r4, r7
+ 80018b2:	08bf      	lsrs	r7, r7, #2
+ 80018b4:	b487      	push	{r0, r1, r2, r7}
+ 80018b6:	1c21      	adds	r1, r4, #0
+ 80018b8:	f7fe fcfe 	bl	80002b8 <asm_helprec_internal>
+ 80018bc:	bc87      	pop	{r0, r1, r2, r7}
+ 80018be:	3004      	adds	r0, #4
+ 80018c0:	3204      	adds	r2, #4
+ 80018c2:	2403      	movs	r4, #3
+ 80018c4:	403c      	ands	r4, r7
+ 80018c6:	08bf      	lsrs	r7, r7, #2
+ 80018c8:	b487      	push	{r0, r1, r2, r7}
+ 80018ca:	1c21      	adds	r1, r4, #0
+ 80018cc:	f7fe fcf4 	bl	80002b8 <asm_helprec_internal>
+ 80018d0:	bc87      	pop	{r0, r1, r2, r7}
+ 80018d2:	3004      	adds	r0, #4
+ 80018d4:	3204      	adds	r2, #4
+ 80018d6:	2403      	movs	r4, #3
+ 80018d8:	403c      	ands	r4, r7
+ 80018da:	08bf      	lsrs	r7, r7, #2
+ 80018dc:	b487      	push	{r0, r1, r2, r7}
+ 80018de:	1c21      	adds	r1, r4, #0
+ 80018e0:	f7fe fcea 	bl	80002b8 <asm_helprec_internal>
+ 80018e4:	bc87      	pop	{r0, r1, r2, r7}
+ 80018e6:	3004      	adds	r0, #4
+ 80018e8:	3204      	adds	r2, #4
+ 80018ea:	2403      	movs	r4, #3
+ 80018ec:	403c      	ands	r4, r7
+ 80018ee:	08bf      	lsrs	r7, r7, #2
+ 80018f0:	b487      	push	{r0, r1, r2, r7}
+ 80018f2:	1c21      	adds	r1, r4, #0
+ 80018f4:	f7fe fce0 	bl	80002b8 <asm_helprec_internal>
+ 80018f8:	bc87      	pop	{r0, r1, r2, r7}
+ 80018fa:	3004      	adds	r0, #4
+ 80018fc:	3204      	adds	r2, #4
+ 80018fe:	2403      	movs	r4, #3
+ 8001900:	403c      	ands	r4, r7
+ 8001902:	08bf      	lsrs	r7, r7, #2
+ 8001904:	b487      	push	{r0, r1, r2, r7}
+ 8001906:	1c21      	adds	r1, r4, #0
+ 8001908:	f7fe fcd6 	bl	80002b8 <asm_helprec_internal>
+ 800190c:	bc87      	pop	{r0, r1, r2, r7}
+ 800190e:	3004      	adds	r0, #4
+ 8001910:	3204      	adds	r2, #4
+ 8001912:	2403      	movs	r4, #3
+ 8001914:	403c      	ands	r4, r7
+ 8001916:	08bf      	lsrs	r7, r7, #2
+ 8001918:	b487      	push	{r0, r1, r2, r7}
+ 800191a:	1c21      	adds	r1, r4, #0
+ 800191c:	f7fe fccc 	bl	80002b8 <asm_helprec_internal>
+ 8001920:	bc87      	pop	{r0, r1, r2, r7}
+ 8001922:	3004      	adds	r0, #4
+ 8001924:	3204      	adds	r2, #4
+ 8001926:	2403      	movs	r4, #3
+ 8001928:	403c      	ands	r4, r7
+ 800192a:	08bf      	lsrs	r7, r7, #2
+ 800192c:	b487      	push	{r0, r1, r2, r7}
+ 800192e:	1c21      	adds	r1, r4, #0
+ 8001930:	f7fe fcc2 	bl	80002b8 <asm_helprec_internal>
+ 8001934:	bc87      	pop	{r0, r1, r2, r7}
+ 8001936:	3004      	adds	r0, #4
+ 8001938:	3204      	adds	r2, #4
+ 800193a:	2403      	movs	r4, #3
+ 800193c:	403c      	ands	r4, r7
+ 800193e:	08bf      	lsrs	r7, r7, #2
+ 8001940:	b487      	push	{r0, r1, r2, r7}
+ 8001942:	1c21      	adds	r1, r4, #0
+ 8001944:	f7fe fcb8 	bl	80002b8 <asm_helprec_internal>
+ 8001948:	bc87      	pop	{r0, r1, r2, r7}
+ 800194a:	3004      	adds	r0, #4
+ 800194c:	3204      	adds	r2, #4
+ 800194e:	2403      	movs	r4, #3
+ 8001950:	403c      	ands	r4, r7
+ 8001952:	08bf      	lsrs	r7, r7, #2
+ 8001954:	b487      	push	{r0, r1, r2, r7}
+ 8001956:	1c21      	adds	r1, r4, #0
+ 8001958:	f7fe fcae 	bl	80002b8 <asm_helprec_internal>
+ 800195c:	bc87      	pop	{r0, r1, r2, r7}
+ 800195e:	3004      	adds	r0, #4
+ 8001960:	3204      	adds	r2, #4
+ 8001962:	2403      	movs	r4, #3
+ 8001964:	403c      	ands	r4, r7
+ 8001966:	08bf      	lsrs	r7, r7, #2
+ 8001968:	b487      	push	{r0, r1, r2, r7}
+ 800196a:	1c21      	adds	r1, r4, #0
+ 800196c:	f7fe fca4 	bl	80002b8 <asm_helprec_internal>
+ 8001970:	bc87      	pop	{r0, r1, r2, r7}
+ 8001972:	3004      	adds	r0, #4
+ 8001974:	3204      	adds	r2, #4
+ 8001976:	2403      	movs	r4, #3
+ 8001978:	403c      	ands	r4, r7
+ 800197a:	08bf      	lsrs	r7, r7, #2
+ 800197c:	b487      	push	{r0, r1, r2, r7}
+ 800197e:	1c21      	adds	r1, r4, #0
+ 8001980:	f7fe fc9a 	bl	80002b8 <asm_helprec_internal>
+ 8001984:	bc87      	pop	{r0, r1, r2, r7}
+ 8001986:	3004      	adds	r0, #4
+ 8001988:	3204      	adds	r2, #4
+ 800198a:	2403      	movs	r4, #3
+ 800198c:	403c      	ands	r4, r7
+ 800198e:	08bf      	lsrs	r7, r7, #2
+ 8001990:	b487      	push	{r0, r1, r2, r7}
+ 8001992:	1c21      	adds	r1, r4, #0
+ 8001994:	f7fe fc90 	bl	80002b8 <asm_helprec_internal>
+ 8001998:	bc87      	pop	{r0, r1, r2, r7}
+ 800199a:	3004      	adds	r0, #4
+ 800199c:	3204      	adds	r2, #4
+ 800199e:	2403      	movs	r4, #3
+ 80019a0:	403c      	ands	r4, r7
+ 80019a2:	08bf      	lsrs	r7, r7, #2
+ 80019a4:	b487      	push	{r0, r1, r2, r7}
+ 80019a6:	1c21      	adds	r1, r4, #0
+ 80019a8:	f7fe fc86 	bl	80002b8 <asm_helprec_internal>
+ 80019ac:	bc87      	pop	{r0, r1, r2, r7}
+ 80019ae:	3004      	adds	r0, #4
+ 80019b0:	3204      	adds	r2, #4
+ 80019b2:	c980      	ldmia	r1!, {r7}
+ 80019b4:	2403      	movs	r4, #3
+ 80019b6:	403c      	ands	r4, r7
+ 80019b8:	08bf      	lsrs	r7, r7, #2
+ 80019ba:	b487      	push	{r0, r1, r2, r7}
+ 80019bc:	1c21      	adds	r1, r4, #0
+ 80019be:	f7fe fc7b 	bl	80002b8 <asm_helprec_internal>
+ 80019c2:	bc87      	pop	{r0, r1, r2, r7}
+ 80019c4:	3004      	adds	r0, #4
+ 80019c6:	3204      	adds	r2, #4
+ 80019c8:	2403      	movs	r4, #3
+ 80019ca:	403c      	ands	r4, r7
+ 80019cc:	08bf      	lsrs	r7, r7, #2
+ 80019ce:	b487      	push	{r0, r1, r2, r7}
+ 80019d0:	1c21      	adds	r1, r4, #0
+ 80019d2:	f7fe fc71 	bl	80002b8 <asm_helprec_internal>
+ 80019d6:	bc87      	pop	{r0, r1, r2, r7}
+ 80019d8:	3004      	adds	r0, #4
+ 80019da:	3204      	adds	r2, #4
+ 80019dc:	2403      	movs	r4, #3
+ 80019de:	403c      	ands	r4, r7
+ 80019e0:	08bf      	lsrs	r7, r7, #2
+ 80019e2:	b487      	push	{r0, r1, r2, r7}
+ 80019e4:	1c21      	adds	r1, r4, #0
+ 80019e6:	f7fe fc67 	bl	80002b8 <asm_helprec_internal>
+ 80019ea:	bc87      	pop	{r0, r1, r2, r7}
+ 80019ec:	3004      	adds	r0, #4
+ 80019ee:	3204      	adds	r2, #4
+ 80019f0:	2403      	movs	r4, #3
+ 80019f2:	403c      	ands	r4, r7
+ 80019f4:	08bf      	lsrs	r7, r7, #2
+ 80019f6:	b487      	push	{r0, r1, r2, r7}
+ 80019f8:	1c21      	adds	r1, r4, #0
+ 80019fa:	f7fe fc5d 	bl	80002b8 <asm_helprec_internal>
+ 80019fe:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a00:	3004      	adds	r0, #4
+ 8001a02:	3204      	adds	r2, #4
+ 8001a04:	2403      	movs	r4, #3
+ 8001a06:	403c      	ands	r4, r7
+ 8001a08:	08bf      	lsrs	r7, r7, #2
+ 8001a0a:	b487      	push	{r0, r1, r2, r7}
+ 8001a0c:	1c21      	adds	r1, r4, #0
+ 8001a0e:	f7fe fc53 	bl	80002b8 <asm_helprec_internal>
+ 8001a12:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a14:	3004      	adds	r0, #4
+ 8001a16:	3204      	adds	r2, #4
+ 8001a18:	2403      	movs	r4, #3
+ 8001a1a:	403c      	ands	r4, r7
+ 8001a1c:	08bf      	lsrs	r7, r7, #2
+ 8001a1e:	b487      	push	{r0, r1, r2, r7}
+ 8001a20:	1c21      	adds	r1, r4, #0
+ 8001a22:	f7fe fc49 	bl	80002b8 <asm_helprec_internal>
+ 8001a26:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a28:	3004      	adds	r0, #4
+ 8001a2a:	3204      	adds	r2, #4
+ 8001a2c:	2403      	movs	r4, #3
+ 8001a2e:	403c      	ands	r4, r7
+ 8001a30:	08bf      	lsrs	r7, r7, #2
+ 8001a32:	b487      	push	{r0, r1, r2, r7}
+ 8001a34:	1c21      	adds	r1, r4, #0
+ 8001a36:	f7fe fc3f 	bl	80002b8 <asm_helprec_internal>
+ 8001a3a:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a3c:	3004      	adds	r0, #4
+ 8001a3e:	3204      	adds	r2, #4
+ 8001a40:	2403      	movs	r4, #3
+ 8001a42:	403c      	ands	r4, r7
+ 8001a44:	08bf      	lsrs	r7, r7, #2
+ 8001a46:	b487      	push	{r0, r1, r2, r7}
+ 8001a48:	1c21      	adds	r1, r4, #0
+ 8001a4a:	f7fe fc35 	bl	80002b8 <asm_helprec_internal>
+ 8001a4e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a50:	3004      	adds	r0, #4
+ 8001a52:	3204      	adds	r2, #4
+ 8001a54:	2403      	movs	r4, #3
+ 8001a56:	403c      	ands	r4, r7
+ 8001a58:	08bf      	lsrs	r7, r7, #2
+ 8001a5a:	b487      	push	{r0, r1, r2, r7}
+ 8001a5c:	1c21      	adds	r1, r4, #0
+ 8001a5e:	f7fe fc2b 	bl	80002b8 <asm_helprec_internal>
+ 8001a62:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a64:	3004      	adds	r0, #4
+ 8001a66:	3204      	adds	r2, #4
+ 8001a68:	2403      	movs	r4, #3
+ 8001a6a:	403c      	ands	r4, r7
+ 8001a6c:	08bf      	lsrs	r7, r7, #2
+ 8001a6e:	b487      	push	{r0, r1, r2, r7}
+ 8001a70:	1c21      	adds	r1, r4, #0
+ 8001a72:	f7fe fc21 	bl	80002b8 <asm_helprec_internal>
+ 8001a76:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a78:	3004      	adds	r0, #4
+ 8001a7a:	3204      	adds	r2, #4
+ 8001a7c:	2403      	movs	r4, #3
+ 8001a7e:	403c      	ands	r4, r7
+ 8001a80:	08bf      	lsrs	r7, r7, #2
+ 8001a82:	b487      	push	{r0, r1, r2, r7}
+ 8001a84:	1c21      	adds	r1, r4, #0
+ 8001a86:	f7fe fc17 	bl	80002b8 <asm_helprec_internal>
+ 8001a8a:	bc87      	pop	{r0, r1, r2, r7}
+ 8001a8c:	3004      	adds	r0, #4
+ 8001a8e:	3204      	adds	r2, #4
+ 8001a90:	2403      	movs	r4, #3
+ 8001a92:	403c      	ands	r4, r7
+ 8001a94:	08bf      	lsrs	r7, r7, #2
+ 8001a96:	b487      	push	{r0, r1, r2, r7}
+ 8001a98:	1c21      	adds	r1, r4, #0
+ 8001a9a:	f7fe fc0d 	bl	80002b8 <asm_helprec_internal>
+ 8001a9e:	bc87      	pop	{r0, r1, r2, r7}
+ 8001aa0:	3004      	adds	r0, #4
+ 8001aa2:	3204      	adds	r2, #4
+ 8001aa4:	2403      	movs	r4, #3
+ 8001aa6:	403c      	ands	r4, r7
+ 8001aa8:	08bf      	lsrs	r7, r7, #2
+ 8001aaa:	b487      	push	{r0, r1, r2, r7}
+ 8001aac:	1c21      	adds	r1, r4, #0
+ 8001aae:	f7fe fc03 	bl	80002b8 <asm_helprec_internal>
+ 8001ab2:	bc87      	pop	{r0, r1, r2, r7}
+ 8001ab4:	3004      	adds	r0, #4
+ 8001ab6:	3204      	adds	r2, #4
+ 8001ab8:	2403      	movs	r4, #3
+ 8001aba:	403c      	ands	r4, r7
+ 8001abc:	08bf      	lsrs	r7, r7, #2
+ 8001abe:	b487      	push	{r0, r1, r2, r7}
+ 8001ac0:	1c21      	adds	r1, r4, #0
+ 8001ac2:	f7fe fbf9 	bl	80002b8 <asm_helprec_internal>
+ 8001ac6:	bc87      	pop	{r0, r1, r2, r7}
+ 8001ac8:	3004      	adds	r0, #4
+ 8001aca:	3204      	adds	r2, #4
+ 8001acc:	2403      	movs	r4, #3
+ 8001ace:	403c      	ands	r4, r7
+ 8001ad0:	08bf      	lsrs	r7, r7, #2
+ 8001ad2:	b487      	push	{r0, r1, r2, r7}
+ 8001ad4:	1c21      	adds	r1, r4, #0
+ 8001ad6:	f7fe fbef 	bl	80002b8 <asm_helprec_internal>
+ 8001ada:	bc87      	pop	{r0, r1, r2, r7}
+ 8001adc:	3004      	adds	r0, #4
+ 8001ade:	3204      	adds	r2, #4
+ 8001ae0:	2403      	movs	r4, #3
+ 8001ae2:	403c      	ands	r4, r7
+ 8001ae4:	08bf      	lsrs	r7, r7, #2
+ 8001ae6:	b487      	push	{r0, r1, r2, r7}
+ 8001ae8:	1c21      	adds	r1, r4, #0
+ 8001aea:	f7fe fbe5 	bl	80002b8 <asm_helprec_internal>
+ 8001aee:	bc87      	pop	{r0, r1, r2, r7}
+ 8001af0:	3004      	adds	r0, #4
+ 8001af2:	3204      	adds	r2, #4
+ 8001af4:	bdf0      	pop	{r4, r5, r6, r7, pc}
+
+08001af6 <asm_rec>:
+ 8001af6:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 8001af8:	4644      	mov	r4, r8
+ 8001afa:	b410      	push	{r4}
+ 8001afc:	2303      	movs	r3, #3
+ 8001afe:	041b      	lsls	r3, r3, #16
+ 8001b00:	3310      	adds	r3, #16
+ 8001b02:	4698      	mov	r8, r3
+ 8001b04:	4064      	eors	r4, r4
+ 8001b06:	406d      	eors	r5, r5
+ 8001b08:	4076      	eors	r6, r6
+ 8001b0a:	407f      	eors	r7, r7
+ 8001b0c:	c0f0      	stmia	r0!, {r4, r5, r6, r7}
+ 8001b0e:	c0f0      	stmia	r0!, {r4, r5, r6, r7}
+ 8001b10:	3820      	subs	r0, #32
+ 8001b12:	405b      	eors	r3, r3
+ 8001b14:	3804      	subs	r0, #4
+ 8001b16:	b401      	push	{r0}
+ 8001b18:	f7fe fd7c 	bl	8000614 <asm_8bits_key>
+ 8001b1c:	1c05      	adds	r5, r0, #0
+ 8001b1e:	bc01      	pop	{r0}
+ 8001b20:	2304      	movs	r3, #4
+ 8001b22:	b421      	push	{r0, r5}
+ 8001b24:	f7fe fd76 	bl	8000614 <asm_8bits_key>
+ 8001b28:	0204      	lsls	r4, r0, #8
+ 8001b2a:	bc21      	pop	{r0, r5}
+ 8001b2c:	4325      	orrs	r5, r4
+ 8001b2e:	2304      	movs	r3, #4
+ 8001b30:	b421      	push	{r0, r5}
+ 8001b32:	f7fe fd6f 	bl	8000614 <asm_8bits_key>
+ 8001b36:	0404      	lsls	r4, r0, #16
+ 8001b38:	bc21      	pop	{r0, r5}
+ 8001b3a:	4325      	orrs	r5, r4
+ 8001b3c:	2304      	movs	r3, #4
+ 8001b3e:	b421      	push	{r0, r5}
+ 8001b40:	f7fe fd68 	bl	8000614 <asm_8bits_key>
+ 8001b44:	0604      	lsls	r4, r0, #24
+ 8001b46:	bc21      	pop	{r0, r5}
+ 8001b48:	4325      	orrs	r5, r4
+ 8001b4a:	3004      	adds	r0, #4
+ 8001b4c:	6005      	str	r5, [r0, #0]
+ 8001b4e:	2304      	movs	r3, #4
+ 8001b50:	b401      	push	{r0}
+ 8001b52:	f7fe fd5f 	bl	8000614 <asm_8bits_key>
+ 8001b56:	1c05      	adds	r5, r0, #0
+ 8001b58:	bc01      	pop	{r0}
+ 8001b5a:	2304      	movs	r3, #4
+ 8001b5c:	b421      	push	{r0, r5}
+ 8001b5e:	f7fe fd59 	bl	8000614 <asm_8bits_key>
+ 8001b62:	0204      	lsls	r4, r0, #8
+ 8001b64:	bc21      	pop	{r0, r5}
+ 8001b66:	4325      	orrs	r5, r4
+ 8001b68:	2304      	movs	r3, #4
+ 8001b6a:	b421      	push	{r0, r5}
+ 8001b6c:	f7fe fd52 	bl	8000614 <asm_8bits_key>
+ 8001b70:	0404      	lsls	r4, r0, #16
+ 8001b72:	bc21      	pop	{r0, r5}
+ 8001b74:	4325      	orrs	r5, r4
+ 8001b76:	2304      	movs	r3, #4
+ 8001b78:	b421      	push	{r0, r5}
+ 8001b7a:	f7fe fd4b 	bl	8000614 <asm_8bits_key>
+ 8001b7e:	0604      	lsls	r4, r0, #24
+ 8001b80:	bc21      	pop	{r0, r5}
+ 8001b82:	4325      	orrs	r5, r4
+ 8001b84:	3004      	adds	r0, #4
+ 8001b86:	6005      	str	r5, [r0, #0]
+ 8001b88:	2304      	movs	r3, #4
+ 8001b8a:	b401      	push	{r0}
+ 8001b8c:	f7fe fd42 	bl	8000614 <asm_8bits_key>
+ 8001b90:	1c05      	adds	r5, r0, #0
+ 8001b92:	bc01      	pop	{r0}
+ 8001b94:	2304      	movs	r3, #4
+ 8001b96:	b421      	push	{r0, r5}
+ 8001b98:	f7fe fd3c 	bl	8000614 <asm_8bits_key>
+ 8001b9c:	0204      	lsls	r4, r0, #8
+ 8001b9e:	bc21      	pop	{r0, r5}
+ 8001ba0:	4325      	orrs	r5, r4
+ 8001ba2:	2304      	movs	r3, #4
+ 8001ba4:	b421      	push	{r0, r5}
+ 8001ba6:	f7fe fd35 	bl	8000614 <asm_8bits_key>
+ 8001baa:	0404      	lsls	r4, r0, #16
+ 8001bac:	bc21      	pop	{r0, r5}
+ 8001bae:	4325      	orrs	r5, r4
+ 8001bb0:	2304      	movs	r3, #4
+ 8001bb2:	b421      	push	{r0, r5}
+ 8001bb4:	f7fe fd2e 	bl	8000614 <asm_8bits_key>
+ 8001bb8:	0604      	lsls	r4, r0, #24
+ 8001bba:	bc21      	pop	{r0, r5}
+ 8001bbc:	4325      	orrs	r5, r4
+ 8001bbe:	3004      	adds	r0, #4
+ 8001bc0:	6005      	str	r5, [r0, #0]
+ 8001bc2:	2304      	movs	r3, #4
+ 8001bc4:	b401      	push	{r0}
+ 8001bc6:	f7fe fd25 	bl	8000614 <asm_8bits_key>
+ 8001bca:	1c05      	adds	r5, r0, #0
+ 8001bcc:	bc01      	pop	{r0}
+ 8001bce:	2304      	movs	r3, #4
+ 8001bd0:	b421      	push	{r0, r5}
+ 8001bd2:	f7fe fd1f 	bl	8000614 <asm_8bits_key>
+ 8001bd6:	0204      	lsls	r4, r0, #8
+ 8001bd8:	bc21      	pop	{r0, r5}
+ 8001bda:	4325      	orrs	r5, r4
+ 8001bdc:	2304      	movs	r3, #4
+ 8001bde:	b421      	push	{r0, r5}
+ 8001be0:	f7fe fd18 	bl	8000614 <asm_8bits_key>
+ 8001be4:	0404      	lsls	r4, r0, #16
+ 8001be6:	bc21      	pop	{r0, r5}
+ 8001be8:	4325      	orrs	r5, r4
+ 8001bea:	2304      	movs	r3, #4
+ 8001bec:	b421      	push	{r0, r5}
+ 8001bee:	f7fe fd11 	bl	8000614 <asm_8bits_key>
+ 8001bf2:	0604      	lsls	r4, r0, #24
+ 8001bf4:	bc21      	pop	{r0, r5}
+ 8001bf6:	4325      	orrs	r5, r4
+ 8001bf8:	3004      	adds	r0, #4
+ 8001bfa:	6005      	str	r5, [r0, #0]
+ 8001bfc:	2304      	movs	r3, #4
+ 8001bfe:	b401      	push	{r0}
+ 8001c00:	f7fe fd08 	bl	8000614 <asm_8bits_key>
+ 8001c04:	1c05      	adds	r5, r0, #0
+ 8001c06:	bc01      	pop	{r0}
+ 8001c08:	2304      	movs	r3, #4
+ 8001c0a:	b421      	push	{r0, r5}
+ 8001c0c:	f7fe fd02 	bl	8000614 <asm_8bits_key>
+ 8001c10:	0204      	lsls	r4, r0, #8
+ 8001c12:	bc21      	pop	{r0, r5}
+ 8001c14:	4325      	orrs	r5, r4
+ 8001c16:	2304      	movs	r3, #4
+ 8001c18:	b421      	push	{r0, r5}
+ 8001c1a:	f7fe fcfb 	bl	8000614 <asm_8bits_key>
+ 8001c1e:	0404      	lsls	r4, r0, #16
+ 8001c20:	bc21      	pop	{r0, r5}
+ 8001c22:	4325      	orrs	r5, r4
+ 8001c24:	2304      	movs	r3, #4
+ 8001c26:	b421      	push	{r0, r5}
+ 8001c28:	f7fe fcf4 	bl	8000614 <asm_8bits_key>
+ 8001c2c:	0604      	lsls	r4, r0, #24
+ 8001c2e:	bc21      	pop	{r0, r5}
+ 8001c30:	4325      	orrs	r5, r4
+ 8001c32:	3004      	adds	r0, #4
+ 8001c34:	6005      	str	r5, [r0, #0]
+ 8001c36:	2304      	movs	r3, #4
+ 8001c38:	b401      	push	{r0}
+ 8001c3a:	f7fe fceb 	bl	8000614 <asm_8bits_key>
+ 8001c3e:	1c05      	adds	r5, r0, #0
+ 8001c40:	bc01      	pop	{r0}
+ 8001c42:	2304      	movs	r3, #4
+ 8001c44:	b421      	push	{r0, r5}
+ 8001c46:	f7fe fce5 	bl	8000614 <asm_8bits_key>
+ 8001c4a:	0204      	lsls	r4, r0, #8
+ 8001c4c:	bc21      	pop	{r0, r5}
+ 8001c4e:	4325      	orrs	r5, r4
+ 8001c50:	2304      	movs	r3, #4
+ 8001c52:	b421      	push	{r0, r5}
+ 8001c54:	f7fe fcde 	bl	8000614 <asm_8bits_key>
+ 8001c58:	0404      	lsls	r4, r0, #16
+ 8001c5a:	bc21      	pop	{r0, r5}
+ 8001c5c:	4325      	orrs	r5, r4
+ 8001c5e:	2304      	movs	r3, #4
+ 8001c60:	b421      	push	{r0, r5}
+ 8001c62:	f7fe fcd7 	bl	8000614 <asm_8bits_key>
+ 8001c66:	0604      	lsls	r4, r0, #24
+ 8001c68:	bc21      	pop	{r0, r5}
+ 8001c6a:	4325      	orrs	r5, r4
+ 8001c6c:	3004      	adds	r0, #4
+ 8001c6e:	6005      	str	r5, [r0, #0]
+ 8001c70:	2304      	movs	r3, #4
+ 8001c72:	b401      	push	{r0}
+ 8001c74:	f7fe fcce 	bl	8000614 <asm_8bits_key>
+ 8001c78:	1c05      	adds	r5, r0, #0
+ 8001c7a:	bc01      	pop	{r0}
+ 8001c7c:	2304      	movs	r3, #4
+ 8001c7e:	b421      	push	{r0, r5}
+ 8001c80:	f7fe fcc8 	bl	8000614 <asm_8bits_key>
+ 8001c84:	0204      	lsls	r4, r0, #8
+ 8001c86:	bc21      	pop	{r0, r5}
+ 8001c88:	4325      	orrs	r5, r4
+ 8001c8a:	2304      	movs	r3, #4
+ 8001c8c:	b421      	push	{r0, r5}
+ 8001c8e:	f7fe fcc1 	bl	8000614 <asm_8bits_key>
+ 8001c92:	0404      	lsls	r4, r0, #16
+ 8001c94:	bc21      	pop	{r0, r5}
+ 8001c96:	4325      	orrs	r5, r4
+ 8001c98:	2304      	movs	r3, #4
+ 8001c9a:	b421      	push	{r0, r5}
+ 8001c9c:	f7fe fcba 	bl	8000614 <asm_8bits_key>
+ 8001ca0:	0604      	lsls	r4, r0, #24
+ 8001ca2:	bc21      	pop	{r0, r5}
+ 8001ca4:	4325      	orrs	r5, r4
+ 8001ca6:	3004      	adds	r0, #4
+ 8001ca8:	6005      	str	r5, [r0, #0]
+ 8001caa:	2304      	movs	r3, #4
+ 8001cac:	b401      	push	{r0}
+ 8001cae:	f7fe fcb1 	bl	8000614 <asm_8bits_key>
+ 8001cb2:	1c05      	adds	r5, r0, #0
+ 8001cb4:	bc01      	pop	{r0}
+ 8001cb6:	2304      	movs	r3, #4
+ 8001cb8:	b421      	push	{r0, r5}
+ 8001cba:	f7fe fcab 	bl	8000614 <asm_8bits_key>
+ 8001cbe:	0204      	lsls	r4, r0, #8
+ 8001cc0:	bc21      	pop	{r0, r5}
+ 8001cc2:	4325      	orrs	r5, r4
+ 8001cc4:	2304      	movs	r3, #4
+ 8001cc6:	b421      	push	{r0, r5}
+ 8001cc8:	f7fe fca4 	bl	8000614 <asm_8bits_key>
+ 8001ccc:	0404      	lsls	r4, r0, #16
+ 8001cce:	bc21      	pop	{r0, r5}
+ 8001cd0:	4325      	orrs	r5, r4
+ 8001cd2:	2304      	movs	r3, #4
+ 8001cd4:	b421      	push	{r0, r5}
+ 8001cd6:	f7fe fc9d 	bl	8000614 <asm_8bits_key>
+ 8001cda:	0604      	lsls	r4, r0, #24
+ 8001cdc:	bc21      	pop	{r0, r5}
+ 8001cde:	4325      	orrs	r5, r4
+ 8001ce0:	3004      	adds	r0, #4
+ 8001ce2:	6005      	str	r5, [r0, #0]
+ 8001ce4:	bc10      	pop	{r4}
+ 8001ce6:	46a0      	mov	r8, r4
+ 8001ce8:	bdf0      	pop	{r4, r5, r6, r7, pc}
+ 8001cea:	46c0      	nop			; (mov r8, r8)
+
+08001cec <srand>:
+ 8001cec:	2200      	movs	r2, #0
+ 8001cee:	4b03      	ldr	r3, [pc, #12]	; (8001cfc <srand+0x10>)
+ 8001cf0:	681b      	ldr	r3, [r3, #0]
+ 8001cf2:	33a8      	adds	r3, #168	; 0xa8
+ 8001cf4:	6018      	str	r0, [r3, #0]
+ 8001cf6:	605a      	str	r2, [r3, #4]
+ 8001cf8:	4770      	bx	lr
+ 8001cfa:	46c0      	nop			; (mov r8, r8)
+ 8001cfc:	20000000 	.word	0x20000000
+
+08001d00 <rand>:
+ 8001d00:	4b09      	ldr	r3, [pc, #36]	; (8001d28 <rand+0x28>)
+ 8001d02:	b510      	push	{r4, lr}
+ 8001d04:	681c      	ldr	r4, [r3, #0]
+ 8001d06:	4a09      	ldr	r2, [pc, #36]	; (8001d2c <rand+0x2c>)
+ 8001d08:	34a8      	adds	r4, #168	; 0xa8
+ 8001d0a:	6820      	ldr	r0, [r4, #0]
+ 8001d0c:	6861      	ldr	r1, [r4, #4]
+ 8001d0e:	4b08      	ldr	r3, [pc, #32]	; (8001d30 <rand+0x30>)
+ 8001d10:	f000 f83e 	bl	8001d90 <__aeabi_lmul>
+ 8001d14:	2201      	movs	r2, #1
+ 8001d16:	2300      	movs	r3, #0
+ 8001d18:	1880      	adds	r0, r0, r2
+ 8001d1a:	4159      	adcs	r1, r3
+ 8001d1c:	6020      	str	r0, [r4, #0]
+ 8001d1e:	6061      	str	r1, [r4, #4]
+ 8001d20:	0048      	lsls	r0, r1, #1
+ 8001d22:	0840      	lsrs	r0, r0, #1
+ 8001d24:	bd10      	pop	{r4, pc}
+ 8001d26:	46c0      	nop			; (mov r8, r8)
+ 8001d28:	20000000 	.word	0x20000000
+ 8001d2c:	4c957f2d 	.word	0x4c957f2d
+ 8001d30:	5851f42d 	.word	0x5851f42d
+
+08001d34 <time>:
+ 8001d34:	b510      	push	{r4, lr}
+ 8001d36:	4b0b      	ldr	r3, [pc, #44]	; (8001d64 <time+0x30>)
+ 8001d38:	b084      	sub	sp, #16
+ 8001d3a:	0004      	movs	r4, r0
+ 8001d3c:	2200      	movs	r2, #0
+ 8001d3e:	4669      	mov	r1, sp
+ 8001d40:	6818      	ldr	r0, [r3, #0]
+ 8001d42:	f000 f811 	bl	8001d68 <_gettimeofday_r>
+ 8001d46:	2800      	cmp	r0, #0
+ 8001d48:	db07      	blt.n	8001d5a <time+0x26>
+ 8001d4a:	9800      	ldr	r0, [sp, #0]
+ 8001d4c:	9901      	ldr	r1, [sp, #4]
+ 8001d4e:	2c00      	cmp	r4, #0
+ 8001d50:	d001      	beq.n	8001d56 <time+0x22>
+ 8001d52:	6020      	str	r0, [r4, #0]
+ 8001d54:	6061      	str	r1, [r4, #4]
+ 8001d56:	b004      	add	sp, #16
+ 8001d58:	bd10      	pop	{r4, pc}
+ 8001d5a:	2001      	movs	r0, #1
+ 8001d5c:	4240      	negs	r0, r0
+ 8001d5e:	17c1      	asrs	r1, r0, #31
+ 8001d60:	e7f5      	b.n	8001d4e <time+0x1a>
+ 8001d62:	46c0      	nop			; (mov r8, r8)
+ 8001d64:	20000000 	.word	0x20000000
+
+08001d68 <_gettimeofday_r>:
+ 8001d68:	2300      	movs	r3, #0
+ 8001d6a:	b570      	push	{r4, r5, r6, lr}
+ 8001d6c:	4d07      	ldr	r5, [pc, #28]	; (8001d8c <_gettimeofday_r+0x24>)
+ 8001d6e:	0004      	movs	r4, r0
+ 8001d70:	0008      	movs	r0, r1
+ 8001d72:	0011      	movs	r1, r2
+ 8001d74:	602b      	str	r3, [r5, #0]
+ 8001d76:	f000 f839 	bl	8001dec <_gettimeofday>
+ 8001d7a:	1c43      	adds	r3, r0, #1
+ 8001d7c:	d000      	beq.n	8001d80 <_gettimeofday_r+0x18>
+ 8001d7e:	bd70      	pop	{r4, r5, r6, pc}
+ 8001d80:	682b      	ldr	r3, [r5, #0]
+ 8001d82:	2b00      	cmp	r3, #0
+ 8001d84:	d0fb      	beq.n	8001d7e <_gettimeofday_r+0x16>
+ 8001d86:	6023      	str	r3, [r4, #0]
+ 8001d88:	e7f9      	b.n	8001d7e <_gettimeofday_r+0x16>
+ 8001d8a:	46c0      	nop			; (mov r8, r8)
+ 8001d8c:	20000430 	.word	0x20000430
+
+08001d90 <__aeabi_lmul>:
+ 8001d90:	b5f0      	push	{r4, r5, r6, r7, lr}
+ 8001d92:	46ce      	mov	lr, r9
+ 8001d94:	4647      	mov	r7, r8
+ 8001d96:	b580      	push	{r7, lr}
+ 8001d98:	0007      	movs	r7, r0
+ 8001d9a:	4699      	mov	r9, r3
+ 8001d9c:	0c3b      	lsrs	r3, r7, #16
+ 8001d9e:	469c      	mov	ip, r3
+ 8001da0:	0413      	lsls	r3, r2, #16
+ 8001da2:	0c1b      	lsrs	r3, r3, #16
+ 8001da4:	001d      	movs	r5, r3
+ 8001da6:	000e      	movs	r6, r1
+ 8001da8:	4661      	mov	r1, ip
+ 8001daa:	0400      	lsls	r0, r0, #16
+ 8001dac:	0c14      	lsrs	r4, r2, #16
+ 8001dae:	0c00      	lsrs	r0, r0, #16
+ 8001db0:	4345      	muls	r5, r0
+ 8001db2:	434b      	muls	r3, r1
+ 8001db4:	4360      	muls	r0, r4
+ 8001db6:	4361      	muls	r1, r4
+ 8001db8:	18c0      	adds	r0, r0, r3
+ 8001dba:	0c2c      	lsrs	r4, r5, #16
+ 8001dbc:	1820      	adds	r0, r4, r0
+ 8001dbe:	468c      	mov	ip, r1
+ 8001dc0:	4283      	cmp	r3, r0
+ 8001dc2:	d903      	bls.n	8001dcc <__aeabi_lmul+0x3c>
+ 8001dc4:	2380      	movs	r3, #128	; 0x80
+ 8001dc6:	025b      	lsls	r3, r3, #9
+ 8001dc8:	4698      	mov	r8, r3
+ 8001dca:	44c4      	add	ip, r8
+ 8001dcc:	4649      	mov	r1, r9
+ 8001dce:	4379      	muls	r1, r7
+ 8001dd0:	4372      	muls	r2, r6
+ 8001dd2:	0c03      	lsrs	r3, r0, #16
+ 8001dd4:	4463      	add	r3, ip
+ 8001dd6:	042d      	lsls	r5, r5, #16
+ 8001dd8:	0c2d      	lsrs	r5, r5, #16
+ 8001dda:	18c9      	adds	r1, r1, r3
+ 8001ddc:	0400      	lsls	r0, r0, #16
+ 8001dde:	1940      	adds	r0, r0, r5
+ 8001de0:	1889      	adds	r1, r1, r2
+ 8001de2:	bcc0      	pop	{r6, r7}
+ 8001de4:	46b9      	mov	r9, r7
+ 8001de6:	46b0      	mov	r8, r6
+ 8001de8:	bdf0      	pop	{r4, r5, r6, r7, pc}
+ 8001dea:	46c0      	nop			; (mov r8, r8)
+
+08001dec <_gettimeofday>:
+ 8001dec:	2258      	movs	r2, #88	; 0x58
+ 8001dee:	2001      	movs	r0, #1
+ 8001df0:	4b01      	ldr	r3, [pc, #4]	; (8001df8 <_gettimeofday+0xc>)
+ 8001df2:	4240      	negs	r0, r0
+ 8001df4:	601a      	str	r2, [r3, #0]
+ 8001df6:	4770      	bx	lr
+ 8001df8:	20000430 	.word	0x20000430

@@ -1,0 +1,4792 @@
+########################################
+
+GENERATING TRACES...
+
+STMIA 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+TRACE NO: 0000000001
+STR (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+BX 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+LSL (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ASR (1) two register immediate 
+ADD (3) three registers 
+EOR 
+LSR (1) two register immediate 
+LSL (1) 
+BL 
+MOV (1) immediate 
+MOV (1) immediate 
+LSL (1) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+ADD (5) rd = pc plus immediate 
+LDRB (2) 
+ADD (3) three registers 
+BX 
+LDR (3) 
+SUB (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+LSL (1) 
+ADD (2) big immediate one register 
+LSL (2) two register 
+MOV (1) immediate 
+SUB (3) 
+LSR (2) two register 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+LDR (3) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+SUB (4) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+MOV (1) immediate 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+LDR (4) 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+MOV (3) 
+ORR 
+MOV (1) immediate 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+MOV (3) 
+ORR 
+LSL (1) 
+MOV (1) immediate 
+STR (3) 
+LDR (4) 
+MOV (3) 
+ADD (2) big immediate one register 
+MOV (3) 
+MOV (3) 
+EOR 
+STR (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSL (1) 
+LDR (2) three register 
+MOV (3) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+MUL 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+MUL 
+MOV (3) 
+MUL 
+ADD (4) two registers one or both high no flags 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+MUL 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+CMP (3) high register 
+B (1) conditional branch 
+MOV (3) 
+LSR (1) two register immediate 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+MUL 
+MOV (3) 
+MOV (3) 
+MUL 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+MUL 
+MUL 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (3) three registers 
+CMP (3) high register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSL (1) 
+ADD (3) three registers 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+MUL 
+MUL 
+MOV (3) 
+LSL (1) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+MUL 
+MUL 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+CMP (3) high register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSL (1) 
+ADD (3) three registers 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+MUL 
+MUL 
+MUL 
+MUL 
+LSR (1) two register immediate 
+MOV (3) 
+ADD (3) three registers 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+LDR (4) 
+MOV (3) 
+LDR (4) 
+ADD (4) two registers one or both high no flags 
+MOV (3) 
+CMP (2) compare register 
+SBC 
+ADD (3) three registers 
+CMP (2) compare register 
+SBC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+NEG 
+ADD (3) three registers 
+MOV (3) 
+MOV (3) 
+NEG 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+CMP (2) compare register 
+SBC 
+CMP (3) high register 
+SBC 
+CMP (3) high register 
+SBC 
+CMP (3) high register 
+SBC 
+NEG 
+NEG 
+ORR 
+LSR (1) two register immediate 
+NEG 
+NEG 
+ORR 
+LDR (4) 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+MOV (3) 
+LSR (1) two register immediate 
+LDR (4) 
+LSL (1) 
+ORR 
+SUB (1) 
+SBC 
+MOV (3) 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+ORR 
+LSL (1) 
+B (1) conditional branch 
+B (2) unconditional branch 
+LDR (4) 
+MOV (3) 
+B (2) unconditional branch 
+LDR (3) 
+ADD (4) two registers one or both high no flags 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+ORR 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+LDR (4) 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+ADD (7) sp plus immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+LDR (3) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+SUB (4) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+MOV (3) 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+MOV (1) immediate 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+ORR 
+MOV (1) immediate 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+SUB (3) 
+ORR 
+MOV (3) 
+LSL (1) 
+MOV (1) immediate 
+LSL (1) 
+EOR 
+MOV (3) 
+MOV (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSL (1) 
+LDR (2) three register 
+MOV (3) 
+CMP (3) high register 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+ORR 
+LSL (1) 
+B (2) unconditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+ORR 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MOV (3) 
+STR (3) 
+STR (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+ADC 
+CPY copy high register 
+BX 
+LSL (1) 
+MUL 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+LDR (4) 
+LSR (1) two register immediate 
+MUL 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+LSL (1) 
+ORR 
+MOV (3) 
+MOV (3) 
+LDR (4) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+STR (3) 
+LDR (4) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MUL 
+LSR (1) two register immediate 
+MUL 
+STR (3) 
+MUL 
+MUL 
+LSR (1) two register immediate 
+MOV (3) 
+ADD (3) three registers 
+ADD (4) two registers one or both high no flags 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+ADD (3) three registers 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+SUB (3) 
+CMP (2) compare register 
+SBC 
+SUB (3) 
+NEG 
+SUB (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LDR (4) 
+LSL (1) 
+MUL 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LDR (4) 
+LSL (1) 
+MUL 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (4) 
+SUB (3) 
+LSL (1) 
+LSL (1) 
+ORR 
+LDR (4) 
+LSL (1) 
+LSR (1) two register immediate 
+MUL 
+MUL 
+MOV (3) 
+LSR (1) two register immediate 
+MUL 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+MUL 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADD (3) three registers 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+B (2) unconditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+LDR (3) 
+ADD (4) two registers one or both high no flags 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (3) 
+LSL (1) 
+ORR 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+MOV (3) 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+ADD (7) sp plus immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (1) immediate 
+LDR (3) 
+LSL (1) 
+LSL (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+MOV (1) immediate 
+NEG 
+B (2) unconditional branch 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+CMP (1) compare immediate 
+B (1) conditional branch 
+MOV (1) immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+LSL (1) 
+BL 
+LSL (1) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+LDR (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (1) immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+LDR (3) 
+SUB (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSR (2) two register 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+LSL (2) two register 
+LSL (1) 
+ORR 
+B (2) unconditional branch 
+NEG 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (2) unconditional branch 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+UXTH 
+LDR (4) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ASR (1) two register immediate 
+ADD (3) three registers 
+EOR 
+LSR (1) two register immediate 
+LSL (1) 
+BL 
+MOV (1) immediate 
+MOV (1) immediate 
+LSL (1) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+SUB (2) 
+ADD (5) rd = pc plus immediate 
+LDRB (2) 
+ADD (3) three registers 
+BX 
+LDR (3) 
+SUB (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+LSL (1) 
+ADD (2) big immediate one register 
+LSL (2) two register 
+MOV (1) immediate 
+SUB (3) 
+LSR (2) two register 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+LDR (3) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+SUB (4) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+MOV (1) immediate 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+LDR (4) 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+MOV (3) 
+ORR 
+MOV (1) immediate 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+MOV (3) 
+ORR 
+LSL (1) 
+MOV (1) immediate 
+STR (3) 
+LDR (4) 
+MOV (3) 
+ADD (2) big immediate one register 
+MOV (3) 
+MOV (3) 
+EOR 
+STR (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSL (1) 
+LDR (2) three register 
+MOV (3) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+MUL 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+MUL 
+MOV (3) 
+MUL 
+ADD (4) two registers one or both high no flags 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+MUL 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+CMP (3) high register 
+B (1) conditional branch 
+MOV (3) 
+LSR (1) two register immediate 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+MUL 
+MOV (3) 
+MOV (3) 
+MUL 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+MUL 
+MUL 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (3) three registers 
+CMP (3) high register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSL (1) 
+ADD (3) three registers 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+MUL 
+MUL 
+MOV (3) 
+LSL (1) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+MUL 
+MUL 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+CMP (3) high register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSL (1) 
+ADD (3) three registers 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+MUL 
+MUL 
+MUL 
+MUL 
+LSR (1) two register immediate 
+MOV (3) 
+ADD (3) three registers 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+LDR (4) 
+MOV (3) 
+LDR (4) 
+ADD (4) two registers one or both high no flags 
+MOV (3) 
+CMP (2) compare register 
+SBC 
+ADD (3) three registers 
+CMP (2) compare register 
+SBC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+NEG 
+ADD (3) three registers 
+MOV (3) 
+MOV (3) 
+NEG 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+CMP (2) compare register 
+SBC 
+CMP (3) high register 
+SBC 
+CMP (3) high register 
+SBC 
+CMP (3) high register 
+SBC 
+NEG 
+NEG 
+ORR 
+LSR (1) two register immediate 
+NEG 
+NEG 
+ORR 
+LDR (4) 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+MOV (3) 
+LSR (1) two register immediate 
+LDR (4) 
+LSL (1) 
+ORR 
+SUB (1) 
+SBC 
+MOV (3) 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+ORR 
+LSL (1) 
+B (1) conditional branch 
+B (2) unconditional branch 
+LDR (4) 
+MOV (3) 
+B (2) unconditional branch 
+LDR (3) 
+ADD (4) two registers one or both high no flags 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+ORR 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+LDR (4) 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+ADD (7) sp plus immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+LDR (3) 
+MOV (1) immediate 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+SUB (4) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+MOV (3) 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+MOV (1) immediate 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+STR (3) 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+ORR 
+MOV (1) immediate 
+ADD (4) two registers one or both high no flags 
+LSL (1) 
+SUB (3) 
+ORR 
+MOV (3) 
+LSL (1) 
+MOV (1) immediate 
+LSL (1) 
+EOR 
+MOV (3) 
+MOV (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSL (1) 
+LDR (2) three register 
+MOV (3) 
+CMP (3) high register 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+ORR 
+LSL (1) 
+B (2) unconditional branch 
+LSL (1) 
+LSR (1) two register immediate 
+ORR 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MOV (3) 
+STR (3) 
+STR (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LSL (1) 
+MUL 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (3) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+ADC 
+CPY copy high register 
+BX 
+LSL (1) 
+MOV (3) 
+LSL (1) 
+MOV (3) 
+LDR (4) 
+LSR (1) two register immediate 
+MUL 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+LSL (1) 
+ORR 
+MOV (3) 
+MOV (3) 
+LDR (4) 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+STR (3) 
+LDR (4) 
+LSR (1) two register immediate 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+MUL 
+LSR (1) two register immediate 
+MUL 
+STR (3) 
+MUL 
+MUL 
+LSR (1) two register immediate 
+MOV (3) 
+ADD (3) three registers 
+ADD (4) two registers one or both high no flags 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+ADD (3) three registers 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+SUB (3) 
+CMP (2) compare register 
+SBC 
+SUB (3) 
+NEG 
+SUB (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LSL (1) 
+SUB (3) 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+B (1) conditional branch 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+ADC 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LDR (4) 
+LSL (1) 
+MUL 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+MOV (3) 
+BL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+MOV (1) immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+SUB (3) 
+B (1) conditional branch 
+CPY copy high register 
+ADC 
+CPY copy high register 
+BX 
+LDR (4) 
+LSL (1) 
+MUL 
+LSL (1) 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (4) 
+SUB (3) 
+LSL (1) 
+LSL (1) 
+ORR 
+LDR (4) 
+LSL (1) 
+LSR (1) two register immediate 
+MUL 
+MUL 
+MOV (3) 
+LSR (1) two register immediate 
+MUL 
+LSR (1) two register immediate 
+ADD (4) two registers one or both high no flags 
+ADD (4) two registers one or both high no flags 
+MUL 
+CMP (2) compare register 
+B (1) conditional branch 
+LSR (1) two register immediate 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADD (3) three registers 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+B (2) unconditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+LDR (3) 
+ADD (4) two registers one or both high no flags 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (1) conditional branch 
+LSR (1) two register immediate 
+MOV (3) 
+LSL (1) 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (3) 
+LSL (1) 
+ORR 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+B (2) unconditional branch 
+MOV (3) 
+LSL (1) 
+ORR 
+LSL (1) 
+ORR 
+LSL (1) 
+LSL (1) 
+ADD (7) sp plus immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (1) immediate 
+LDR (3) 
+LSL (1) 
+LSL (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (3) 
+MOV (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+LDR (3) 
+LSL (1) 
+MOV (3) 
+PUSH 
+PUSH 
+PUSH 
+LSL (1) 
+LSL (1) 
+MOV (3) 
+MOV (3) 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+CMP (2) compare register 
+B (1) conditional branch 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+MOV (1) immediate 
+NEG 
+B (2) unconditional branch 
+POP 
+POP 
+POP 
+MOV (3) 
+MOV (3) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+CMP (1) compare immediate 
+B (1) conditional branch 
+MOV (1) immediate 
+POP 
+POP 
+POP 
+POP 
+POP 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+LSL (1) 
+BL 
+LSL (1) 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+LDR (3) 
+LSL (1) 
+LSL (1) 
+LSL (1) 
+LSR (1) two register immediate 
+MOV (1) immediate 
+LSR (1) two register immediate 
+LSR (1) two register immediate 
+CMP (2) compare register 
+B (1) conditional branch 
+LDR (3) 
+CMP (2) compare register 
+B (1) conditional branch 
+MOV (1) immediate 
+LSL (1) 
+ORR 
+LDR (3) 
+SUB (3) 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LDR (3) 
+LSR (2) two register 
+MOV (3) 
+ADD (4) two registers one or both high no flags 
+LSL (2) two register 
+LSL (1) 
+ORR 
+B (2) unconditional branch 
+NEG 
+CMP (1) compare immediate 
+B (1) conditional branch 
+LSL (1) 
+B (2) unconditional branch 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+LSL (1) 
+UXTH 
+MOV (1) immediate 
+BL 
+PUSH 
+PUSH 
+PUSH 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+CMP (1) compare immediate 
+B (1) conditional branch 
+MOV (1) immediate 
+TST 
+REV 
+LSR (1) two register immediate 
+EOR 
+LDR (3) 
+ADD (4) two registers one or both high no flags 
+CPY copy high register 
+BL 
+CPY copy high register 
+ADD (3) three registers 
+REV 
+MOV (1) immediate 
+ADD (2) big immediate one register 
+MUL 
+MOV (1) immediate 
+SUB (1) 
+SUB (1) 
+SUB (1) 
+BIC 
+CPY copy high register 
+MOV (1) immediate 
+CMP (1) compare immediate 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+B (2) unconditional branch 
+ADD (3) three registers 
+CPY copy high register 
+CPY copy high register 
+ADD (2) big immediate one register 
+CMP (2) compare register 
+B (1) conditional branch 
+CPY copy high register 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (1) immediate 
+LSL (1) 
+MOV (1) immediate 
+EOR 
+MOV (1) immediate 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+POP 
+PUSH 
+
+########################################
+
+STARTING FIRST ORDER FIXED VS RANDOM T-TEST...
+
+2435 LEAKY INSTRUCTIONS/CYCLES FOUND
+
+########################################
+
+STARTING SECOND ORDER FIXED VS RANDOM T-TEST...
+
+NO MASKS TO ANALYSE
+
+
+########################################
+
+SUMMARY:
+cycle accurate model
+instructions/cylces 2435
+User provided traces: 200
+alpha=0.00001, standardised effect size=0.00000
+Power of the test=0.00001
+first order fixed vs random fail instructions/cycles 2435

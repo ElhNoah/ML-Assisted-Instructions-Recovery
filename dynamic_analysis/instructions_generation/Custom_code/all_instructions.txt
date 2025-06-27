@@ -1,0 +1,595 @@
+########################################
+
+GENERATING TRACES...
+
+STMIA 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+TRACE NO: 0000000001
+STR (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+BX 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+LDMIA 
+LDMIA 
+LDMIA 
+MOV (1) immediate 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (2) big immediate one register 
+B (2) unconditional branch 
+EOR 
+MUL 
+CMP (1) compare immediate 
+B (1) conditional branch 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+ADD (3) three registers 
+EOR 
+MUL 
+MOV (2) two low registers 
+BL 
+LSR (2) two register 
+EOR 
+MOV (1) immediate 
+EOR 
+EOR 
+EOR 
+EOR 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (1) immediate 
+LSL (1) 
+MOV (1) immediate 
+EOR 
+MOV (1) immediate 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+POP 
+PUSH 
+
+########################################
+
+STARTING FIRST ORDER FIXED VS RANDOM T-TEST...
+
+155 LEAKY INSTRUCTIONS/CYCLES FOUND
+
+########################################
+
+STARTING SECOND ORDER FIXED VS RANDOM T-TEST...
+
+NO MASKS TO ANALYSE
+
+
+########################################
+
+SUMMARY:
+cycle accurate model
+instructions/cylces 155
+User provided traces: 200
+alpha=0.00001, standardised effect size=0.00000
+Power of the test=0.00001
+first order fixed vs random fail instructions/cycles 155

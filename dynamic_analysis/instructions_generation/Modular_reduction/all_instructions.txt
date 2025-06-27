@@ -1,0 +1,1447 @@
+########################################
+
+GENERATING TRACES...
+
+STMIA 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+ADC 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+PUSH 
+PUSH 
+LDMIA 
+LDMIA 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+STMIA 
+PUSH 
+PUSH 
+LDMIA 
+PUSH 
+LDMIA 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+STMIA 
+POP 
+PUSH 
+PUSH 
+LDMIA 
+LDMIA 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+PUSH 
+LDMIA 
+PUSH 
+LDMIA 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+POP 
+ADC 
+ADC 
+POP 
+STMIA 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+PUSH 
+LDMIA 
+STMIA 
+LDMIA 
+STMIA 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+PUSH 
+LDMIA 
+PUSH 
+LDMIA 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+PUSH 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+PUSH 
+LDMIA 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+LDMIA 
+ADC 
+ADC 
+ADC 
+STMIA 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+POP 
+ADC 
+ADC 
+ADC 
+ADC 
+STMIA 
+ADC 
+ADC 
+ADC 
+ADC 
+ADC 
+STMIA 
+POP 
+POP 
+POP 
+POP 
+POP 
+PUSH 
+TRACE NO: 0000000001
+STR (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+BX 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+LSL (1) 
+ADD (6) rd = sp plus immediate 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MOV (1) immediate 
+MUL 
+MUL 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+LSL (1) 
+MOV (1) immediate 
+ADD (3) three registers 
+ADC 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+STR (1) 
+LSR (1) two register immediate 
+LSL (1) 
+ORR 
+MOV (1) immediate 
+MUL 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+MOV (1) immediate 
+ADC 
+LDR (1) two register immediate 
+LSR (1) two register immediate 
+UXTH 
+MUL 
+MUL 
+ADD (3) three registers 
+ADC 
+LSL (1) 
+LSR (1) two register immediate 
+ADD (3) three registers 
+ADC 
+STR (1) 
+LDR (1) two register immediate 
+ADD (3) three registers 
+STR (1) 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+POP 
+MOV (1) immediate 
+MOV (1) immediate 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+ADD (3) three registers 
+STR (1) 
+BL 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+PUSH 
+MOV (1) immediate 
+LSL (1) 
+MOV (1) immediate 
+EOR 
+MOV (1) immediate 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with two cycles 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+Instruction executed with one cycle 
+POP 
+PUSH 
+
+########################################
+
+STARTING FIRST ORDER FIXED VS RANDOM T-TEST...
+
+233 LEAKY INSTRUCTIONS/CYCLES FOUND
+
+########################################
+
+STARTING SECOND ORDER FIXED VS RANDOM T-TEST...
+
+NO MASKS TO ANALYSE
+
+
+########################################
+
+SUMMARY:
+cycle accurate model
+instructions/cylces 233
+User provided traces: 200
+alpha=0.00001, standardised effect size=0.00000
+Power of the test=0.00001
+first order fixed vs random fail instructions/cycles 233
