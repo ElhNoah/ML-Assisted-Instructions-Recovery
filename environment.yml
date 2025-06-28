@@ -1,4 +1,4 @@
-name: new
+name: test
 channels:
   - defaults
   - https://repo.anaconda.com/pkgs/main
@@ -164,6 +164,7 @@ dependencies:
   - nsight-compute=2024.1.1.4=h968f9c8_2
   - nspr=4.35=h6a678d5_0
   - nss=3.89.1=h6a678d5_0
+  - numpy=1.26.4=py39h5f9d8c6_0
   - numpy-base=1.26.4=py39hb5e798b_0
   - ocl-icd=2.3.2=h5eee18b_1
   - openjpeg=2.5.2=he7f1fd0_0
@@ -182,6 +183,7 @@ dependencies:
   - ptyprocess=0.7.0=pyhd3eb1b0_2
   - pure_eval=0.2.2=pyhd3eb1b0_0
   - pybind11-abi=4=hd3eb1b0_1
+  - pygments=2.19.1=py39h06a4308_0
   - pyparsing=3.2.0=py39h06a4308_0
   - pyqt=6.7.1=py39h6a678d5_0
   - pyqt6-sip=13.9.1=py39h5eee18b_0
@@ -200,6 +202,7 @@ dependencies:
   - scipy=1.13.1=py39h5f9d8c6_1
   - setuptools=75.8.0=py39h06a4308_0
   - sip=6.10.0=py39h6a678d5_0
+  - six=1.17.0=py39h06a4308_0
   - sqlite=3.45.3=h5eee18b_0
   - stack_data=0.2.0=pyhd3eb1b0_0
   - sysroot_linux-64=2.17=h57e8cba_10
@@ -210,7 +213,6 @@ dependencies:
   - tornado=6.4.2=py39h5eee18b_0
   - traitlets=5.14.3=py39h06a4308_0
   - typing_extensions=4.12.2=py39h06a4308_0
-  - tzdata=2025a=h04d1e81_0
   - unicodedata2=15.1.0=py39h5eee18b_1
   - unzip=6.0=h611a1e1_0
   - wcwidth=0.2.5=pyhd3eb1b0_0
@@ -276,14 +278,13 @@ dependencies:
       - markupsafe==3.0.2
       - mdurl==0.1.2
       - mistune==3.1.2
-      - ml-dtypes==0.5.1
+      - ml-dtypes==0.4.1
       - namex==0.0.8
       - nbclient==0.10.2
       - nbconvert==7.16.6
       - nbformat==5.10.4
       - notebook==7.3.2
       - notebook-shim==0.2.4
-      - numpy==2.0.2
       - nvidia-cublas-cu12==12.5.3.2
       - nvidia-cuda-cupti-cu12==12.5.82
       - nvidia-cuda-nvcc-cu12==12.5.82
@@ -299,14 +300,15 @@ dependencies:
       - opt-einsum==3.4.0
       - optree==0.14.1
       - overrides==7.7.0
+      - pandas==2.3.0
       - pandocfilters==1.5.1
       - prometheus-client==0.21.1
       - protobuf==5.29.3
       - pyarrow==19.0.1
       - pycparser==2.22
-      - pygments==2.19.1
       - pysocks==1.7.1
       - python-json-logger==3.3.0
+      - pytz==2025.2
       - pyyaml==6.0.2
       - referencing==0.36.2
       - requests==2.32.3
@@ -314,8 +316,8 @@ dependencies:
       - rfc3986-validator==0.1.1
       - rich==13.9.4
       - rpds-py==0.23.1
+      - seaborn==0.13.2
       - send2trash==1.8.3
-      - six==1.17.0
       - sniffio==1.3.1
       - soupsieve==2.6
       - tb-nightly==2.19.0a20250218
@@ -325,10 +327,10 @@ dependencies:
       - tensorflow-io-gcs-filesystem==0.37.1
       - termcolor==2.5.0
       - terminado==0.18.1
-      - tf-nightly==2.20.0.dev20250310
       - tinycss2==1.4.0
       - tqdm==4.67.1
       - types-python-dateutil==2.9.0.20241206
+      - tzdata==2025.2
       - uri-template==1.3.0
       - urllib3==2.3.0
       - webcolors==24.11.1
@@ -337,3 +339,4 @@ dependencies:
       - werkzeug==3.1.3
       - widgetsnbextension==4.0.13
       - wrapt==1.17.2
+prefix: /scratch/elhassan/miniconda3/envs/test30
