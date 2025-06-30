@@ -55,14 +55,14 @@ Overview:
 
 3. **ML Model Evaluation**  
    - Perform exploratory data analysis in `exploratory_data_analysis.ipynb`.  
-   - Compare eight architectures (MLP, Bi‑LSTM, CNN, Bi‑GRU, Post‑LN Transformer, Pre‑LN Transformer, gated‑LSTM, gated‑GRU) in `models_comparison/`.  
+   - Compare eight architectures (MLP, Bi‑LSTM, CNN, Bi‑GRU, Post‑LN Transformer, Pre‑LN Transformer, gated‑LSTM, gated‑GRU) in `multiple_traces/models_comparison`.  
 
 4. **Experiments**  
    - Fine‑tune the best model by varying epochs, loss functions, and window sizes.  
    - Evaluate on new algorithm (algorithm‐dependent) and completely unseen sequences (algorithm‐independent).
 
 ## Traces Generation
-The folder `traces_generation/` contains three subdirectories:
+The folder `traces_generation` contains three subdirectories:
 
 - **binary_generation/**  
   - Implements the function of interest and builds per‑algorithm executables.  
@@ -74,9 +74,9 @@ The folder `traces_generation/` contains three subdirectories:
 
 ## Preprocessing
 
-All raw traces are stored in `/dataset/traces_matrices/` (one folder per algorithm, each with a `.mat` file of raw leakage).  
+All raw traces are stored in `/dataset/traces_matrices` (one folder per algorithm, each with a `.mat` file of raw leakage).  
 
-The preprocessing pipeline in `multiple_traces/traces_generation/`:
+The preprocessing pipeline in `multiple_traces/traces_generation`:
 
 1. **Synchronization**  
    - Use the accompanying `.dat` file to align leakage to the start of the function.  
@@ -85,19 +85,19 @@ The preprocessing pipeline in `multiple_traces/traces_generation/`:
 3. **Filtering & Normalization**  
    - Apply low‑pass filters and normalize the inputs.
 4. **Storage**  
-   - Save processed traces for model ingestion inside `/dataset/traces_matrices/`.
+   - Save processed traces for model ingestion inside `/dataset/traces_matrices`.
 
 ## ML model evaluation
 
 At first, we explore the dataset we acquired from previous sections in the notebook in `multiple_traces/exploratory_data_analysis.ipynb`.
 
-In `multiple_traces/models_comparison/`, we have multiple files denoted as `analyze_traces_<model>.ipynb` where we cover 8 different types of deep learning models. The models we explored include those based on MLP (Multilayer Perceptron), Bidirectional LSTM (Bidirectional Long Short-Term Memory), CNN (Convolutional Neural Network), Bidirectional GRU (Bidirectional Gated Recurrent Unit), Post-LN (Post-Layer Normalization) Transformers, Pre-LN (Pre-Layer Normalization) Transformers, and gated transformers with Bidirectional LSTM/GRU gating layers.
+In `multiple_traces/models_comparison`, we have multiple files denoted as `analyze_traces_<model>.ipynb` where we cover 8 different types of deep learning models. The models we explored include those based on MLP (Multilayer Perceptron), Bidirectional LSTM (Bidirectional Long Short-Term Memory), CNN (Convolutional Neural Network), Bidirectional GRU (Bidirectional Gated Recurrent Unit), Post-LN (Post-Layer Normalization) Transformers, Pre-LN (Pre-Layer Normalization) Transformers, and gated transformers with Bidirectional LSTM/GRU gating layers.
 
 ## Experiments
 
-After selecting our best performing model based on previous comparisons between different models, we run several experiments. We start by increasing the number of epochs and check the evolution of the training and testing results of our model in `multiple_traces/analyze_lstm_multiple_epochs.ipynb`, we test different loss functions in `multiple_traces/analyze_lstm_loss_function` and we create variations of the model with different window sizes invthe folder `multiple_traces/analyze_lstm_vary_window_size/`.
+After selecting our best performing model based on previous comparisons between different models, we run several experiments. We start by increasing the number of epochs and check the evolution of the training and testing results of our model in `multiple_traces/analyze_lstm_multiple_epochs.ipynb`, we test different loss functions in `multiple_traces/analyze_lstm_loss_function` and we create variations of the model with different window sizes invthe folder `multiple_traces/analyze_lstm_vary_window_size`.
 Finally, we test our model on unseen sequences first using an algorithm dependent approach in `multiple_traces/analyze_algorithm_dependent.ipynb` and then using an algorithm independent one in `multiple_traces/analyze_algorithm_independent.ipynb`.
-We saved all our trained model during these experiments in the `/models` folder and all the images generated in the `figures/` folder.
+We saved all our trained model during these experiments in the `multiple_traces/models` folder and all the images generated in the `multiple_traces/figures` folder.
 
 
-**NOTE**: We have uploaded the folders `dataset/`to Google Drive due to its large size, which makes it unsuitable for GitHub. You can access these files via the following Google Drive link: https://drive.google.com/drive/folders/19-Y1pTRa_8h3T0SJH6BSTE8BilbCUcZH?usp=drive_link 
+**NOTE**: We have uploaded the `dataset` folder to Google Drive due to its large size, which makes it unsuitable for GitLab. You can access these files via the following Google Drive link: https://drive.google.com/drive/folders/19-Y1pTRa_8h3T0SJH6BSTE8BilbCUcZH?usp=drive_link 
