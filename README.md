@@ -12,6 +12,8 @@ Overview:
 │   └───anaconda.md: Guide to set up a Conda environment for reproducibility.
 │   │
 │   └───environment.yml: Conda environment specification.
+│   │
+│   └───SemesterProject.pptx: Powerpoint slides used in the final presentation.
 |   
 └───multiple_traces/
 │   │
